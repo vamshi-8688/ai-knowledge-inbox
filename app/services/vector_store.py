@@ -80,6 +80,7 @@ class VectorStore:
 
         return len(chunks)
 
+    
     def search(
         self,
         query: str,
@@ -94,9 +95,10 @@ class VectorStore:
 
         query_embedding = self.embedding_service.embed_query(query)
 
+        # Fetch extra candidates so duplicates do not reduce the final results.
         kwargs = {
             "query_embeddings": [query_embedding],
-            "n_results": top_k,
+            "n_results": min(max(top_k * 3, top_k), 100),
             "include": [
                 "documents",
                 "metadatas",
@@ -110,11 +112,26 @@ class VectorStore:
         result = self.collection.query(**kwargs)
 
         matches = []
-        for index, chunk in enumerate(
-            result["documents"][0]
-        ):
-            metadata = result["metadatas"][0][index]
-            distance = result["distances"][0][index]
+        seen_chunks = set()
+
+        documents = result.get("documents", [[]])[0] or []
+        metadatas = result.get("metadatas", [[]])[0] or []
+        distances = result.get("distances", [[]])[0] or []
+
+        for index, chunk in enumerate(documents):
+            metadata = metadatas[index]
+            distance = distances[index]
+
+            # Treat the same chunk within the same document as one result.
+            chunk_key = (
+                metadata.get("document_id"),
+                metadata.get("chunk_index"),
+            )
+
+            if chunk_key in seen_chunks:
+                continue
+
+            seen_chunks.add(chunk_key)
 
             matches.append(
                 {
@@ -124,15 +141,18 @@ class VectorStore:
                     "chunk_index": metadata["chunk_index"],
                     "page": (
                         metadata["page"]
-                        if metadata["page"] != -1
+                        if metadata.get("page", -1) != -1
                         else None
                     ),
                     "distance": distance,
                 }
             )
 
+            if len(matches) >= top_k:
+                break
+
         return matches
-    
+
     
     def list_documents(self) -> list[dict]:
         """Return unique documents currently indexed in ChromaDB."""

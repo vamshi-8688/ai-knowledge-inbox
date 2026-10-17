@@ -1,0 +1,127 @@
+[
+  {
+    "id": "rag-001",
+    "question": "How many days do customers have to request a refund?",
+    "expected_answer": "Customers can request a refund within 30 days of purchase.",
+    "actual_answer": "Customers have 30 days to request a refund after purchase [Source 1].",
+    "expected_source": "Untitled.txt",
+    "actual_sources": [
+      "Untitled.txt",
+      "Untitled.txt"
+    ],
+    "source_count": 2,
+    "evidence_found": true,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [
+      1
+    ],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "relevant_chunks": 2,
+      "retrieved_chunks": 5
+    },
+    "passed": true
+  },
+  {
+    "id": "rag-002",
+    "question": "How long does it take to process an approved refund?",
+    "expected_answer": "Approved refunds are processed within 5-7 business days.",
+    "actual_answer": "Once approved, refunds are processed within 5-7 business days [Source 1].",
+    "expected_source": "Untitled.txt",
+    "actual_sources": [
+      "Untitled.txt",
+      "Untitled.txt"
+    ],
+    "source_count": 2,
+    "evidence_found": true,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [
+      1
+    ],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": 0.0,
+      "recall_at_k": 0.0,
+      "relevant_chunks": 0,
+      "retrieved_chunks": 5
+    },
+    "passed": true
+  },
+  {
+    "id": "rag-003",
+    "question": "Can customers return digital products after downloading them?",
+    "expected_answer": "Digital products are non-refundable after download, unless required by applicable law.",
+    "actual_answer": "No, customers cannot return digital products after downloading them, unless required by applicable law [Source 1].",
+    "expected_source": "Untitled.txt",
+    "actual_sources": [
+      "Untitled.txt",
+      "Untitled.txt"
+    ],
+    "source_count": 2,
+    "evidence_found": true,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [
+      1
+    ],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "relevant_chunks": 2,
+      "retrieved_chunks": 5
+    },
+    "passed": true
+  },
+  {
+    "id": "rag-004",
+    "question": "What proof is required to request a refund?",
+    "expected_answer": "Customers must provide the order ID or proof of purchase.",
+    "actual_answer": "Customers must provide the order ID or proof of purchase to request a refund [Source 1].",
+    "expected_source": "Untitled.txt",
+    "actual_sources": [
+      "Untitled.txt",
+      "Untitled.txt"
+    ],
+    "source_count": 2,
+    "evidence_found": true,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [
+      1
+    ],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "relevant_chunks": 2,
+      "retrieved_chunks": 5
+    },
+    "passed": true
+  },
+  {
+    "id": "rag-005",
+    "question": "What is the company's policy on international space travel?",
+    "expected_answer": "The uploaded document does not provide enough information to answer this question.",
+    "actual_answer": "I could not find sufficiently relevant evidence to answer this question from the uploaded documents.",
+    "expected_source": null,
+    "actual_sources": [],
+    "source_count": 0,
+    "evidence_found": false,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": null,
+      "recall_at_k": null,
+      "relevant_chunks": 0,
+      "retrieved_chunks": 5
+    },
+    "passed": true
+  }
+]

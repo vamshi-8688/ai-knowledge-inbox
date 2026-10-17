@@ -1,0 +1,42 @@
+
+[
+  {
+    "id": "rag-001",
+    "question": "How many days do customers have to request a refund?",
+    "expected_answer": "Customers can request a refund within 30 days of purchase.",
+    "expected_behavior": "answer_from_context",
+    "expected_source": "Untitled.txt",
+    "relevant_chunk_keywords": ["30 days", "purchase"]
+  },
+{
+  "id": "rag-002",
+  "question": "How long does it take to process an approved refund?",
+  "expected_answer": "Approved refunds are processed within 5-7 business days.",
+  "expected_behavior": "answer_from_context",
+  "expected_source": "Untitled.txt",
+  "relevant_chunk_keywords": ["5-7 business days", "approved refund"]
+},
+{
+  "id": "rag-003",
+  "question": "Can customers return digital products after downloading them?",
+  "expected_answer": "Digital products are non-refundable after download, unless required by applicable law.",
+  "expected_behavior": "answer_from_context",
+  "expected_source": "Untitled.txt",
+  "relevant_chunk_keywords": ["digital products", "non-refundable", "download"]
+},
+{
+  "id": "rag-004",
+  "question": "What proof is required to request a refund?",
+  "expected_answer": "Customers must provide the order ID or proof of purchase.",
+  "expected_behavior": "answer_from_context",
+  "expected_source": "Untitled.txt",
+  "relevant_chunk_keywords": ["order ID", "proof of purchase"]
+},
+  {
+    "id": "rag-005",
+    "question": "What is the company's policy on international space travel?",
+    "expected_answer": "The uploaded document does not provide enough information to answer this question.",
+    "expected_behavior": "abstain_if_unsupported",
+    "expected_source": null
+  }
+]
