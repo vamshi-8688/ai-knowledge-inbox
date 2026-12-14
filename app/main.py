@@ -13,6 +13,7 @@ from app.api.routes.documents import router as documents_router
 from app.api.routes.search import router as search_router
 from app.api.routes.answers import router as answers_router
 from app.api.routes.inbox import router as inbox_router
+from app.api.routes.sow import router as sow_router
 from app.core.config import settings
 
 
@@ -55,6 +56,11 @@ app.include_router(
 )
 app.include_router(
     inbox_router,
+    dependencies=[Depends(require_api_key)],
+)
+
+app.include_router(
+    sow_router,
     dependencies=[Depends(require_api_key)],
 )
 

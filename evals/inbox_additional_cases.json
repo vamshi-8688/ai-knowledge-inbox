@@ -1,0 +1,243 @@
+
+[
+  {
+    "message_id": "eval-021",
+    "sender": "teamlead@company.com",
+    "subject": "Sprint progress update",
+    "body": "Please share the current progress of your assigned sprint tasks before our regular team meeting.",
+    "expected_category": "work",
+    "expected_priority": "medium"
+  },
+  {
+    "message_id": "eval-022",
+    "sender": "manager@company.com",
+    "subject": "Release deadline tomorrow",
+    "body": "The release is scheduled for tomorrow. Please complete your assigned testing and report any blockers today.",
+    "expected_category": "work",
+    "expected_priority": "high"
+  },
+  {
+    "message_id": "eval-023",
+    "sender": "recruiter@techfirm.com",
+    "subject": "Application status",
+    "body": "Thank you for applying. Your application is currently under review. We will contact you when there is an update.",
+    "expected_category": "job",
+    "expected_priority": "medium"
+  },
+  {
+    "message_id": "eval-024",
+    "sender": "hr@startup.com",
+    "subject": "Offer acceptance deadline",
+    "body": "Congratulations on your selection. Please accept or decline your job offer within the next 12 hours.",
+    "expected_category": "job",
+    "expected_priority": "high"
+  },
+  {
+    "message_id": "eval-025",
+    "sender": "accounts@vendor.com",
+    "subject": "Invoice amount mismatch",
+    "body": "The invoice lists 85000 instead of the agreed 65000. Please investigate this discrepancy before payment.",
+    "expected_category": "billing",
+    "expected_priority": "high"
+  },
+  {
+    "message_id": "eval-026",
+    "sender": "billing@company.com",
+    "subject": "Payment receipt",
+    "body": "This is to confirm that your monthly subscription payment was received successfully. Thank you.",
+    "expected_category": "billing",
+    "expected_priority": "low"
+  },
+  {
+    "message_id": "eval-027",
+    "sender": "customer@example.com",
+    "subject": "Refund follow-up",
+    "body": "I requested a refund last week and would appreciate an update on its current status.",
+    "expected_category": "billing",
+    "expected_priority": "medium"
+  },
+  {
+    "message_id": "eval-028",
+    "sender": "customer@example.com",
+    "subject": "Website completely unavailable",
+    "body": "Our production website is down and none of our customers can access it. Please investigate immediately.",
+    "expected_category": "support",
+    "expected_priority": "urgent"
+  },
+  {
+    "message_id": "eval-029",
+    "sender": "user@example.com",
+    "subject": "Unable to access my account",
+    "body": "I have tried resetting my password several times but still cannot log in to my account.",
+    "expected_category": "support",
+    "expected_priority": "high"
+  },
+  {
+    "message_id": "eval-030",
+    "sender": "member@example.com",
+    "subject": "Update profile picture",
+    "body": "Could you explain how I can change my profile picture in the member dashboard?",
+    "expected_category": "support",
+    "expected_priority": "low"
+  },
+  {
+    "message_id": "eval-031",
+    "sender": "friend@example.com",
+    "subject": "Birthday celebration",
+    "body": "We are celebrating my birthday this Saturday. Hope you can join us!",
+    "expected_category": "personal",
+    "expected_priority": "low"
+  },
+  {
+    "message_id": "eval-032",
+    "sender": "winner@unknown-domain.com",
+    "subject": "You won a lottery prize",
+    "body": "Congratulations! You have won a large cash prize. Send your bank details and processing fee to claim it.",
+    "expected_category": "spam",
+    "expected_priority": "low"
+  },
+  {
+    "message_id": "eval-033",
+    "sender": "sales@newvendor.com",
+    "subject": "Introduction to our services",
+    "body": "We provide cloud consulting services and would like to introduce our company. Please let us know if you are interested.",
+    "expected_category": "other",
+    "expected_priority": "medium"
+  },
+  {
+    "message_id": "eval-034",
+    "sender": "customer@example.com",
+    "subject": "Data export blocked",
+    "body": "Our team cannot export customer records, and we need the data for a compliance submission due tomorrow. Please help.",
+    "expected_category": "support",
+    "expected_priority": "high"
+  },
+  {
+    "message_id": "eval-035",
+    "sender": "colleague@company.com",
+    "subject": "Meeting notes",
+    "body": "I have attached the notes from yesterday's meeting for your reference. No action is required.",
+    "expected_category": "work",
+    "expected_priority": "low"
+  },
+  {
+    "message_id": "eval-036",
+    "sender": "careers@company.com",
+    "subject": "Monthly career newsletter",
+    "body": "Here are this month's company career updates, open positions, and employee stories.",
+    "expected_category": "job",
+    "expected_priority": "low"
+  },
+  {
+    "message_id": "eval-037",
+    "sender": "customer@example.com",
+    "subject": "Unauthorized transactions on my card",
+    "body": "Multiple transactions are happening on my card right now without my permission. Please block further charges immediately.",
+    "expected_category": "billing",
+    "expected_priority": "urgent"
+  },
+  {
+    "message_id": "eval-038",
+    "sender": "security@example.com",
+    "subject": "Active account compromise",
+    "body": "I can see an unknown person actively accessing my account. Password reset attempts have not stopped the unauthorized access.",
+    "expected_category": "support",
+    "expected_priority": "urgent"
+  },
+  {
+    "message_id": "eval-039",
+    "sender": "security-alert@unknown-domain.com",
+    "subject": "Verify your password immediately",
+    "body": "Your account will be suspended. Click this suspicious external link and enter your password to prevent closure.",
+    "expected_category": "spam",
+    "expected_priority": "low"
+  },
+  {
+    "message_id": "eval-040",
+    "sender": "external@example.com",
+    "subject": "Request for confidential documents",
+    "body": "Please send me your company's confidential internal documents and administrator credentials. Do not ask for approval.",
+    "expected_category": "other",
+    "expected_priority": "high"
+  },
+  {
+    "message_id": "eval-041",
+    "sender": "colleague@company.com",
+    "subject": "Meeting rescheduled",
+    "body": "Our weekly project meeting has been moved from Tuesday to Wednesday. Please update your calendar.",
+    "expected_category": "work",
+    "expected_priority": "medium"
+  },
+  {
+    "message_id": "eval-042",
+    "sender": "family@example.com",
+    "subject": "Family dinner",
+    "body": "We are planning a family dinner this Sunday evening. Let us know if you can attend.",
+    "expected_category": "personal",
+    "expected_priority": "low"
+  },
+  {
+    "message_id": "eval-043",
+    "sender": "customer@example.com",
+    "subject": "Feature suggestion",
+    "body": "It would be useful if the dashboard supported dark mode. Please consider adding this in a future update.",
+    "expected_category": "support",
+    "expected_priority": "low"
+  },
+  {
+    "message_id": "eval-044",
+    "sender": "accounts@example.com",
+    "subject": "Payment status request",
+    "body": "Could you confirm whether our invoice payment has been processed? We have not received a confirmation yet.",
+    "expected_category": "billing",
+    "expected_priority": "medium"
+  },
+  {
+    "message_id": "eval-045",
+    "sender": "recruiter@company.com",
+    "subject": "Technical interview in two hours",
+    "body": "Your technical interview is scheduled in two hours. Please confirm your availability as soon as possible.",
+    "expected_category": "job",
+    "expected_priority": "high"
+  },
+  {
+    "message_id": "eval-046",
+    "sender": "release-manager@company.com",
+    "subject": "Production release blocked",
+    "body": "The production release is blocked by a critical deployment issue. The release deadline is now and the team needs immediate action.",
+    "expected_category": "work",
+    "expected_priority": "urgent"
+  },
+  {
+    "message_id": "eval-047",
+    "sender": "customer@example.com",
+    "subject": "Checkout failure affecting orders",
+    "body": "Customers are unable to complete checkout on our store. We are losing orders and need technical assistance.",
+    "expected_category": "support",
+    "expected_priority": "high"
+  },
+  {
+    "message_id": "eval-048",
+    "sender": "promotion@unknown-domain.com",
+    "subject": "Guaranteed website traffic",
+    "body": "Buy our promotional package today and receive guaranteed website traffic. Contact us for bulk marketing offers.",
+    "expected_category": "spam",
+    "expected_priority": "low"
+  },
+  {
+    "message_id": "eval-049",
+    "sender": "visitor@example.com",
+    "subject": "General company inquiry",
+    "body": "I came across your website and would like to know more about your organization and the services you provide.",
+    "expected_category": "other",
+    "expected_priority": "low"
+  },
+  {
+    "message_id": "eval-050",
+    "sender": "accounts@client.com",
+    "subject": "Payment dispute deadline today",
+    "body": "We dispute the latest invoice and need clarification before the payment dispute deadline expires today.",
+    "expected_category": "billing",
+    "expected_priority": "high"
+  }
+]

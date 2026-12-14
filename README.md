@@ -1,151 +1,79 @@
-# AI Knowledge Assistant with RAG and Intelligent Inbox Agent
+﻿
+# AI Tech Consultant
 
-A Python-based AI application that combines Retrieval-Augmented Generation (RAG) for document question answering with an intelligent inbox workflow for email classification, contextual reply drafting, and human approval.
+An integrated Python application containing three AI workflows: a Knowledge Brain using Retrieval-Augmented Generation (RAG), an intelligent Inbox Agent, and a Meeting-to-Scope-of-Work (SOW) workflow.
 
-## Features
+## 1. Features
 
-- **Document ingestion:** Upload PDF and TXT documents.
-- **Text processing:** Normalize text and split documents into overlapping chunks.
-- **Vector search:** Generate embeddings with OpenAI and store searchable chunks in ChromaDB.
-- **Context-grounded answers:** Retrieve relevant document passages and generate answers with source references.
-- **Email classification:** Categorize emails and identify their priority.
-- **Reply drafting:** Generate contextual email replies using email content and relevant knowledge-base information.
-- **Human-in-the-loop approval:** Approve or reject draft replies through API endpoints.
-- **API authentication:** Protect application endpoints with API-key authentication.
-- **Automated tests:** Test document processing, retrieval, inbox workflows, approval handling, and API security.
+### Knowledge Brain
+- Crawls the Brilliant Directories support knowledge base.
+- Extracts and chunks article content.
+- Uses a vision model to analyze supported article screenshots.
+- Generates embeddings and stores searchable content in ChromaDB.
+- Uses hybrid semantic and keyword retrieval.
+- Generates grounded answers with source citations.
+- Supports abstention when reliable information is unavailable.
+- Tracks sitemap changes through ingestion manifests.
 
-## Tech Stack
+### Inbox Agent
+- Classifies emails by category and priority.
+- Retrieves relevant Knowledge Brain context.
+- Drafts replies using verified information.
+- Requires human review before approval.
+- Records approval decisions and reviewer feedback.
+- Tracks category-specific approval streaks and autonomy eligibility.
+
+Note: External email-provider integration and actual automatic sending are not implemented. The sent-event endpoint records a simulated confirmed-send event for testing the approval-streak logic.
+
+### Meeting-to-Scope-of-Work
+- Analyzes client meeting transcripts.
+- Identifies missing information and clarification questions.
+- Generates project scope, deliverables, milestones, and exclusions.
+- Estimates tasks, roles, and hours.
+- Checks requested product settings against the Knowledge Brain.
+- Generates proposal drafts requiring human approval.
+- Detects added, changed, removed, and out-of-scope follow-up requirements.
+
+## 2. Technology Stack
 
 | Component | Technology |
 |---|---|
-| Backend API | FastAPI |
-| Language | Python 3.11 |
-| LLM and embeddings | OpenAI API |
+| Backend | Python 3.11, FastAPI |
+| LLM | OpenAI API |
+| Embeddings | OpenAI embeddings |
 | Vector database | ChromaDB |
-| Approval persistence | SQLite |
-| Validation and configuration | Pydantic, pydantic-settings |
+| Retrieval | Semantic search, BM25, hybrid ranking |
+| Persistence | SQLite |
+| Validation | Pydantic |
 | Testing | Pytest |
+| Frontend | Next.js, React, TypeScript |
 
-## Architecture
-
-### 1. Knowledge Assistant (RAG)
-
-1. Upload a PDF or TXT document.
-2. Extract and normalize its text.
-3. Split the text into overlapping chunks.
-4. Generate embeddings for the chunks.
-5. Store the chunks and metadata in ChromaDB.
-6. Embed the user's question and retrieve relevant chunks.
-7. Generate an answer using retrieved context and source references.
-
-### 2. Intelligent Inbox Workflow
-
-1. Receive email details through the API.
-2. Classify the email and determine its priority.
-3. Retrieve relevant knowledge-base context when needed.
-4. Draft a reply based on the email and available context.
-5. Save the draft for human review.
-6. Record the approval or rejection decision.
-
-**Safety:** Reply drafting and approval are implemented, but sending emails externally is not part of the current workflow. Approval does not mean an email has been sent.
-
-## Project Structure
+## 3. Project Structure
 
 ```text
 ai-knowledge-inbox/
-├── app/
-│   ├── api/
-│   │   └── routes/
-│   ├── core/
-│   ├── db/
-│   ├── models/
-│   ├── services/
-│   └── workflows/
-├── tests/
-│   ├── api/
-│   └── unit/
-├── data/
-├── .env.example
-├── .gitignore
-├── requirements.txt
-└── README.md
-```
-
-## Getting Started
-
-### Prerequisites
-
-- Python 3.11
-- Git
-- An OpenAI API key
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/vamshi-8688/ai-knowledge-inbox.git
-cd ai-knowledge-inbox
-```
-
-### 2. Create and activate a virtual environment
-
-Windows PowerShell:
-
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-```
-
-### 3. Install dependencies
-
-```powershell
-python -m pip install -r requirements.txt
-```
-
-### 4. Configure environment variables
-
-Create a local `.env` file based on `.env.example`. Configure the OpenAI API key and the API authentication key using the variable names expected by `app/core/config.py`.
-
-Never commit `.env` or share real API keys.
-
-### 5. Run the application
-
-```powershell
-uvicorn app.main:app --reload
-```
-
-Open the interactive API documentation:
-
-http://127.0.0.1:8000/docs
-
-Protected API endpoints require the configured key in the `X-API-Key` request header. Check the health endpoint in the API documentation for application status.
-
-## Running Tests
-
-Run the complete test suite:
-
-```powershell
-python -m pytest -v
-```
-
-The project previously passed **64 tests** in the local development environment. Run the suite again after changes to confirm the current result.
-
-## Security Notes
-
-- Keep API keys in environment variables.
-- Do not commit `.env`, virtual environments, uploaded documents, vector database files, or local databases.
-- Validate uploaded file types and enforce file-size limits.
-- Require API-key authentication for protected endpoints.
-- Keep human approval in the reply workflow.
-- Use HTTPS and appropriate secret management when deploying.
-
-## Future Improvements
-
-- Add a web interface for document search and inbox review.
-- Evaluate RAG retrieval relevance and answer quality.
-- Add structured logging and monitoring.
-- Add continuous integration for automated tests.
-- Deploy the API with production-grade configuration and secret management.
-
-## Disclaimer
-
-This project is intended for learning and demonstration. Review security, privacy, and data-handling requirements before using it with sensitive documents or real email accounts.
+â”œâ”€â”€ app/
+â”‚   â”œâ”€â”€ api/routes/
+â”‚   â”œâ”€â”€ core/
+â”‚   â”œâ”€â”€ db/
+â”‚   â”œâ”€â”€ models/
+â”‚   â””â”€â”€ services/
+â”‚       â”œâ”€â”€ knowledge/
+â”‚       â”œâ”€â”€ inbox/
+â”‚       â””â”€â”€ sow/
+â”œâ”€â”€ data/
+â”œâ”€â”€ evals/
+â”‚   â”œâ”€â”€ rag_test_cases.json
+â”‚   â”œâ”€â”€ inbox_test_cases.json
+â”‚   â””â”€â”€ results/
+â”œâ”€â”€ frontend/
+â”œâ”€â”€ scripts/
+â”œâ”€â”€ tests/
+â”‚   â”œâ”€â”€ api/
+â”‚   â”œâ”€â”€ unit/
+â”‚   â””â”€â”€ fixtures/
+â”œâ”€â”€ AI_LOG.md
+â”œâ”€â”€ DESIGN.md
+â”œâ”€â”€ EVALS.md
+â”œâ”€â”€ README.md
+â””â”€â”€ requirements.txt

@@ -1,9 +1,10 @@
-
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel, Field
 
 from app.models.email import EmailMessage
+from app.models.inbox import ReplyApproval
 from app.services.inbox_workflow import InboxWorkflow
+from app.api.routes.approvals import service as approval_service
 
 router = APIRouter(prefix="/inbox", tags=["Inbox"])
 
@@ -27,12 +28,33 @@ def process_inbox_email(request: ProcessEmailRequest):
 
         workflow = InboxWorkflow()
         result = workflow.process_email(email)
-        return result
+
+        classification = result.get("classification", {})
+        if hasattr(classification, "model_dump"):
+            classification = classification.model_dump()
+
+        category = classification.get("category", "other")
+
+        approval = ReplyApproval(
+            message_id=request.message_id,
+            draft=result["draft"],
+            category=category,
+            requires_human_approval=True,
+            sent=False,
+        )
+
+        saved_approval = approval_service.create_pending(approval)
+
+        response = dict(result)
+        response["approval"] = saved_approval.model_dump()
+        response["approval_status"] = "pending"
+        response["sent"] = False
+
+        return response
 
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
     except Exception as exc:
-        # Log the exception server-side in a production deployment.
         raise HTTPException(
             status_code=500,
             detail="Inbox processing failed. Check server logs.",

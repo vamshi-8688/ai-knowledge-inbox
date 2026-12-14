@@ -10,7 +10,7 @@ class Settings(BaseSettings):
     app_name: str = "AI Knowledge Assistant"
     app_env: str = "development"
     
-    relevance_threshold: float = 0.45
+    relevance_threshold: float = 0.65
 
     # File upload settings
     upload_dir: Path = PROJECT_ROOT / "data" / "uploads"

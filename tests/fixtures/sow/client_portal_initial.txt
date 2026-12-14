@@ -1,0 +1,48 @@
+﻿CLIENT: Northstar Equipment
+PROJECT: Customer Self-Service Portal
+MEETING: Initial discovery
+PARTICIPANTS: Client Operations Manager, Client IT Lead, AI Consultant
+
+Operations Manager:
+We sell and maintain industrial equipment. Customers currently contact our support team by email and phone for basic information. We want a self-service portal so customers can access information without contacting us for every request.
+
+AI Consultant:
+What should customers be able to do after signing in?
+
+Operations Manager:
+They should have an account, see a dashboard, view their support requests, and submit a new support request. We also want them to see the status of their requests.
+
+IT Lead:
+We already have an internal system that stores customer and support-ticket information. We need to understand whether it can be integrated with the proposed portal. We can provide API documentation after the discovery phase.
+
+AI Consultant:
+Do you require single sign-on or any particular authentication provider?
+
+IT Lead:
+We currently use email and password internally. We have not decided whether external customers need single sign-on. Please identify the options and confirm what the existing platform supports before including it in the final commitment.
+
+Operations Manager:
+We also want a reporting dashboard for our internal support managers. It should show the number of open requests, closed requests, and average response time. Customers should not see internal reports.
+
+AI Consultant:
+Do you have a preferred hosting provider, visual design, or launch date?
+
+IT Lead:
+We have not selected hosting yet. Our marketing team will provide the logo and brand guidelines. We do not want a fixed launch date until the integration effort is understood.
+
+Operations Manager:
+For the first release, we want customer login, a customer dashboard, support-request submission, request status, and a separate internal reporting view.
+
+AI Consultant:
+Should payment processing, live chat, and a mobile application be included?
+
+Operations Manager:
+No. Those are outside the first release.
+
+IT Lead:
+Please verify relevant platform settings and integration capabilities against the product documentation. Do not assume a feature is available just because it sounds standard.
+
+Operations Manager:
+We will provide API documentation, sample customer records, and brand assets after the initial scope review.
+
+END OF MEETING

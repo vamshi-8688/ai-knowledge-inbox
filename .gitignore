@@ -30,4 +30,11 @@ data/chroma/*
 .vscode/
 .idea/
 .DS_Store
-Thumbs.db
+Thumbs.dbnode_modules/
+.next/
+out/
+coverage/
+dist/
+build/
+data/knowledge_articles/
+*.bak

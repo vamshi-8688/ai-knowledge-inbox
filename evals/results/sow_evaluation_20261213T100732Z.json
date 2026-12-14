@@ -1,0 +1,38 @@
+{
+  "run_id": "20261213T100732Z",
+  "model": "gpt-4o-mini",
+  "started_at": "2026-12-13T10:07:32.957360+00:00",
+  "scenarios": [
+    {
+      "scenario": "customer_portal",
+      "project_id": "customer_portal-20261213T100732Z",
+      "error": "5 validation errors for ClarificationResult\nquestions.0\n  Input should be a valid string [type=string_type, input_value={'question': 'Will extern... accessing the portal?'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nquestions.1\n  Input should be a valid string [type=string_type, input_value={'question': 'What is the...ovider for the portal?'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nquestions.2\n  Input should be a valid string [type=string_type, input_value={'question': 'What specif...the existing platform?'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nquestions.3\n  Input should be a valid string [type=string_type, input_value={'question': 'What are th...ad and response times?'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nquestions.4\n  Input should be a valid string [type=string_type, input_value={'question': 'Are there a...ressed for the portal?'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type",
+      "passed": false,
+      "checks": []
+    },
+    {
+      "scenario": "association_directory",
+      "project_id": "association_directory-20261213T100732Z",
+      "error": "3 validation errors for ClarificationResult\nquestions.0\n  Input should be a valid string [type=string_type, input_value={'question': 'What specif...t need to be imported?'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nquestions.1\n  Input should be a valid string [type=string_type, input_value={'question': \"Can you con...ed access permissions?\"}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nquestions.2\n  Input should be a valid string [type=string_type, input_value={'question': 'What is the... date for the website?'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type",
+      "passed": false,
+      "checks": []
+    },
+    {
+      "scenario": "multi_location_directory",
+      "project_id": "multi_location_directory-20261213T100732Z",
+      "error": "5 validation errors for ClarificationResult\nquestions.0\n  Input should be a valid string [type=string_type, input_value={'question': 'What specif...r the third-party CRM?'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nquestions.1\n  Input should be a valid string [type=string_type, input_value={'question': 'Can the enq...requirements for this?'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nquestions.2\n  Input should be a valid string [type=string_type, input_value={'question': 'What are th... the project planning?'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nquestions.3\n  Input should be a valid string [type=string_type, input_value={'question': 'What is the...luding any milestones?'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nquestions.4\n  Input should be a valid string [type=string_type, input_value={'question': 'What is the...l it affect the scope?'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type",
+      "passed": false,
+      "checks": []
+    }
+  ],
+  "follow_up": null,
+  "summary": {
+    "scenario_count": 3,
+    "successful_scenarios": 0,
+    "total_checks": 0,
+    "passed_checks": 0,
+    "failed_checks": 0,
+    "pass_rate": 0
+  },
+  "finished_at": "2026-12-13T10:07:56.654486+00:00"
+}

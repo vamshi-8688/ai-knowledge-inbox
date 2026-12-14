@@ -9,4 +9,6 @@ pytest
 httpx
 openai
 chromadb
+rank-bm25
 
+Pillow==13.0.0

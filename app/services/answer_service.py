@@ -23,7 +23,17 @@ class AnswerService:
 
         results = self.vector_store.search(question, top_k=top_k)
 
-        # Remove duplicate chunks returned by vector search.
+        if not results:
+            return {
+                "question": question,
+                "answer": (
+                    "I could not find relevant information "
+                    "in the available documents."
+                ),
+                "sources": [],
+            }
+
+        # Remove duplicate chunks.
         unique_results = []
         seen_chunks = set()
 
@@ -37,44 +47,42 @@ class AnswerService:
                 seen_chunks.add(key)
                 unique_results.append(result)
 
-        results = unique_results
-                
-        
-        # No indexed chunks were found.
-        if not results:
-            return {
-                "question": question,
-                "answer": (
-                    "I could not find relevant information "
-                    "in the uploaded documents."
-                ),
-                "sources": [],
-            }
-
-        # Keep only chunks whose cosine distance passes the threshold.
+        # Filter results using the configured cosine-distance threshold.
         threshold = settings.relevance_threshold
         relevant_results = [
             result
-            for result in results
-            if result["distance"] <= threshold
+            for result in unique_results
+            if result.get("distance") is not None
+            and result["distance"] <= threshold
         ]
 
-        # Do not call the LLM when retrieved evidence is too dissimilar.
         if not relevant_results:
             return {
                 "question": question,
                 "answer": (
                     "I could not find sufficiently relevant evidence "
-                    "to answer this question from the uploaded documents."
+                    "to answer this question from the available documents."
                 ),
                 "sources": [],
             }
 
+        # Include source provenance while preserving the tested source label.
         context_parts = []
+
         for index, result in enumerate(relevant_results, start=1):
+            source_url = result.get("source_url") or ""
+            source_type = (
+                "Help-center webpage"
+                if source_url
+                else "Uploaded document"
+            )
+
             context_parts.append(
                 f"[Source {index}: {result['filename']}, "
-                f"chunk {result['chunk_index']}]\n{result['text']}"
+                f"chunk {result['chunk_index']}]\n"
+                f"Type: {source_type}\n"
+                f"URL: {source_url or 'Not available'}\n"
+                f"{result['text']}"
             )
 
         context = "\n\n".join(context_parts)
@@ -85,13 +93,21 @@ class AnswerService:
                 {
                     "role": "system",
                     "content": (
-                        "You are a document question-answering assistant. "
-                        "Answer using only the supplied context. "
-                        "Do not invent facts. If the context does not contain "
-                        "enough evidence, clearly say you cannot determine "
-                        "the answer from the available documents. "
-                        "Cite supporting sources using [Source 1], [Source 2], "
-                        "and so on."
+                        "You are a careful document question-answering "
+                        "assistant. Answer only using the supplied context. "
+                        "Never invent facts, dates, or processing times. "
+                        "Distinguish help-center webpages from uploaded "
+                        "documents. A URL indicates the source location but "
+                        "does not by itself prove that every claim is an "
+                        "official policy. Do not present a claim from an "
+                        "uploaded document as an official product policy "
+                        "unless the evidence supports that claim. If sources "
+                        "conflict, explain the conflict and identify the "
+                        "source supporting each claim. If the requested fact "
+                        "is not established by the available evidence, state "
+                        "that it cannot be verified. Cite claims using the "
+                        "correct [Source N] reference. Never invent "
+                        "source numbers."
                     ),
                 },
                 {
@@ -112,6 +128,7 @@ class AnswerService:
                 "chunk_index": result["chunk_index"],
                 "page": result.get("page"),
                 "distance": result["distance"],
+                "source_url": result.get("source_url") or None,
             }
             for result in relevant_results
         ]

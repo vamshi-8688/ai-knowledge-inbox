@@ -1,0 +1,247 @@
+{
+  "run_id": "20261213T103904Z",
+  "model": "gpt-4o-mini",
+  "started_at": "2026-12-13T10:39:04.995545+00:00",
+  "scenarios": [
+    {
+      "scenario": "customer_portal",
+      "project_id": "customer_portal-20261213T103904Z",
+      "duration_seconds": 47.74,
+      "status": "pending_approval",
+      "project_goal": "Develop a Customer Self-Service Portal for Northstar Equipment to allow customers to access information without contacting support.",
+      "clarification_questions": [
+        "Will external customers require single sign-on for accessing the portal?",
+        "What is the preferred hosting provider for the portal?"
+      ],
+      "deliverables": [
+        "Customer account creation functionality",
+        "Customer dashboard displaying relevant information",
+        "Support request viewing functionality for customers",
+        "Support request submission functionality for customers",
+        "Request status tracking for customers",
+        "Internal reporting dashboard for support managers"
+      ],
+      "exclusions": [
+        "Payment processing functionality",
+        "Live chat feature",
+        "Mobile application development",
+        "Display of internal reports to customers"
+      ],
+      "task_count": 10,
+      "estimated_hours": 255.0,
+      "settings_verification": [
+        {
+          "setting": "Integration capabilities of the existing internal system.",
+          "status": "unverified",
+          "answer": "The integration capabilities of the existing internal system are not documented in the provided sources. Source 2 discusses the Integrations Tab in the General Settings of a help-center webpage, which is used to set up different API keys and add-ons, but it does not provide specific details about the integration capabilities of the internal system itself. Therefore, it cannot be verified based on the available evidence.",
+          "sources": []
+        },
+        {
+          "setting": "Authentication options supported by the existing platform.",
+          "status": "unverified",
+          "answer": "The available sources do not provide specific information about the authentication options supported by the existing platform. Therefore, it cannot be verified.",
+          "sources": []
+        }
+      ],
+      "checks": [
+        {
+          "check": "Proposal has a title",
+          "passed": true
+        },
+        {
+          "check": "Executive summary exists",
+          "passed": true
+        },
+        {
+          "check": "Scope has deliverables",
+          "passed": true
+        },
+        {
+          "check": "At least one task estimate exists",
+          "passed": true
+        },
+        {
+          "check": "Task estimates are non-negative",
+          "passed": true
+        },
+        {
+          "check": "Total hours equal the sum of task estimates",
+          "passed": true
+        },
+        {
+          "check": "Generated proposal requires human approval",
+          "passed": true
+        },
+        {
+          "check": "Proposal itself is pending approval",
+          "passed": true
+        },
+        {
+          "check": "Product setting verification statuses are valid",
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "scenario": "association_directory",
+      "project_id": "association_directory-20261213T103904Z",
+      "error": "3 validation errors for ProposalDraft\nproduct_settings.0.answer\n  Field required [type=missing, input_value={'setting': \"The platform... 'status': 'unverified'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\nproduct_settings.1.answer\n  Field required [type=missing, input_value={'setting': 'The ability ... 'status': 'unverified'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\nproduct_settings.2.answer\n  Field required [type=missing, input_value={'setting': 'The function... 'status': 'unverified'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing",
+      "passed": false,
+      "checks": []
+    },
+    {
+      "scenario": "multi_location_directory",
+      "project_id": "multi_location_directory-20261213T103904Z",
+      "duration_seconds": 61.45,
+      "status": "pending_approval",
+      "project_goal": "Create a multi-location business directory for Cedar Retail Group to help customers find the correct branch.",
+      "clarification_questions": [
+        "What specific information is required for estimating the CRM integration?",
+        "How many additional locations are anticipated to be added in the future?",
+        "Are there any specific design preferences or requirements that need to be considered?"
+      ],
+      "deliverables": [
+        "A fully functional multi-location business directory website",
+        "Location pages containing branch name, address, phone number, opening hours, services, photos, and a map or directions link",
+        "Admin interface for adding and updating locations",
+        "Staff profiles displayed on relevant location pages",
+        "Location-specific enquiry forms for customer submissions",
+        "Automatic routing of enquiries based on selected branch",
+        "Export functionality for enquiry records",
+        "Documentation for system maintenance and future scalability"
+      ],
+      "exclusions": [
+        "Online booking functionality",
+        "Payment processing capabilities",
+        "Inventory management features"
+      ],
+      "task_count": 10,
+      "estimated_hours": 355.0,
+      "settings_verification": [
+        {
+          "setting": "The ability to automatically route enquiries based on the selected branch.",
+          "status": "unverified",
+          "answer": "The ability to automatically route enquiries based on the selected branch is not documented in the provided sources. Therefore, it cannot be verified.",
+          "sources": [
+            {
+              "filename": "Changelog - July 2023",
+              "chunk_index": 1,
+              "page": null,
+              "distance": 0.6009343862533569,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000095291-changelog-july-2023"
+            },
+            {
+              "filename": "How Does Auto-Matching Work? (Lead Settings » General Settings)",
+              "chunk_index": 0,
+              "page": null,
+              "distance": 0.5571615695953369,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000009581-how-does-auto-matching-work-lead-settings-general-settings-"
+            },
+            {
+              "filename": "Lead Settings » Receiving Indirect Leads (Automatic Lead Matching)",
+              "chunk_index": 0,
+              "page": null,
+              "distance": 0.5655080080032349,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000030821-lead-settings-receiving-indirect-leads-automatic-lead-matching-"
+            },
+            {
+              "filename": "How to Verify a Listing",
+              "chunk_index": 1,
+              "page": null,
+              "distance": 0.5713406205177307,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000021982-how-to-verify-a-listing"
+            }
+          ]
+        },
+        {
+          "setting": "The method for exporting enquiry records for reporting.",
+          "status": "unverified",
+          "answer": "The available sources do not document a specific method for exporting enquiry records for reporting. Therefore, it cannot be verified based on the provided evidence.",
+          "sources": [
+            {
+              "filename": "Instant Business Data",
+              "chunk_index": 10,
+              "page": null,
+              "distance": 0.4953323006629944,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data"
+            },
+            {
+              "filename": "Instant Business Data",
+              "chunk_index": 2,
+              "page": null,
+              "distance": 0.6178469893123935,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data"
+            },
+            {
+              "filename": "04/26/2024 - Software Updates",
+              "chunk_index": 3,
+              "page": null,
+              "distance": 0.529813826084137,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000099627-04-26-2024-software-updates"
+            },
+            {
+              "filename": "Instant Business Data",
+              "chunk_index": 6,
+              "page": null,
+              "distance": 0.5304767489433289,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "check": "Proposal has a title",
+          "passed": true
+        },
+        {
+          "check": "Executive summary exists",
+          "passed": true
+        },
+        {
+          "check": "Scope has deliverables",
+          "passed": true
+        },
+        {
+          "check": "At least one task estimate exists",
+          "passed": true
+        },
+        {
+          "check": "Task estimates are non-negative",
+          "passed": true
+        },
+        {
+          "check": "Total hours equal the sum of task estimates",
+          "passed": true
+        },
+        {
+          "check": "Generated proposal requires human approval",
+          "passed": true
+        },
+        {
+          "check": "Proposal itself is pending approval",
+          "passed": true
+        },
+        {
+          "check": "Product setting verification statuses are valid",
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "follow_up": {
+    "error": "2 validation errors for ChangeItem\nchange_type\n  Field required [type=missing, input_value={'type': 'added', 'item':..._estimate_update': True}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\ndescription\n  Field required [type=missing, input_value={'type': 'added', 'item':..._estimate_update': True}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing",
+    "passed": false
+  },
+  "summary": {
+    "scenario_count": 3,
+    "successful_scenarios": 2,
+    "total_checks": 18,
+    "passed_checks": 18,
+    "failed_checks": 0,
+    "pass_rate": 100.0
+  },
+  "finished_at": "2026-12-13T10:41:47.668461+00:00"
+}

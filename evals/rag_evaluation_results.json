@@ -3,13 +3,15 @@
     "id": "rag-001",
     "question": "How many days do customers have to request a refund?",
     "expected_answer": "Customers can request a refund within 30 days of purchase.",
-    "actual_answer": "Customers have 30 days to request a refund after purchase [Source 1].",
+    "actual_answer": "Customers can request a refund within 30 days of purchase [Source 1].",
     "expected_source": "Untitled.txt",
     "actual_sources": [
       "Untitled.txt",
-      "Untitled.txt"
+      "How Refunds work",
+      "What The Brilliant Directories Support Team Can Help With",
+      "How Refunds work"
     ],
-    "source_count": 2,
+    "source_count": 4,
     "evidence_found": true,
     "source_match": true,
     "answer_correct": true,
@@ -18,9 +20,9 @@
     ],
     "citation_valid": true,
     "retrieval_metrics": {
-      "precision_at_k": 0.4,
-      "recall_at_k": 1.0,
-      "relevant_chunks": 2,
+      "precision_at_k": 0.2,
+      "recall_at_k_proxy": 1.0,
+      "relevant_chunks": 1,
       "retrieved_chunks": 5
     },
     "passed": true
@@ -29,25 +31,26 @@
     "id": "rag-002",
     "question": "How long does it take to process an approved refund?",
     "expected_answer": "Approved refunds are processed within 5-7 business days.",
-    "actual_answer": "Once approved, refunds are processed within 5-7 business days [Source 1].",
+    "actual_answer": "According to the uploaded document, once approved, refunds are processed within 5-7 business days [Source 3].",
     "expected_source": "Untitled.txt",
     "actual_sources": [
-      "Untitled.txt",
+      "How Refunds work",
+      "How Refunds work",
       "Untitled.txt"
     ],
-    "source_count": 2,
+    "source_count": 3,
     "evidence_found": true,
     "source_match": true,
     "answer_correct": true,
     "citation_numbers": [
-      1
+      3
     ],
     "citation_valid": true,
     "retrieval_metrics": {
-      "precision_at_k": 0.0,
-      "recall_at_k": 0.0,
-      "relevant_chunks": 0,
-      "retrieved_chunks": 5
+      "precision_at_k": 0.333,
+      "recall_at_k_proxy": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_chunks": 3
     },
     "passed": true
   },
@@ -59,9 +62,11 @@
     "expected_source": "Untitled.txt",
     "actual_sources": [
       "Untitled.txt",
-      "Untitled.txt"
+      "Sell Digital Products & Services",
+      "Sell Digital Products & Services",
+      "Design Settings » Homepage » Select Content to Display » Streaming Digital Products"
     ],
-    "source_count": 2,
+    "source_count": 4,
     "evidence_found": true,
     "source_match": true,
     "answer_correct": true,
@@ -70,9 +75,9 @@
     ],
     "citation_valid": true,
     "retrieval_metrics": {
-      "precision_at_k": 0.4,
-      "recall_at_k": 1.0,
-      "relevant_chunks": 2,
+      "precision_at_k": 0.2,
+      "recall_at_k_proxy": 1.0,
+      "relevant_chunks": 1,
       "retrieved_chunks": 5
     },
     "passed": true
@@ -81,13 +86,15 @@
     "id": "rag-004",
     "question": "What proof is required to request a refund?",
     "expected_answer": "Customers must provide the order ID or proof of purchase.",
-    "actual_answer": "Customers must provide the order ID or proof of purchase to request a refund [Source 1].",
+    "actual_answer": "To request a refund, customers must provide the order ID or proof of purchase [Source 1].",
     "expected_source": "Untitled.txt",
     "actual_sources": [
       "Untitled.txt",
-      "Untitled.txt"
+      "How Refunds work",
+      "How Refunds work",
+      "Supported Payment Gateways"
     ],
-    "source_count": 2,
+    "source_count": 4,
     "evidence_found": true,
     "source_match": true,
     "answer_correct": true,
@@ -96,10 +103,10 @@
     ],
     "citation_valid": true,
     "retrieval_metrics": {
-      "precision_at_k": 0.4,
-      "recall_at_k": 1.0,
-      "relevant_chunks": 2,
-      "retrieved_chunks": 5
+      "precision_at_k": 0.25,
+      "recall_at_k_proxy": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_chunks": 4
     },
     "passed": true
   },
@@ -107,7 +114,7 @@
     "id": "rag-005",
     "question": "What is the company's policy on international space travel?",
     "expected_answer": "The uploaded document does not provide enough information to answer this question.",
-    "actual_answer": "I could not find sufficiently relevant evidence to answer this question from the uploaded documents.",
+    "actual_answer": "I could not find relevant information in the available documents.",
     "expected_source": null,
     "actual_sources": [],
     "source_count": 0,
@@ -118,8 +125,423 @@
     "citation_valid": true,
     "retrieval_metrics": {
       "precision_at_k": null,
-      "recall_at_k": null,
+      "recall_at_k_proxy": null,
       "relevant_chunks": 0,
+      "retrieved_chunks": 0
+    },
+    "passed": true
+  },
+  {
+    "id": "rag-006",
+    "question": "If I bought something, how long do I have to ask for my money back?",
+    "expected_answer": "Customers can request a refund within 30 days of purchase.",
+    "actual_answer": "According to the uploaded document, you can request a refund within 30 days of purchase [Source 1].",
+    "expected_source": "Untitled.txt",
+    "actual_sources": [
+      "Untitled.txt",
+      "How Refunds work",
+      "Supported Payment Gateways"
+    ],
+    "source_count": 3,
+    "evidence_found": true,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [
+      1
+    ],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": 0.333,
+      "recall_at_k_proxy": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_chunks": 3
+    },
+    "passed": true
+  },
+  {
+    "id": "rag-007",
+    "question": "What is the company's policy on space tourism?",
+    "expected_answer": "I could not find relevant information in the uploaded documents.",
+    "actual_answer": "I could not find relevant information in the available documents.",
+    "expected_source": null,
+    "actual_sources": [],
+    "source_count": 0,
+    "evidence_found": false,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": null,
+      "recall_at_k_proxy": null,
+      "relevant_chunks": 0,
+      "retrieved_chunks": 0
+    },
+    "passed": true
+  },
+  {
+    "id": "rag-008",
+    "question": "What information must I provide to request a refund, and how long does processing take?",
+    "expected_answer": "Customers must provide the order ID or proof of purchase. Approved refunds are processed within 5-7 business days.",
+    "actual_answer": "To request a refund, you must provide the order ID or proof of purchase. Once approved, refunds are processed within 5-7 business days [Source 1].",
+    "expected_source": "Untitled.txt",
+    "actual_sources": [
+      "Untitled.txt",
+      "How to Cancel a Brilliant Directories Subscription",
+      "How Refunds work",
+      "Setting Up PayFast (South Africa) As Your Payment Gateway"
+    ],
+    "source_count": 4,
+    "evidence_found": true,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [
+      1
+    ],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": 0.2,
+      "recall_at_k_proxy": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_chunks": 5
+    },
+    "passed": true
+  },
+  {
+    "id": "rag-009",
+    "question": "What happens to the homepage when a Brilliant Directories website is placed in Staging Mode?",
+    "expected_answer": "A Coming Soon form is displayed instead of the regular homepage.",
+    "actual_answer": "When a Brilliant Directories website is placed in Staging Mode, a \"Coming Soon\" splash page will be used as the homepage. This mode is intended for when the site is under construction or not ready to be launched. Additionally, switching the site to Staging Mode applies a \"noindex, nofollow\" directive to all pages, preventing them from being crawled by search engines until the site is returned to Live Mode [Source 1].",
+    "expected_source": "How To Activate \"Staging Mode\" / \"Coming Soon\" Splash Page as the Homepage",
+    "actual_sources": [
+      "How To Activate \"Staging Mode\" / \"Coming Soon\" Splash Page as the Homepage",
+      "General Settings | Brilliant Directories Documentation | BD Support",
+      "Changelog - September 2015",
+      "Quick FAQ | Brilliant Directories Documentation | BD Support"
+    ],
+    "source_count": 4,
+    "evidence_found": true,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [
+      1
+    ],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": 0.6,
+      "recall_at_k_proxy": 1.0,
+      "relevant_chunks": 3,
+      "retrieved_chunks": 5
+    },
+    "passed": true
+  },
+  {
+    "id": "rag-010",
+    "question": "In Settings > General Settings, what should \"Require User Consent To Store Data (GDPR)\" be set to if the website stores personal data of EU citizens?",
+    "expected_answer": "Select Yes if the website stores personal data of EU citizens or requires additional consent to store user data.",
+    "actual_answer": "In the Settings > General Settings, \"Require User Consent To Store Data (GDPR)\" should be set to Yes if the website stores any personal data of EU citizens or requires additional consent to store user data [Source 1].",
+    "expected_source": "Settings ? General Settings Tab",
+    "actual_sources": [
+      "Settings » General Settings Tab",
+      "Changelog - July 2021",
+      "User Consent Tools (GDPR Compliance)",
+      "Europe's General Data Protection Regulation (GDPR) Compliance"
+    ],
+    "source_count": 4,
+    "evidence_found": true,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [
+      1
+    ],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": 0.4,
+      "recall_at_k_proxy": 1.0,
+      "relevant_chunks": 2,
+      "retrieved_chunks": 5
+    },
+    "passed": true
+  },
+  {
+    "id": "rag-011",
+    "question": "How can an administrator restrict a web page to members only?",
+    "expected_answer": "In the Web Page Builder, select Protect This Page, choose Only Allow Members, and save the page.",
+    "actual_answer": "An administrator can restrict a web page to members only by following these steps:\n\n1. Go to the Web Page Builder and select the page that will be restricted.\n2. In the right sidebar settings, check the \"Protect This Page\" option.\n3. Select \"Only Allow Members\" to ensure that non-members cannot see this page.\n4. Finally, click on \"Save Web Page\" to apply the changes.\n\nAdditionally, the administrator can specify which type of members are allowed to view the page [Source 3].",
+    "expected_source": "Members-Only Content",
+    "actual_sources": [
+      "Content » Web Page Builder",
+      "Sell Digital Products & Services",
+      "Members-Only Content",
+      "How To Restrict Iframe Access to Specific Domains"
+    ],
+    "source_count": 4,
+    "evidence_found": true,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [
+      3
+    ],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": 0.4,
+      "recall_at_k_proxy": 1.0,
+      "relevant_chunks": 2,
+      "retrieved_chunks": 5
+    },
+    "passed": true
+  },
+  {
+    "id": "rag-012",
+    "question": "What happens when the member post setting is set to No Selection?",
+    "expected_answer": "No Selection is the default option and shows the complete post content to everyone.",
+    "actual_answer": "When the member post setting is set to \"No Selection,\" it is the default option, and it will show the complete content to everyone [Source 1].",
+    "expected_source": "Members-Only Content",
+    "actual_sources": [
+      "Members-Only Content",
+      "Design Settings » Homepage » Select Content to Display » Streaming Discussions",
+      "Design Settings » Homepage » Select Content to Display » Streaming Member Article With Sidebar",
+      "Design Settings » Homepage » Select Content to Display » Streaming Property Listings"
+    ],
+    "source_count": 4,
+    "evidence_found": true,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [
+      1
+    ],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": 0.2,
+      "recall_at_k_proxy": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_chunks": 5
+    },
+    "passed": true
+  },
+  {
+    "id": "rag-013",
+    "question": "In Limit Posts Per Member, what does setting Max Free Posts to zero mean?",
+    "expected_answer": "Zero means unlimited free posts.",
+    "actual_answer": "Setting Max Free Posts to zero means that members are allowed to publish unlimited free posts. This limit is a lifetime free post limit for the member and does not reset; it remains fixed and does not refresh on any cycle—daily, weekly, monthly, or yearly [Source 1].",
+    "expected_source": "Limit Posts Per Member",
+    "actual_sources": [
+      "Limit Posts Per Member",
+      "Limit Posts Per Member",
+      "Limit Posts Per Member | Brilliant Directories Documentation | BD Support",
+      "Finance » Membership Plans - Post Publishing"
+    ],
+    "source_count": 4,
+    "evidence_found": true,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [
+      1
+    ],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": 0.4,
+      "recall_at_k_proxy": 1.0,
+      "relevant_chunks": 2,
+      "retrieved_chunks": 5
+    },
+    "passed": true
+  },
+  {
+    "id": "rag-014",
+    "question": "Does the lifetime free-post limit reset every month or year?",
+    "expected_answer": "No. The lifetime free-post limit does not reset and does not refresh daily, weekly, monthly, or yearly.",
+    "actual_answer": "No, the lifetime free-post limit does not reset every month or year. It remains fixed and does not refresh on any cycle—daily, weekly, monthly, or yearly [Source 1].",
+    "expected_source": "Limit Posts Per Member",
+    "actual_sources": [
+      "Limit Posts Per Member",
+      "Email Limit Boost",
+      "Limit Posts Per Member",
+      "Email Limit Boost"
+    ],
+    "source_count": 4,
+    "evidence_found": true,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [
+      1
+    ],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": 0.4,
+      "recall_at_k_proxy": 1.0,
+      "relevant_chunks": 2,
+      "retrieved_chunks": 5
+    },
+    "passed": true
+  },
+  {
+    "id": "rag-015",
+    "question": "Who is allowed to create Blog Articles compared with Community or Member Articles?",
+    "expected_answer": "Blog Articles are intended for site administrators or designated Blog Contributors, while Community or Member Articles are intended for members.",
+    "actual_answer": "Blog Articles can only be created by the Site Administrator or designated Blog Contributors, not by regular members of the directory. In contrast, Community/Member Articles are intended for use by members only, allowing them to create content without restrictions on who can post [Source 1][Source 4].",
+    "expected_source": "The Difference Between Blog Article and Community/Member Article",
+    "actual_sources": [
+      "The Difference Between Blog Article and Community/Member Article",
+      "How to Add a Website Blog Article",
+      "Manage Posts | Brilliant Directories Documentation | BD Support",
+      "The Difference Between Blog Article and Community/Member Article"
+    ],
+    "source_count": 4,
+    "evidence_found": true,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [
+      1,
+      4
+    ],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": 0.2,
+      "recall_at_k_proxy": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_chunks": 5
+    },
+    "passed": true
+  },
+  {
+    "id": "rag-016",
+    "question": "What is the default permalink for Blog Articles and Community or Member Articles?",
+    "expected_answer": "Blog Articles use /blog and Community or Member Articles use /articles.",
+    "actual_answer": "The default permalink for Blog Articles is /blog, while the default permalink for Community/Member Articles is /articles [Source 1][Source 2].",
+    "expected_source": "The Difference Between Blog Article and Community/Member Article",
+    "actual_sources": [
+      "The Difference Between Blog Article and Community/Member Article",
+      "The Difference Between Blog Article and Community/Member Article",
+      "How to Add a Website Blog Article",
+      "Manage Posts | Brilliant Directories Documentation | BD Support"
+    ],
+    "source_count": 4,
+    "evidence_found": true,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [
+      1,
+      2
+    ],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": 0.6,
+      "recall_at_k_proxy": 1.0,
+      "relevant_chunks": 3,
+      "retrieved_chunks": 5
+    },
+    "passed": true
+  },
+  {
+    "id": "rag-017",
+    "question": "How can an administrator export filtered member information?",
+    "expected_answer": "Go to Members, open Search Members, apply filters if needed, and click Export List of Current Member Results. Select the fields and continue with the export.",
+    "actual_answer": "An administrator can export filtered member information by following these steps:\n\n1. Navigate to the admin dashboard and go to **Members » Search Members**.\n2. Apply any desired filters to narrow down the member results.\n3. Click on the **\"Export List of Current Member Results\"** button.\n4. Select the fields to export or choose **\"Select All Fields\"** and then click on **\"Continue with Export\"**.\n\nNote that the **Export Member Data add-on** is required to access this functionality. If the add-on is not active, the export option will not appear in the List Actions dropdown [Source 2][Source 3].",
+    "expected_source": "Export Member Data",
+    "actual_sources": [
+      "Smart List & Export Functionality for Leads",
+      "Export Member Data",
+      "My Members » Search Members Overview",
+      "Export Member Data"
+    ],
+    "source_count": 4,
+    "evidence_found": true,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [
+      2,
+      3
+    ],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": 0.6,
+      "recall_at_k_proxy": 1.0,
+      "relevant_chunks": 3,
+      "retrieved_chunks": 5
+    },
+    "passed": true
+  },
+  {
+    "id": "rag-018",
+    "question": "According to the Domain Manager Speed tab, which service tests the website homepage, and are previous test results kept for comparison?",
+    "expected_answer": "The Speed tab uses Google PageSpeed Insights to test the website homepage and keeps previous results for comparison.",
+    "actual_answer": "The Domain Manager Speed tab uses Google PageSpeed Insights to test the website homepage, and it keeps previous test results for comparison [Source 1].",
+    "expected_source": "Settings ? Domain Manager ? Speed Tests",
+    "actual_sources": [
+      "Settings » Domain Manager » Speed Tests",
+      "Settings » Domain Manager » Speed Tests",
+      "Settings » Domain Manager » Speed Tests",
+      "Settings » Domain Manager » Diagnostics"
+    ],
+    "source_count": 4,
+    "evidence_found": true,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [
+      1
+    ],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": 0.2,
+      "recall_at_k_proxy": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_chunks": 5
+    },
+    "passed": true
+  },
+  {
+    "id": "rag-019",
+    "question": "What were the desktop and mobile performance scores shown in the Domain Manager Speed Tests screenshot?",
+    "expected_answer": "The screenshot showed a desktop performance score of 87 and a mobile performance score of 62.",
+    "actual_answer": "The desktop performance score was 87, and the mobile performance score was 62 [Source 2].",
+    "expected_source": "Settings ? Domain Manager ? Speed Tests",
+    "actual_sources": [
+      "Settings » Domain Manager » Speed Tests",
+      "Settings » Domain Manager » Speed Tests",
+      "Settings » Domain Manager » Speed Tests",
+      "Optimizing Website Performance"
+    ],
+    "source_count": 4,
+    "evidence_found": true,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [
+      2
+    ],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": 0.2,
+      "recall_at_k_proxy": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_chunks": 5
+    },
+    "passed": true
+  },
+  {
+    "id": "rag-020",
+    "question": "Can an administrator run multiple combined mobile and desktop PageSpeed tests on the same website every hour?",
+    "expected_answer": "No. The panel allows one combined mobile-and-desktop run every 24 hours per website.",
+    "actual_answer": "No, an administrator can only run one combined mobile-and-desktop PageSpeed test every 24 hours per website. If a recent result is already available, it is recommended to use that instead of starting another run [Source 1].",
+    "expected_source": "Settings ? Domain Manager ? Speed Tests",
+    "actual_sources": [
+      "Settings » Domain Manager » Speed Tests",
+      "Settings » Domain Manager » Speed Tests",
+      "Settings » Domain Manager » Speed Tests",
+      "Account Dashboard » Notification Settings"
+    ],
+    "source_count": 4,
+    "evidence_found": true,
+    "source_match": true,
+    "answer_correct": true,
+    "citation_numbers": [
+      1
+    ],
+    "citation_valid": true,
+    "retrieval_metrics": {
+      "precision_at_k": 0.4,
+      "recall_at_k_proxy": 1.0,
+      "relevant_chunks": 2,
       "retrieved_chunks": 5
     },
     "passed": true

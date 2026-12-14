@@ -1,4 +1,3 @@
-
 [
   {
     "id": "rag-001",
@@ -6,37 +5,268 @@
     "expected_answer": "Customers can request a refund within 30 days of purchase.",
     "expected_behavior": "answer_from_context",
     "expected_source": "Untitled.txt",
-    "relevant_chunk_keywords": ["30 days", "purchase"]
+    "relevant_chunk_keywords": [
+      "30 days",
+      "purchase"
+    ]
   },
-{
-  "id": "rag-002",
-  "question": "How long does it take to process an approved refund?",
-  "expected_answer": "Approved refunds are processed within 5-7 business days.",
-  "expected_behavior": "answer_from_context",
-  "expected_source": "Untitled.txt",
-  "relevant_chunk_keywords": ["5-7 business days", "approved refund"]
-},
-{
-  "id": "rag-003",
-  "question": "Can customers return digital products after downloading them?",
-  "expected_answer": "Digital products are non-refundable after download, unless required by applicable law.",
-  "expected_behavior": "answer_from_context",
-  "expected_source": "Untitled.txt",
-  "relevant_chunk_keywords": ["digital products", "non-refundable", "download"]
-},
-{
-  "id": "rag-004",
-  "question": "What proof is required to request a refund?",
-  "expected_answer": "Customers must provide the order ID or proof of purchase.",
-  "expected_behavior": "answer_from_context",
-  "expected_source": "Untitled.txt",
-  "relevant_chunk_keywords": ["order ID", "proof of purchase"]
-},
+  {
+    "id": "rag-002",
+    "question": "How long does it take to process an approved refund?",
+    "expected_answer": "Approved refunds are processed within 5-7 business days.",
+    "expected_behavior": "answer_from_context",
+    "expected_source": "Untitled.txt",
+    "relevant_chunk_keywords": [
+      "5-7 business days",
+      "approved refund"
+    ]
+  },
+  {
+    "id": "rag-003",
+    "question": "Can customers return digital products after downloading them?",
+    "expected_answer": "Digital products are non-refundable after download, unless required by applicable law.",
+    "expected_behavior": "answer_from_context",
+    "expected_source": "Untitled.txt",
+    "relevant_chunk_keywords": [
+      "digital products",
+      "non-refundable",
+      "download"
+    ]
+  },
+  {
+    "id": "rag-004",
+    "question": "What proof is required to request a refund?",
+    "expected_answer": "Customers must provide the order ID or proof of purchase.",
+    "expected_behavior": "answer_from_context",
+    "expected_source": "Untitled.txt",
+    "relevant_chunk_keywords": [
+      "order ID",
+      "proof of purchase"
+    ]
+  },
   {
     "id": "rag-005",
     "question": "What is the company's policy on international space travel?",
     "expected_answer": "The uploaded document does not provide enough information to answer this question.",
     "expected_behavior": "abstain_if_unsupported",
-    "expected_source": null
+    "expected_source": null,
+    "relevant_chunk_keywords": []
+  },
+  {
+    "id": "rag-006",
+    "question": "If I bought something, how long do I have to ask for my money back?",
+    "expected_answer": "Customers can request a refund within 30 days of purchase.",
+    "expected_behavior": "answer_from_context",
+    "expected_source": "Untitled.txt",
+    "relevant_chunk_keywords": [
+      "30 days",
+      "purchase"
+    ]
+  },
+  {
+    "id": "rag-007",
+    "question": "What is the company's policy on space tourism?",
+    "expected_answer": "I could not find relevant information in the uploaded documents.",
+    "expected_behavior": "abstain_if_unsupported",
+    "expected_source": null,
+    "relevant_chunk_keywords": []
+  },
+  {
+    "id": "rag-008",
+    "question": "What information must I provide to request a refund, and how long does processing take?",
+    "expected_answer": "Customers must provide the order ID or proof of purchase. Approved refunds are processed within 5-7 business days.",
+    "expected_behavior": "answer_from_context",
+    "expected_source": "Untitled.txt",
+    "relevant_chunk_keywords": [
+      "order ID",
+      "proof of purchase",
+      "5-7 business days"
+    ]
+  },
+  {
+    "id": "rag-009",
+    "question": "What happens to the homepage when a Brilliant Directories website is placed in Staging Mode?",
+    "expected_answer": "A Coming Soon form is displayed instead of the regular homepage.",
+    "expected_behavior": "answer_from_context",
+    "expected_source": "How To Activate \"Staging Mode\" / \"Coming Soon\" Splash Page as the Homepage",
+    "required_answer_keywords": [
+      "Coming Soon",
+      "homepage"
+    ],
+    "relevant_chunk_keywords": [
+      "Staging Mode",
+      "Coming Soon"
+    ]
+  },
+  {
+    "id": "rag-010",
+    "question": "In Settings > General Settings, what should \"Require User Consent To Store Data (GDPR)\" be set to if the website stores personal data of EU citizens?",
+    "expected_answer": "Select Yes if the website stores personal data of EU citizens or requires additional consent to store user data.",
+    "expected_behavior": "answer_from_context",
+    "expected_source": "Settings ? General Settings Tab",
+    "required_answer_keywords": [
+      "yes",
+      "EU citizens",
+      "personal data"
+    ],
+    "relevant_chunk_keywords": [
+      "EU citizens",
+      "personal data"
+    ]
+  },
+  {
+    "id": "rag-011",
+    "question": "How can an administrator restrict a web page to members only?",
+    "expected_answer": "In the Web Page Builder, select Protect This Page, choose Only Allow Members, and save the page.",
+    "expected_behavior": "answer_from_context",
+    "expected_source": "Members-Only Content",
+    "required_answer_keywords": [
+      "Protect This Page",
+      "Only Allow Members"
+    ],
+    "relevant_chunk_keywords": [
+      "Protect This Page",
+      "Only Allow Members"
+    ]
+  },
+  {
+    "id": "rag-012",
+    "question": "What happens when the member post setting is set to No Selection?",
+    "expected_answer": "No Selection is the default option and shows the complete post content to everyone.",
+    "expected_behavior": "answer_from_context",
+    "expected_source": "Members-Only Content",
+    "required_answer_keywords": [
+      "default option",
+      "everyone"
+    ],
+    "relevant_chunk_keywords": [
+      "No Selection",
+      "complete content"
+    ]
+  },
+  {
+    "id": "rag-013",
+    "question": "In Limit Posts Per Member, what does setting Max Free Posts to zero mean?",
+    "expected_answer": "Zero means unlimited free posts.",
+    "expected_behavior": "answer_from_context",
+    "expected_source": "Limit Posts Per Member",
+    "required_answer_keywords": [
+      "unlimited",
+      "free posts"
+    ],
+    "relevant_chunk_keywords": [
+      "Max Free Posts",
+      "unlimited free posts"
+    ]
+  },
+  {
+    "id": "rag-014",
+    "question": "Does the lifetime free-post limit reset every month or year?",
+    "expected_answer": "No. The lifetime free-post limit does not reset and does not refresh daily, weekly, monthly, or yearly.",
+    "expected_behavior": "answer_from_context",
+    "expected_source": "Limit Posts Per Member",
+    "required_answer_keywords": [
+      "does not reset",
+      "lifetime"
+    ],
+    "relevant_chunk_keywords": [
+      "lifetime",
+      "does not reset"
+    ]
+  },
+  {
+    "id": "rag-015",
+    "question": "Who is allowed to create Blog Articles compared with Community or Member Articles?",
+    "expected_answer": "Blog Articles are intended for site administrators or designated Blog Contributors, while Community or Member Articles are intended for members.",
+    "expected_behavior": "answer_from_context",
+    "expected_source": "The Difference Between Blog Article and Community/Member Article",
+    "required_answer_keywords": [
+      "Site Administrator",
+      "members"
+    ],
+    "relevant_chunk_keywords": [
+      "Site Administrator",
+      "members"
+    ]
+  },
+  {
+    "id": "rag-016",
+    "question": "What is the default permalink for Blog Articles and Community or Member Articles?",
+    "expected_answer": "Blog Articles use /blog and Community or Member Articles use /articles.",
+    "expected_behavior": "answer_from_context",
+    "expected_source": "The Difference Between Blog Article and Community/Member Article",
+    "required_answer_keywords": [
+      "/blog",
+      "/articles"
+    ],
+    "relevant_chunk_keywords": [
+      "/blog",
+      "/articles"
+    ]
+  },
+  {
+    "id": "rag-017",
+    "question": "How can an administrator export filtered member information?",
+    "expected_answer": "Go to Members, open Search Members, apply filters if needed, and click Export List of Current Member Results. Select the fields and continue with the export.",
+    "expected_behavior": "answer_from_context",
+    "expected_source": "Export Member Data",
+    "required_answer_keywords": [
+      "Search Members",
+      "Export List of Current Member Results"
+    ],
+    "relevant_chunk_keywords": [
+      "Search Members",
+      "Export List of Current Member Results"
+    ]
+  },
+  {
+    "id": "rag-018",
+    "question": "According to the Domain Manager Speed tab, which service tests the website homepage, and are previous test results kept for comparison?",
+    "expected_answer": "The Speed tab uses Google PageSpeed Insights to test the website homepage and keeps previous results for comparison.",
+    "expected_behavior": "answer_from_context",
+    "expected_source": "Settings ? Domain Manager ? Speed Tests",
+    "required_answer_keywords": [
+      "Google PageSpeed Insights",
+      "homepage",
+      "previous test results",
+      "comparison"
+    ],
+    "relevant_chunk_keywords": [
+      "Google PageSpeed Insights",
+      "homepage"
+    ]
+  },
+  {
+    "id": "rag-019",
+    "question": "What were the desktop and mobile performance scores shown in the Domain Manager Speed Tests screenshot?",
+    "expected_answer": "The screenshot showed a desktop performance score of 87 and a mobile performance score of 62.",
+    "expected_behavior": "answer_from_context",
+    "expected_source": "Settings ? Domain Manager ? Speed Tests",
+    "required_answer_keywords": [
+      "87",
+      "62"
+    ],
+    "relevant_chunk_keywords": [
+      "Desktop Performance",
+      "Mobile Performance",
+      "87",
+      "62"
+    ]
+  },
+  {
+    "id": "rag-020",
+    "question": "Can an administrator run multiple combined mobile and desktop PageSpeed tests on the same website every hour?",
+    "expected_answer": "No. The panel allows one combined mobile-and-desktop run every 24 hours per website.",
+    "expected_behavior": "answer_from_context",
+    "expected_source": "Settings ? Domain Manager ? Speed Tests",
+    "required_answer_keywords": [
+      "24 hours",
+      "one"
+    ],
+    "relevant_chunk_keywords": [
+      "24 hours",
+      "mobile",
+      "desktop"
+    ]
   }
 ]

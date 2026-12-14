@@ -1,11 +1,17 @@
 
 import json
 import re
+import sys
 from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+PROJECT_ROOT = BASE_DIR.parent
+
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
 
 from app.services.answer_service import AnswerService
 from app.services.vector_store import VectorStore
-
 
 BASE_DIR = Path(__file__).resolve().parent
 TEST_CASES_PATH = BASE_DIR / "rag_test_cases.json"
@@ -19,79 +25,120 @@ def load_test_cases():
 
 
 def normalize(text):
-    """Normalize text for case-insensitive keyword checks."""
+    """Normalize text for case-insensitive checks."""
     return re.sub(r"\s+", " ", str(text).lower()).strip()
 
 
+def normalize_source_title(text):
+    """Normalize punctuation and spacing in source titles."""
+    return " ".join(re.findall(r"[a-z0-9]+", str(text).lower()))
+
+
+def tokenize(text):
+    """Extract alphanumeric words for flexible keyword matching."""
+    return re.findall(r"[a-z0-9]+", normalize(text))
+
+
+def contains_any(text, phrases):
+    """Return True when at least one phrase occurs in the text."""
+    return any(normalize(phrase) in normalize(text) for phrase in phrases)
+
+
 def is_relevant(chunk_text, keywords):
-    """Return True when every configured keyword occurs in a chunk."""
-    chunk_text = normalize(chunk_text)
-    return bool(keywords) and all(
-        normalize(keyword) in chunk_text for keyword in keywords
-    )
+    """Check whether a chunk contains all required keyword phrases."""
+    chunk_words = set(tokenize(chunk_text))
+
+    if not keywords:
+        return False
+
+    for keyword in keywords:
+        keyword_words = tokenize(keyword)
+
+        if not keyword_words:
+            return False
+
+        if not all(word in chunk_words for word in keyword_words):
+            return False
+
+    return True
 
 
 def calculate_retrieval_metrics(results, keywords):
     """
-    Calculate Precision@K and Recall@K using keyword-based relevance.
+    Calculate keyword-based Precision@K and a limited Recall@K proxy.
 
-    Precision@K = relevant retrieved chunks / retrieved chunks
-    Recall@K = relevant retrieved chunks / known relevant retrieved-set chunks
-
-    Note: With keyword labels alone, this is an approximate evaluation.
-    True Recall@K requires knowing all relevant chunks in the corpus.
+    This recall value is a proxy, not true corpus-wide recall.
     """
+    retrieved_count = len(results)
+
     if not keywords:
         return {
             "precision_at_k": None,
-            "recall_at_k": None,
+            "recall_at_k_proxy": None,
             "relevant_chunks": 0,
-            "retrieved_chunks": len(results),
+            "retrieved_chunks": retrieved_count,
         }
 
     relevant_count = sum(
-        1 for result in results
+        1
+        for result in results
         if is_relevant(result.get("text", ""), keywords)
     )
 
-    retrieved_count = len(results)
-
     precision = (
         relevant_count / retrieved_count
-        if retrieved_count else 0.0
+        if retrieved_count
+        else 0.0
     )
 
-    # This is a proxy, not true corpus-wide Recall@K.
-    # We assume one relevant evidence chunk is expected per test case.
-    recall = min(relevant_count / 1, 1.0)
+    # Proxy: assumes at least one relevant evidence chunk is expected.
+    recall_proxy = 1.0 if relevant_count > 0 else 0.0
 
     return {
         "precision_at_k": round(precision, 3),
-        "recall_at_k": round(recall, 3),
+        "recall_at_k_proxy": round(recall_proxy, 3),
         "relevant_chunks": relevant_count,
         "retrieved_chunks": retrieved_count,
     }
 
 
 def check_answer(case, answer, sources):
-    """Check answer keywords for supported questions."""
+    """
+    Check required facts rather than requiring an exact sentence match.
+
+    These checks are tailored to the facts in the current test dataset.
+    """
     question_id = case["id"]
     answer_text = normalize(answer)
 
-    if question_id == "rag-001":
-        return "30 days" in answer_text
-
-    if question_id == "rag-002":
-        return (
-            "5-7 business days" in answer_text
-            or "5–7 business days" in answer_text
-            or (
-                "5" in answer_text
-                and "7" in answer_text
-                and "business days" in answer_text
-            )
+    # Refund request deadline: original question and paraphrase.
+    if question_id in ("rag-001", "rag-006"):
+        has_deadline = contains_any(
+            answer_text,
+            ["30 days", "thirty days"],
+        )
+        has_purchase_context = contains_any(
+            answer_text,
+            ["purchase", "bought", "buying", "bought something"],
         )
 
+        return has_deadline and has_purchase_context
+
+    # Refund processing time.
+    if question_id == "rag-002":
+        has_duration = contains_any(
+            answer_text,
+            [
+                "5-7 business days",
+                "5–7 business days",
+                "5 to 7 business days",
+                "five to seven business days",
+            ],
+        )
+
+        return has_duration and "refund" in answer_text
+
+    # Digital products: refund restriction, download, and legal exception.
     if question_id == "rag-003":
         refund_terms = [
             "non-refundable",
@@ -101,19 +148,21 @@ def check_answer(case, answer, sources):
             "can't return",
             "cannot be returned",
             "not eligible for a refund",
+            "not eligible for refund",
+            "cannot get a refund",
+            "cannot be refunded",
         ]
 
-        has_refund_term = any(
-            term in answer_text for term in refund_terms
-        )
+        has_refund_term = contains_any(answer_text, refund_terms)
         has_download = "download" in answer_text
-        has_legal_exception = any(
-            term in answer_text
-            for term in [
+        has_legal_exception = contains_any(
+            answer_text,
+            [
                 "applicable law",
                 "required by law",
                 "legal requirement",
-            ]
+                "unless the law requires",
+            ],
         )
 
         return (
@@ -122,12 +171,48 @@ def check_answer(case, answer, sources):
             and has_legal_exception
         )
 
+    # Required proof for a refund.
     if question_id == "rag-004":
-        return (
-            "order id" in answer_text
-            or "proof of purchase" in answer_text
+        has_order_id = contains_any(
+            answer_text,
+            ["order id", "order number"],
+        )
+        has_proof_of_purchase = "proof of purchase" in answer_text
+
+        return has_order_id or has_proof_of_purchase
+
+    # Combined question: proof AND processing time must both be answered.
+    if question_id == "rag-008":
+        has_order_id = contains_any(
+            answer_text,
+            ["order id", "order number"],
+        )
+        has_proof_of_purchase = "proof of purchase" in answer_text
+
+        has_required_proof = has_order_id or has_proof_of_purchase
+
+        has_duration = contains_any(
+            answer_text,
+            [
+                "5-7 business days",
+                "5–7 business days",
+                "5 to 7 business days",
+                "five to seven business days",
+            ],
         )
 
+        return has_required_proof and has_duration
+
+    # For future test cases, use their configured required keywords.
+    required_keywords = case.get("required_answer_keywords", [])
+
+    if required_keywords:
+        return all(
+            contains_any(answer_text, [keyword])
+            for keyword in required_keywords
+        )
+
+    # Unknown supported test cases should not pass automatically.
     return False
 
 
@@ -154,7 +239,7 @@ def check_citations(answer, source_count, expected_behavior):
 
 
 def evaluate_case(case, answer_service, vector_store):
-    """Run answer checks and retrieval metrics for one test case."""
+    """Run answer, citation, source, and retrieval checks."""
     question = case["question"]
     expected_behavior = case["expected_behavior"]
     expected_source = case.get("expected_source")
@@ -165,7 +250,6 @@ def evaluate_case(case, answer_service, vector_store):
     # Run the application's normal RAG answer pipeline.
     response = answer_service.answer_question(question)
 
-    # Support common response shapes from the application.
     if isinstance(response, dict):
         answer = response.get("answer", "")
         sources = response.get("sources", [])
@@ -176,8 +260,11 @@ def evaluate_case(case, answer_service, vector_store):
     if not isinstance(answer, str):
         answer = str(answer)
 
-    # Independently retrieve chunks for retrieval-quality evaluation.
-    retrieval_results = vector_store.search(question, top_k=TOP_K)
+    # Independently retrieve chunks for retrieval evaluation.
+    retrieval_results = vector_store.search(
+        question,
+        top_k=TOP_K,
+    )
 
     metrics = calculate_retrieval_metrics(
         retrieval_results,
@@ -195,7 +282,11 @@ def evaluate_case(case, answer_service, vector_store):
         evidence_found = len(sources) > 0
 
         source_match = (
-            expected_source in source_names
+            any(
+                normalize_source_title(expected_source)
+                == normalize_source_title(name)
+                for name in source_names
+            )
             if expected_source
             else evidence_found
         )
@@ -216,7 +307,7 @@ def evaluate_case(case, answer_service, vector_store):
         ])
 
     else:
-        # Unsupported questions should abstain rather than guess.
+        # Unsupported questions should be answered with an abstention.
         abstention_phrases = [
             "could not find",
             "cannot determine",
@@ -225,9 +316,11 @@ def evaluate_case(case, answer_service, vector_store):
             "don't have enough information",
             "do not have enough information",
             "unable to answer",
+            "no relevant information",
         ]
 
         answer_lower = normalize(answer)
+
         abstained = any(
             phrase in answer_lower
             for phrase in abstention_phrases
@@ -261,10 +354,14 @@ def evaluate_case(case, answer_service, vector_store):
 
     if metrics["precision_at_k"] is not None:
         print(f"Precision@{TOP_K}: {metrics['precision_at_k']:.3f}")
-        print(f"Recall@{TOP_K} (proxy): {metrics['recall_at_k']:.3f}")
         print(
-            f"Relevant retrieved chunks: "
-            f"{metrics['relevant_chunks']}/{metrics['retrieved_chunks']}"
+            f"Recall@{TOP_K} (proxy): "
+            f"{metrics['recall_at_k_proxy']:.3f}"
+        )
+        print(
+            "Relevant retrieved chunks: "
+            f"{metrics['relevant_chunks']}/"
+            f"{metrics['retrieved_chunks']}"
         )
     else:
         print("Retrieval metrics: N/A (no relevance keywords configured)")
@@ -314,20 +411,27 @@ def main():
 
     if supported_metrics:
         avg_precision = sum(
-            item["precision_at_k"] for item in supported_metrics
+            item["precision_at_k"]
+            for item in supported_metrics
         ) / len(supported_metrics)
 
-        avg_recall_proxy = sum(
-            item["recall_at_k"] for item in supported_metrics
-        ) / len(supported_metrics)
+        recall_proxies = [
+            item["recall_at_k_proxy"]
+            for item in supported_metrics
+            if item["recall_at_k_proxy"] is not None
+        ]
 
         print(f"Average Precision@{TOP_K}: {avg_precision:.3f}")
-        print(
-            f"Average Recall@{TOP_K} (proxy): "
-            f"{avg_recall_proxy:.3f}"
-        )
+
+        if recall_proxies:
+            avg_recall_proxy = sum(recall_proxies) / len(recall_proxies)
+            print(
+                f"Average Recall@{TOP_K} (proxy): "
+                f"{avg_recall_proxy:.3f}"
+            )
 
     output_path = BASE_DIR / "rag_evaluation_results.json"
+
     with output_path.open("w", encoding="utf-8") as file:
         json.dump(results, file, indent=2, ensure_ascii=False)
 

@@ -1,0 +1,51 @@
+﻿CLIENT: Cedar Retail Group
+PROJECT: Multi-Location Business Directory
+MEETING: Initial discovery
+PARTICIPANTS: Marketing Manager, Regional Operations Lead, AI Consultant
+
+Marketing Manager:
+We operate retail branches in several cities. Our current website has a basic contact page, but customers struggle to find the correct branch. We want a directory of our locations.
+
+AI Consultant:
+What information should each location page contain?
+
+Marketing Manager:
+Branch name, address, phone number, opening hours, services, photos, and a map or directions link. We need administrators to add and update locations without asking developers.
+
+Regional Operations Lead:
+Each branch has a manager and a team. We would like to show staff profiles on the relevant location page. Some staff work across multiple branches.
+
+AI Consultant:
+Do you need location-specific enquiry forms?
+
+Marketing Manager:
+Yes. Customers should be able to submit an enquiry and select a branch. The enquiry should reach the right branch team. We also want a central administrator to see all enquiries.
+
+Regional Operations Lead:
+We need to know whether enquiries can be routed automatically based on the selected branch. We also need a way to export enquiry records for reporting.
+
+AI Consultant:
+Do you have an existing CRM?
+
+Marketing Manager:
+We use a third-party CRM, but the integration method and API access are not yet confirmed. Please list the information required to estimate that integration separately.
+
+Regional Operations Lead:
+We have around 25 locations now. We may add more later. The system should be maintainable as the directory grows.
+
+AI Consultant:
+Do you require online booking, payments, or inventory management?
+
+Marketing Manager:
+No. Those are not part of this project. We only need location discovery and enquiry management in the initial release.
+
+Marketing Manager:
+Our design team will provide brand assets, location data, and photographs. We want to review the design before the full directory is populated.
+
+AI Consultant:
+Do you have a fixed launch date or budget?
+
+Marketing Manager:
+Neither is approved yet. Please provide task-level estimates and clearly list assumptions and dependencies.
+
+END OF MEETING

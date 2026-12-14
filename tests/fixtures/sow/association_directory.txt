@@ -1,0 +1,51 @@
+﻿CLIENT: Meridian Professional Association
+PROJECT: Member Directory and Membership Website
+MEETING: Initial discovery
+PARTICIPANTS: Association Director, Membership Coordinator, AI Consultant
+
+Association Director:
+We represent professionals across several industries. Our current website is outdated, and members have difficulty finding other professionals. We want a modern membership website with a searchable member directory.
+
+AI Consultant:
+What information should appear in member profiles?
+
+Membership Coordinator:
+Name, professional title, organization, location, areas of expertise, and a short biography. Members should be able to update their own profile information, subject to moderation.
+
+Association Director:
+We have three membership categories: student, individual, and corporate. Each category has different benefits. We need to understand whether the platform can represent these categories and their access permissions.
+
+AI Consultant:
+Should the directory be public or restricted to members?
+
+Association Director:
+Basic profiles should be visible publicly, but contact details and some member-only resources should be restricted to authenticated members. We need the access rules documented before implementation.
+
+Membership Coordinator:
+We also organize events. We want an events page where administrators can publish upcoming events and members can register their interest.
+
+AI Consultant:
+Do you need online payments or automated membership renewals?
+
+Association Director:
+Potentially in a later phase. For this project, please document the available payment and renewal capabilities, but do not include them as confirmed deliverables until we verify the platform settings and requirements.
+
+Membership Coordinator:
+Our team needs an administrator workflow to review profile changes before publication. We also need to import our existing member records from a spreadsheet.
+
+AI Consultant:
+Do you have the member spreadsheet and the data fields documented?
+
+Membership Coordinator:
+We can provide a sample spreadsheet. Some records may be incomplete, so we need a validation and data-cleaning step.
+
+Association Director:
+We want a responsive website. We will provide branding and sample content. We have not selected a launch date.
+
+AI Consultant:
+What is excluded from the first release?
+
+Association Director:
+A dedicated mobile app, custom video conferencing, and a complete replacement of our internal finance system.
+
+END OF MEETING

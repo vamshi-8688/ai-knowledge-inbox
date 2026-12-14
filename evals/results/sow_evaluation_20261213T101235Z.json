@@ -1,0 +1,38 @@
+{
+  "run_id": "20261213T101235Z",
+  "model": "gpt-4o-mini",
+  "started_at": "2026-12-13T10:12:35.815692+00:00",
+  "scenarios": [
+    {
+      "scenario": "customer_portal",
+      "project_id": "customer_portal-20261213T101235Z",
+      "error": "1 validation error for TaskEstimate\nconfidence\n  Input should be 'low', 'medium' or 'high' [type=literal_error, input_value='Medium', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error",
+      "passed": false,
+      "checks": []
+    },
+    {
+      "scenario": "association_directory",
+      "project_id": "association_directory-20261213T101235Z",
+      "error": "1 validation error for TaskEstimate\nconfidence\n  Input should be 'low', 'medium' or 'high' [type=literal_error, input_value='Medium', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error",
+      "passed": false,
+      "checks": []
+    },
+    {
+      "scenario": "multi_location_directory",
+      "project_id": "multi_location_directory-20261213T101235Z",
+      "error": "1 validation error for ScopeResult\ndeliverables.1\n  Input should be a valid string [type=string_type, input_value={'directory': ['Branch na... for enquiry records.']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type",
+      "passed": false,
+      "checks": []
+    }
+  ],
+  "follow_up": null,
+  "summary": {
+    "scenario_count": 3,
+    "successful_scenarios": 0,
+    "total_checks": 0,
+    "passed_checks": 0,
+    "failed_checks": 0,
+    "pass_rate": 0
+  },
+  "finished_at": "2026-12-13T10:13:33.374504+00:00"
+}

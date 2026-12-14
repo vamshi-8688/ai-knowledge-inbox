@@ -1,0 +1,521 @@
+{
+  "run_id": "20261213T104721Z",
+  "model": "gpt-4o-mini",
+  "started_at": "2026-12-13T10:47:21.890970+00:00",
+  "scenarios": [
+    {
+      "scenario": "customer_portal",
+      "project_id": "customer_portal-20261213T104721Z",
+      "duration_seconds": 44.63,
+      "status": "pending_approval",
+      "project_goal": "Develop a Customer Self-Service Portal for Northstar Equipment to allow customers to access information without contacting support.",
+      "clarification_questions": [
+        "Will external customers require single sign-on for accessing the portal?",
+        "What is the preferred hosting provider for the portal?"
+      ],
+      "deliverables": [
+        "Customer account creation functionality",
+        "Customer dashboard displaying relevant information",
+        "Support request viewing functionality for customers",
+        "Support request submission functionality for customers",
+        "Request status tracking for customers",
+        "Internal reporting dashboard for support managers"
+      ],
+      "exclusions": [
+        "Payment processing functionality",
+        "Live chat feature",
+        "Mobile application development",
+        "Display of internal reports to customers"
+      ],
+      "task_count": 10,
+      "estimated_hours": 255.0,
+      "settings_verification": [
+        {
+          "setting": "Integration capabilities of the existing internal system.",
+          "status": "unverified",
+          "answer": "The integration capabilities of the existing internal system are not documented in the provided sources. Source 2 discusses the Integrations Tab in the General Settings of a help-center webpage, which is used to set up different API keys and add-ons, but it does not provide specific details about the integration capabilities of the internal system itself. Therefore, it cannot be verified based on the available evidence.",
+          "sources": [
+            {
+              "filename": "AI Research & Knowledge Assistant.pdf",
+              "chunk_index": 13,
+              "page": 8,
+              "distance": 0.5571022033691406,
+              "source_url": null
+            },
+            {
+              "filename": "Settings » General Settings » Integrations Tab",
+              "chunk_index": 0,
+              "page": null,
+              "distance": 0.5736871957778931,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000050980-settings-general-settings-integrations-tab"
+            },
+            {
+              "filename": "AI Research & Knowledge Assistant.pdf",
+              "chunk_index": 10,
+              "page": 6,
+              "distance": 0.5757474899291992,
+              "source_url": null
+            },
+            {
+              "filename": "AI Research & Knowledge Assistant.pdf",
+              "chunk_index": 12,
+              "page": 8,
+              "distance": 0.5888544917106628,
+              "source_url": null
+            }
+          ]
+        },
+        {
+          "setting": "Authentication options supported by the existing platform.",
+          "status": "unverified",
+          "answer": "The available sources do not provide specific information about the authentication options supported by the existing platform. Therefore, it cannot be verified.",
+          "sources": [
+            {
+              "filename": "Strong Customer Authentication (SCA) Regulation",
+              "chunk_index": 0,
+              "page": null,
+              "distance": 0.5822464227676392,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000063345-strong-customer-authentication-sca-regulation"
+            },
+            {
+              "filename": "How to Login As Member",
+              "chunk_index": 6,
+              "page": null,
+              "distance": 0.5668437480926514,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000036189-how-to-login-as-member"
+            },
+            {
+              "filename": "AI Research & Knowledge Assistant.pdf",
+              "chunk_index": 13,
+              "page": 8,
+              "distance": 0.569487452507019,
+              "source_url": null
+            },
+            {
+              "filename": "Checklist when Changing the Domain of a Live Website",
+              "chunk_index": 3,
+              "page": null,
+              "distance": 0.5704153776168823,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000102627-checklist-when-changing-the-domain-of-a-live-website"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "check": "Proposal has a title",
+          "passed": true
+        },
+        {
+          "check": "Executive summary exists",
+          "passed": true
+        },
+        {
+          "check": "Scope has deliverables",
+          "passed": true
+        },
+        {
+          "check": "At least one task estimate exists",
+          "passed": true
+        },
+        {
+          "check": "Task estimates are non-negative",
+          "passed": true
+        },
+        {
+          "check": "Total hours equal the sum of task estimates",
+          "passed": true
+        },
+        {
+          "check": "Generated proposal requires human approval",
+          "passed": true
+        },
+        {
+          "check": "Proposal itself is pending approval",
+          "passed": true
+        },
+        {
+          "check": "Product setting verification statuses are valid",
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "scenario": "association_directory",
+      "project_id": "association_directory-20261213T104721Z",
+      "duration_seconds": 49.73,
+      "status": "pending_approval",
+      "project_goal": "Develop a modern membership website with a searchable member directory for the Meridian Professional Association.",
+      "clarification_questions": [
+        "What specific data fields are included in the member spreadsheet for import?",
+        "What is the confirmed launch date for the website?",
+        "What are the specific access rules for member profiles that need to be documented?",
+        "What payment and renewal capabilities need to be verified before implementation?"
+      ],
+      "deliverables": [
+        "A searchable member directory with profiles including name, professional title, organization, location, areas of expertise, and biography.",
+        "Member profile management functionality allowing members to update their information subject to moderation.",
+        "Implementation of three membership categories: student, individual, and corporate, with distinct benefits and access permissions.",
+        "Public visibility for basic profiles while restricting contact details and member-only resources to authenticated members.",
+        "An events page for administrators to publish upcoming events and for members to register their interest.",
+        "An administrator workflow for reviewing profile changes before publication.",
+        "Functionality to import existing member records from a spreadsheet."
+      ],
+      "exclusions": [
+        "Payment and renewal capabilities are not included as confirmed deliverables until verified.",
+        "Specific access rules for member profiles will not be implemented until documented."
+      ],
+      "task_count": 9,
+      "estimated_hours": 190.0,
+      "settings_verification": [
+        {
+          "setting": "The platform's capabilities for representing membership categories and access permissions.",
+          "status": "unverified",
+          "answer": "The available sources do not provide specific information regarding the platform's capabilities for representing membership categories and access permissions. Therefore, this setting cannot be verified based on the provided evidence.",
+          "sources": [
+            {
+              "filename": "How to Verify a Listing",
+              "chunk_index": 1,
+              "page": null,
+              "distance": 0.5294677019119263,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000021982-how-to-verify-a-listing"
+            },
+            {
+              "filename": "How to Verify a Listing",
+              "chunk_index": 0,
+              "page": null,
+              "distance": 0.5238698124885559,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000021982-how-to-verify-a-listing"
+            },
+            {
+              "filename": "API Reference - Membership Plans",
+              "chunk_index": 14,
+              "page": null,
+              "distance": 0.5293450951576233,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000108102-api-reference-membership-plans"
+            },
+            {
+              "filename": "Search Results Cache System - Dashboard Installer",
+              "chunk_index": 3,
+              "page": null,
+              "distance": 0.6395738854626309,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000109019-search-results-cache-system-dashboard-installer"
+            }
+          ]
+        },
+        {
+          "setting": "The ability to implement the documented access rules for member profiles.",
+          "status": "verified",
+          "answer": "The ability to implement access rules for member profiles is supported by the documentation. Specifically, [Source 2] outlines settings that determine whether members are searchable on the website and whether unregistered visitors can view these members in search results. It describes two scenarios based on the settings \"Are These Members Searchable on the Website?\" and \"Can Unregistered Visitors View These Members in Search Results?\" which directly relate to the visibility of member profiles. Therefore, the sources confirm that access rules for member profiles can be implemented based on these settings.",
+          "sources": [
+            {
+              "filename": "How to Verify a Listing",
+              "chunk_index": 1,
+              "page": null,
+              "distance": 0.5055086612701416,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000021982-how-to-verify-a-listing"
+            },
+            {
+              "filename": "Troubleshooting: Listing is not Public or Active",
+              "chunk_index": 1,
+              "page": null,
+              "distance": 0.5045304894447327,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000087005-troubleshooting-listing-is-not-public-or-active"
+            },
+            {
+              "filename": "Require Complete Profiles - How To Hide Incomplete Profiles",
+              "chunk_index": 1,
+              "page": null,
+              "distance": 0.506331205368042,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000053996-require-complete-profiles-how-to-hide-incomplete-profiles"
+            },
+            {
+              "filename": "Changelog - December 2019",
+              "chunk_index": 1,
+              "page": null,
+              "distance": 0.5907016795418256,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000093695-changelog-december-2019"
+            }
+          ]
+        },
+        {
+          "setting": "The available payment and renewal capabilities.",
+          "status": "verified",
+          "answer": "The available payment and renewal capabilities are supported by the following information:\n\n1. For members with a stored card, changing the Authorize.Net gateway account does not require them to re-enter or update their payment information. This means that existing recurring members can continue their subscriptions without needing to provide their payment details again [Source 1].\n\n2. The address verification (AVS) filter does not decline renewal charges, indicating that renewals can proceed without being affected by address checks [Source 1].\n\n3. All card brands used by members, including American Express, are enabled, which is important for processing payments [Source 1].\n\nOverall, the sources confirm that the payment and renewal capabilities are designed to allow seamless transitions for existing members when changing the payment gateway, without requiring updates to their stored payment information.",
+          "sources": [
+            {
+              "filename": "Authorize.net Payment Gateway - Frequently Asked Questions",
+              "chunk_index": 2,
+              "page": null,
+              "distance": 0.5269795656204224,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000109695-authorize-net-payment-gateway-frequently-asked-questions"
+            },
+            {
+              "filename": "Changelog - January 2026",
+              "chunk_index": 1,
+              "page": null,
+              "distance": 0.5284533500671387,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000107588-changelog-january-2026"
+            },
+            {
+              "filename": "Member API - How to Edit Member Data with API Calls",
+              "chunk_index": 6,
+              "page": null,
+              "distance": 0.559360867897456,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000091105-member-api-how-to-edit-member-data-with-api-calls"
+            },
+            {
+              "filename": "Changelog - October 2019",
+              "chunk_index": 4,
+              "page": null,
+              "distance": 0.5314291715621948,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000093692-changelog-october-2019"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "check": "Proposal has a title",
+          "passed": true
+        },
+        {
+          "check": "Executive summary exists",
+          "passed": true
+        },
+        {
+          "check": "Scope has deliverables",
+          "passed": true
+        },
+        {
+          "check": "At least one task estimate exists",
+          "passed": true
+        },
+        {
+          "check": "Task estimates are non-negative",
+          "passed": true
+        },
+        {
+          "check": "Total hours equal the sum of task estimates",
+          "passed": true
+        },
+        {
+          "check": "Generated proposal requires human approval",
+          "passed": true
+        },
+        {
+          "check": "Proposal itself is pending approval",
+          "passed": true
+        },
+        {
+          "check": "Product setting verification statuses are valid",
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "scenario": "multi_location_directory",
+      "project_id": "multi_location_directory-20261213T104721Z",
+      "duration_seconds": 46.21,
+      "status": "pending_approval",
+      "project_goal": "Create a multi-location business directory for Cedar Retail Group to help customers find the correct branch.",
+      "clarification_questions": [
+        "What specific information is required for estimating the CRM integration, including any necessary API documentation?",
+        "What is the confirmed fixed launch date for the project?",
+        "What is the budget allocated for this project?"
+      ],
+      "deliverables": [
+        "Directory of locations with branch name, address, phone number, opening hours, services, photos, and a map or directions link.",
+        "Administrator interface for adding and updating locations without developer assistance.",
+        "Staff profiles displayed on relevant location pages.",
+        "Location-specific enquiry forms for customer submissions.",
+        "Central administrator access to view all enquiries.",
+        "Automatic routing of enquiries based on the selected branch.",
+        "Export functionality for enquiry records."
+      ],
+      "exclusions": [
+        "Online booking, payments, or inventory management features in the initial release.",
+        "Details on the integration method and API access with the third-party CRM."
+      ],
+      "task_count": 10,
+      "estimated_hours": 345.0,
+      "settings_verification": [
+        {
+          "setting": "Functionality for automatic routing of enquiries based on the selected branch.",
+          "status": "unverified",
+          "answer": "The available sources do not document any functionality for automatic routing of inquiries based on the selected branch. Therefore, it cannot be verified whether such a capability exists.",
+          "sources": [
+            {
+              "filename": "How to Verify a Listing",
+              "chunk_index": 1,
+              "page": null,
+              "distance": 0.577421247959137,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000021982-how-to-verify-a-listing"
+            },
+            {
+              "filename": "Update Verify Listing Form - Dashboard Installer",
+              "chunk_index": 2,
+              "page": null,
+              "distance": 0.5926267504692078,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000109088-update-verify-listing-form-dashboard-installer"
+            },
+            {
+              "filename": "Changelog - July 2023",
+              "chunk_index": 1,
+              "page": null,
+              "distance": 0.5931352972984314,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000095291-changelog-july-2023"
+            },
+            {
+              "filename": "How Does Auto-Matching Work? (Lead Settings » General Settings)",
+              "chunk_index": 0,
+              "page": null,
+              "distance": 0.5616874694824219,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000009581-how-does-auto-matching-work-lead-settings-general-settings-"
+            }
+          ]
+        },
+        {
+          "setting": "Export functionality for enquiry records.",
+          "status": "unverified",
+          "answer": "The available evidence does not document an export functionality specifically for enquiry records. The sources provided focus on importing business data and exporting transaction history, but there is no mention of exporting enquiry records. Therefore, it cannot be verified that there is an export functionality for enquiry records.",
+          "sources": [
+            {
+              "filename": "Instant Business Data",
+              "chunk_index": 10,
+              "page": null,
+              "distance": 0.4974393844604492,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data"
+            },
+            {
+              "filename": "Finance » Transaction History",
+              "chunk_index": 20,
+              "page": null,
+              "distance": 0.514132022857666,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000046232-finance-transaction-history"
+            },
+            {
+              "filename": "Instant Business Data",
+              "chunk_index": 2,
+              "page": null,
+              "distance": 0.6152074071092976,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data"
+            },
+            {
+              "filename": "Instant Business Data",
+              "chunk_index": 6,
+              "page": null,
+              "distance": 0.5212832689285278,
+              "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "check": "Proposal has a title",
+          "passed": true
+        },
+        {
+          "check": "Executive summary exists",
+          "passed": true
+        },
+        {
+          "check": "Scope has deliverables",
+          "passed": true
+        },
+        {
+          "check": "At least one task estimate exists",
+          "passed": true
+        },
+        {
+          "check": "Task estimates are non-negative",
+          "passed": true
+        },
+        {
+          "check": "Total hours equal the sum of task estimates",
+          "passed": true
+        },
+        {
+          "check": "Generated proposal requires human approval",
+          "passed": true
+        },
+        {
+          "check": "Proposal itself is pending approval",
+          "passed": true
+        },
+        {
+          "check": "Product setting verification statuses are valid",
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "follow_up": {
+    "project_id": "customer_portal-20261213T104721Z",
+    "duration_seconds": 3.96,
+    "changes": [
+      {
+        "change_type": "added",
+        "description": "A paid premium support plan for customers that includes priority handling of support requests.",
+        "impact": "This introduces a new feature that may require additional development and integration with the billing system, potentially affecting timelines and resource allocation.",
+        "requires_estimate_update": true
+      },
+      {
+        "change_type": "added",
+        "description": "Functionality for customers to upload images and PDF documents when submitting a support request.",
+        "impact": "This adds complexity to the support request submission process and requires additional security measures, which may impact development time and resources.",
+        "requires_estimate_update": true
+      },
+      {
+        "change_type": "changed",
+        "description": "Modification of the internal reporting dashboard to include reports grouped by premium and standard customers.",
+        "impact": "This change expands the reporting requirements and may necessitate additional development work to implement the new grouping logic.",
+        "requires_estimate_update": true
+      },
+      {
+        "change_type": "out_of_scope",
+        "description": "Investigation of single sign-on capabilities, which is not yet approved as a deliverable.",
+        "impact": "While this does not directly change the current scope, it introduces uncertainty regarding future integration and user authentication processes.",
+        "requires_estimate_update": false
+      },
+      {
+        "change_type": "unchanged",
+        "description": "Core functionalities such as customer login, dashboard, support request submission, and request status tracking remain unchanged.",
+        "impact": "The foundational elements of the project are still intact, ensuring that the primary goals of the portal are maintained.",
+        "requires_estimate_update": false
+      }
+    ],
+    "checks": [
+      {
+        "check": "Follow-up changes were detected",
+        "passed": true
+      },
+      {
+        "check": "At least one meaningful scope change was identified",
+        "passed": true
+      },
+      {
+        "check": "Changed proposal requires fresh human approval",
+        "passed": true
+      },
+      {
+        "check": "At least one change flags possible estimate impact",
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "summary": {
+    "scenario_count": 3,
+    "successful_scenarios": 3,
+    "total_checks": 31,
+    "passed_checks": 31,
+    "failed_checks": 0,
+    "pass_rate": 100.0
+  },
+  "finished_at": "2026-12-13T10:49:46.430865+00:00"
+}

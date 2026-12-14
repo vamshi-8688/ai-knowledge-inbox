@@ -1,0 +1,36 @@
+﻿CLIENT: Northstar Equipment
+PROJECT: Customer Self-Service Portal
+MEETING: Follow-up scope change
+PARTICIPANTS: Client Operations Manager, Client IT Lead, AI Consultant
+
+Operations Manager:
+After reviewing the initial proposal, we want to add a paid premium support plan. Customers on this plan should receive priority handling of their support requests.
+
+AI Consultant:
+That is a new requirement. Should the portal collect payments, or will the existing billing system manage subscriptions?
+
+IT Lead:
+We have not decided. Our billing system may expose an API, but we need to investigate it. Do not assume payment processing is available in the current platform.
+
+Operations Manager:
+We also want customers to upload images and PDF documents when submitting a support request. The support team should be able to view those attachments.
+
+IT Lead:
+Our security team requires file type and size restrictions, malware scanning, and access controls. We need those requirements included in the technical review.
+
+Operations Manager:
+We have also changed our mind about the reporting dashboard. We now need reports grouped by premium and standard customers, in addition to the original open and closed request counts.
+
+AI Consultant:
+Does this replace any of the original requirements?
+
+Operations Manager:
+No. Customer login, the customer dashboard, support request submission, request status, and the internal reporting view are still required.
+
+IT Lead:
+We also want to investigate single sign-on. It is still not approved as a deliverable. Please list it as an unresolved capability and dependency until we confirm the identity provider and platform support.
+
+Operations Manager:
+Please identify which original estimates need to change. We want the revised scope reviewed by a human before anything is sent to us as a final proposal.
+
+END OF FOLLOW-UP
