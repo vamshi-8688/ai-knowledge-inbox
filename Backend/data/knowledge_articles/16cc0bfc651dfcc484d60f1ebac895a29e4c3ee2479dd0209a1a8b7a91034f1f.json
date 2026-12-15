@@ -1,0 +1,25 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000102546-unsubscribe-api-unsubscribe-members-from-email-campaigns",
+  "title": "Unsubscribe API - Unsubscribe Members from Email Campaigns",
+  "text": "Unsubscribe API - Unsubscribe Members from Email Campaigns\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000102546\nIt is possible to\nUnsubscribe a member\nfrom receiving email using the api, only 1 member can be updated at a time.\nUsing the API there are 4 Unsubscribe actions that can be achieved:\n/api/v2/unsubscribe_list/get/{id}\n/api/v2/unsubscribe_list/create\n/api/v2/unsubscribe_list/update\n/api/v2/unsubscribe_list/delete\nWe will break down these actions and explain how to achieve an end results with each one. The examples shown in this article are completed using\nhttps://www.postman.com/\nUnsubscribe Get API\n/api/v2/unsubscribe_list/get/{id}\nUsing this action is simple, add the url above but replace {id} with the actual member ID. This will fetch the member information from the website\nUnsubscribe Create API\n/api/v2/unsubscribe_list/create\nWith this action, by sending the email, it will add the member to the unsubscribe list.\nUnsubscribe Update API\n/api/v2/unsubscribe_list/update\nWith this action it is possible to update the unsubscribed list. Replace {id} with the member ID that will be updated from the unsubscribed list.\nUnsubscribe Delete API\n/api/v2/unsubscribe_list/delete\nUse this action URL to delete a a member from the unsubscribed list, replace {id} with the member ID that will be removed from the unsubscribed list.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153441046/original/8VLfTwZxT-HzLmai2s6nQ5mwFAIztAqs-w.png?1733245379",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153281497/original/V0AtYvHgJfU8_HPz889uz2sAqwBhGm6aeQ.png?1732902133",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153282756/original/d2k0qmomodW8VA6S5Issx9ba7aiywiu2Jw.png?1732903961",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153283140/original/PluTytgQVH3VReQWu_n_Ycoe2vf5Je2faA.png?1732904634",
+      "alt": ""
+    }
+  ],
+  "content_hash": "c62d6cb91c3754fdae6146df953dc151b2df2114655012c6e7d6ae7951ebc894",
+  "fetched_at": "2026-10-19T02:22:27.178156+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000076388-edit-form-settings-email-notifications",
+  "title": "Edit Form Settings » Email Notifications",
+  "text": "Edit Form Settings » Email Notifications\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000076388\nIn this article, we will be going over the\nEmail Notifications\nsettings that can be found in the form settings.\nThese settings control what emails are sent out to the Admin and Members/Users when a form on the site is submitted or saved.\nInside the\nForm Manager,\nEDIT\na custom form:\nThe option to edit the Email Notifications only appears in custom forms.\nSee\n:\nHow To Customize A Form\nWhen the form opens, select \"\nEDIT FORM SETTINGS\n\":\nUser Notifications\nEmail User After Submission\nIf enabled, an email will be sent to the user after submitting the form.\nThis will only work if the following field is added to the form, which comes by default in the Contact Us, Coming Soon, and Report This Post (add-on) forms.\nVariable:\ninquiry_email\n** This field is not necessary for Listing (Contact Details, Additional Details, About) or Post Type (Properties, Articles, Classifieds, etc) forms. The reason is that the member does not need an email notification if they just filled out the form for a post they want to publish. **\nThe Admin of the site would be the only one that needs the notification that the form has been filled out. The setting for this is explained below.\nThe Newsletter and Get Matched forms will automatically send out emails to the submitter, this is hardcoded in the system code.\nThe Get Matched form also has its own notification settings:\nLeads » Lead Settings » Receiving Direct Leads Settings\nLead Settings » Receiving Indirect Leads (Automatic Lead Matching)\nLeads » Lead Settings » Additional Notifications Settings\nEmail Template to Send\nIf the\nEmail User After Submission\nsetting is enabled, the template will be sent out and can be chosen in this area.\nHow to Edit Email Templates\nEmails » Email Templates » New Email Template\nAdmin Notifications\nEmail Website Admin After Submission\nIf enabled, an email will be sent to the email addresses specified.\nEmail Template to Send\nIf the\nEmail Website Admin After Submission\nsetting is enabled, the template that will be sent out can be chosen in this area.\nHow to Edit Email Templates\nEmails » Email Templates » New Email Template\nImportant Note\n: If the\nEmail Website Admin After Submission\nsetting above is enabled and If no email template is selected in this section, the system will send out the\ncontact-us\nemail template.\nEnter Admin Email Addresses to Notify\nThis is where the admin can decide which email addresses will receive the Admin Notifications. Up to 5 email addresses can be added to this section. Make sure to click Tab, Enter, Spacebar, or Comma after every entry to insert the value.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169819389/original/ZNVkHxUPiUSWKIo38h71C71cz5uS8RocxA.png?1761872108",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127523521/original/AAmQdphzvppPk0NLTMaD89hb1B7bxhCX0Q.png?1687875253",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090917390/original/-3wAFbzXR67fj19jAmHZMCrTITjk6fCyLw.png?1617669449",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127525838/original/sUo3lpPCKeOUX1845Xi88XA23dHaQIO1BA.png?1687876976",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090917631/original/UgsYHq9Q1Tfn7HW3Zsp0Q2pDSXcu9-W8eA.png?1617669988",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127525959/original/N0DpHRnUDeOm-e5tmbPE_MESWZ--j9bnpg.png?1687877070",
+      "alt": ""
+    }
+  ],
+  "content_hash": "5b4b001bdbd4bd6683a6d29f5da47c4fd9e3f9b4e9ddd982083cebcd27c3d8ea",
+  "fetched_at": "2026-10-19T01:40:10.899936+00:00"
+}

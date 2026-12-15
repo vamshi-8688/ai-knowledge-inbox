@@ -1,0 +1,37 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000059855-how-to-search-for-featured-members-in-the-database",
+  "title": "How To Search For Featured Members In The Database",
+  "text": "How To Search For Featured Members In The Database\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000059855\nTo see the list of members who have been featured on the homepage via its Quick Edits:\nNavigate to\nDevelopers\n-->\nMySQL Database\n:\nClick on the database that ends with wording \"\ndirectory\n\":\nConduct a search for the table\nusers_data\nand open it by clicking on it:\nClick on\nSQL\n:\nPaste the specified SQL code and click\nGo\n:\nThis is the SQL code needed to run:\nSELECT * FROM `users_data` WHERE featured > 0;\nWhich will display members that are featured on your site:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181110861/original/sK6G8RQTt7SM1n9S5wLWtRYncL-71kJsSg.png?1782513284",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181110846/original/Y0J8iOyJlC72aEHUBr9HHnMimkDv77pxDw.png?1782513219",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12054310080/original/GZds3y0AO7IZwRLeisQsslBnliwYTDG0QQ.png?1564179707",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12054310121/original/ALns7iwPau4cAovJzHV03y5cDXGqb6ZF9w.png?1564179814",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12054310175/original/6cxtfFVz_8loZCJXtQXWS5oWhdQFzJqtIA.png?1564179939",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12054310216/original/uLoWMNZHWhufjokN43RtXGnExKxAIfCw3g.png?1564180039",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12054310263/original/U36cwbAAgne2F-AewaxRqO0rEcE9GzZ44A.png?1564180150",
+      "alt": ""
+    }
+  ],
+  "content_hash": "f0148bf88fbefe669b0694802215f7e3c8f1bf7458de619dce989692d4fc22b1",
+  "fetched_at": "2026-10-19T01:34:30.614328+00:00"
+}

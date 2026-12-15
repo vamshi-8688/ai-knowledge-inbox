@@ -1,0 +1,45 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000047892-downloadable-pdf-invoices-add-on",
+  "title": "Downloadable PDF Invoices Add-On",
+  "text": "Downloadable PDF Invoices Add-On\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000047892\nOverview\nInvoicing can be time-consuming, but not anymore! The Downloadable PDF Invoices add-on automates the invoicing process by generating PDF invoices for the members.\nThis add-on generates PDF invoices that the website admin and member can download. Admins and members can download invoices for offline bookkeeping, requests for payment, and more.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nDownloadable PDF Invoices Add-On\nFeatures and Benefits\nAutomatic PDF invoice generation\nBranded invoices with the website logo\nEasily download PDF invoices for offline use\nAutomatic sequential invoice numbering\nInvoice status dependent on transaction status (Paid, Unpaid, Refunded or Cancelled)\nUsing the Add-On\nOnce the add-on is active on the site, the admin will have the option to set an Invoice Logo in\nGeneral Settings > Brand Images\nDownloading Invoices - Admin Perspective\nThere are 2 options to download invoices from the admin:\nTransaction History section\nThe third option in the Payment History section.\nTransaction History\nIn the transaction history download the invoices in the Actions dropdown:\nOn the right side, there is the Actions button, clicking on it, and then clicking on \"Download Invoice\", will open a new tab and the invoice will appear as well.\nMember Payment History\nThis section can be found under Members, then find the member and click on Actions >> Payment History:\nDownloading Invoices - Members Perspective\nWhen they login in their account, they can go to the \"Billing Details\" Section:\nIn this section, they will find the Credit Card on file, the subscription History and the Payment History.\nIn this last section they can hover over the Actions button and click on \"Download Invoice\":\nPDF Invoice Language\nIf the language of the PDF Invoice needs to be changed, please go to\nSettings\n-\nGeneral Settings - Localization\nand set the\nDefault Website Language.\nDeactivated PDF Invoices\nIf this add-on is deactivated this option will look like this:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12116331214/original/uxFtPt0_vCh3FSqG05TaPkCUkA7PCbiJjA.png?1666635328",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090403211/original/ajWE8abUr6ljqMNIFG4z20S4ekO1aa0E3Q.png?1616566265",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12154936159/original/9HTIT04VeK1YsAoHH4QNmB3lxiDFX3VxoQ.png?1736201045",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090403339/original/QvDRIM_YnTiN3kkc59_oMG3QAA4rGrLfIw.png?1616566495",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12154936520/original/aqJgjpVob7W_5nwWu7Eaucet71hcGQsynw.png?1736201475",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090965748/original/8coXeouh8t2XjdlT21cSzgHegCgGJbyrpw.png?1617733402",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12079656613/original/0afOX5_Ry4SRYsGa0Hf_Dyvo2NanFedEjA.png?1594137123",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091953285/original/Ac9SiOl1ComefNpmf5CBIHU1tkqQGjmVRw.png?1619649899",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12058186626/original/MZHPygga8p6-_z4bryTCrFE8V_BSdhqJFw.png?1571115092",
+      "alt": ""
+    }
+  ],
+  "content_hash": "1bc472517a67a83cbd628c754bbb4687d81548cfcc0e64804b145575cc3a22a8",
+  "fetched_at": "2026-10-19T01:29:32.397746+00:00"
+}

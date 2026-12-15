@@ -1,0 +1,45 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000008978-how-to-setup-upgrade-downgrade-options-for-membership-plans",
+  "title": "How to Setup Upgrade/Downgrade Options for Membership Plans",
+  "text": "How to Setup Upgrade/Downgrade Options for Membership Plans\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000008978\nThe\nAvailable Upgrade Options\nsettings control which membership plans appear on the\nUpgrade/Downgrade\npage for each member. This guide outlines the steps to enable and configure these settings within a Brilliant Directories website.\nHow to Activate the \"Available Upgrade Options\" Settings\nFollow these steps:\n1. Go to the Membership Plans Section\nNavigate to\nFinance » Membership Plans\n.\nClick\nEdit\non the membership plan that requires configuration.\n2. Open the Sign Ups & Upgrades Tab\nClick\nSign Ups & Upgrades\ntab.\nScroll down to find the section titled\nChange Plan – Upgrade/Downgrade Settings\n.\nConfiguration Options\nScroll down in the settings area to find the following options:\n1.\nUpgrade Email Sent\nChoose an email template to send to members after they upgrade to this membership plan.\nAdditional Option\nSend Copy of Email to Default Website Email Address\nIf checked (default), the system sends a copy of the upgrade email to the site admin.\nEmail Template Recommendations\nUpgrade Email (Template:\nupgrade-response\n)\nUse when upgrading from a lower-tier plan.\nDowngrade Email (Template:\ndowngrade-response\n)\nUse when moving to a lower-tier plan, especially from the highest-tier plan.\nGeneric Template\nCreate a neutral template if this plan is both an upgrade and downgrade option. This keeps the message relevant regardless of direction.\n2.\nAfter Upgrading to This Plan, Set Account Status As\nChoose the member's account status after the upgrade\nActive Account\nMember becomes active and visible on the site.\nInactive Account\nMember remains inactive and hidden from the site.\nSame Status Before Upgrading\nMember retains the status they had before the upgrade.\nOn Hold, Requires Admin Approval\nMember is on hold until manually approved by the admin.\n3.\nAvailable Upgrade Options\nThis is the key setting to control which plans members can upgrade or downgrade to.\nAvailable Plans\nSelect the membership plans that should appear as upgrade/downgrade options.\nPre-Selected Plan\nChoose the default selected upgrade option.\nDisplay Order\nChoose the order in which plans appear on the upgrade page.\n4.\nUpgrade Page Header Content\nEnter a custom message or instruction that will appear\nabove\nthe upgrade options on the member’s Upgrade page.\n5.\nDescription Why Members Should Upgrade to This Level\nAdd a description that explains the benefits of upgrading to this plan. This description will\nonly\nbe visible to members who are eligible to upgrade to this plan —\nnot\nto those who are already on it.\nNote\n: This message will not display for members already in the plan.\nThis description will not display for members already enrolled in Plan 1.\n6. Free Trial when upgrading\nIf the membership plan a member upgrades to includes a Free Trial, the free trial will also be applied during the upgrade process. This means members upgrading to that plan will receive the same trial period as they would during a new sign-up, according to the membership plan's\nFree Trial\nsettings and this will show in the member dashboard when upgrading:\n7. Card-Based Layout on Member Upgrade Page\nA new Advanced Setting is available to display the available membership plans in a\ncard view\ninstead of the standard list layout.\nWhen enabled, members will see the membership plan options presented as individual cards during the sign-up, upgrade, or downgrade process:\nAdditional Notes\nMembership plans with the\nAccount Type: \"Claim\"\ndo\nnot\nallow plan changes until the listing is claimed by a member.\nFor more information about the member upgrade experience, see:\nMember Upgrades From Members’ Perception",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183886337/original/N-frPsxxYm8KiIVUMcK5nosNTpAe5Qtgcw.png?1787180327",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183886383/original/iQfZ1BFv75G2PjMi-nKiXxlveL_Ym-udRg.png?1787180561",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183887856/original/iPBsCzV2Be6Nil1Sb7NGW4kn0z2BcB7f6Q.png?1787185058",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183887894/original/3SYg3olmWIl9HxB0lUJyAQ0VZ2xRcMFTRA.png?1787185202",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183887913/original/JhhZF0I-Ygeo_bwj5rdw8Xj2_vLc1kj-YQ.png?1787185283",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183888025/original/f-zy7k_LDDYbWVu7UTGPZBKEaNvoT2h_HQ.png?1787185691",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181939491/original/ucwbP-6kLCI7ucMe8jsvAkjTSZs198n1Yg.png?1783952792",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181940085/original/8GrOYx4I1GtGtcewBtKSXmORskVvv9BqKQ.png?1783953178",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181940288/original/jHw4s3sUFOhEaA-aHPjx-2HHm4q1QgDPbg.png?1783953329",
+      "alt": ""
+    }
+  ],
+  "content_hash": "a4841fb8857dc725b0ffc9ae291f21ad36d30e57b56d6fedfad437a91c966429",
+  "fetched_at": "2026-10-19T01:21:20.588867+00:00"
+}

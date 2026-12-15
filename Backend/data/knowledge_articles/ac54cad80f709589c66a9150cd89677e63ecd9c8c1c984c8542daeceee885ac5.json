@@ -1,0 +1,77 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000070238-emails-newsletter-overview",
+  "title": "Emails » Newsletter Overview",
+  "text": "Emails » Newsletter Overview\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000070238\nThis article explains how to use the\nEmails >> Send Newsletter\nsection of the admin area to manage email newsletter campaigns, review campaign statuses, view statistics, filter newsletters, and access available campaign actions.\nThe newsletter overview page displays all email newsletter campaigns in one place, including drafts, scheduled newsletters, newsletters currently sending, sent newsletters, and cancelled campaigns.\nSend Newsletter Page\nGo to\nEmails >> Send Newsletter\n.\nThis page displays the full newsletter campaign table, along with campaign filters, status labels, statistics, and action buttons.\nEmailing Best Practices Notice\nAt the top of the page, an\nEmailing Best Practices\nnotice may display.\nThis notice reminds admins that the newsletter tool should be used for emailing real members and contacts who have opted in to receive emails. The newsletter tool is not intended for cold prospects, purchased lists, or recipients who have not opted in.\nImportant:\nHigh bounce rates or spam complaint rates may result in loss of access to this feature.\nCreate a New Newsletter\nTo create a new newsletter campaign, click the\nNew Email Newsletter\nbutton.\nThis opens the newsletter creation process, where a new campaign can be created from scratch, generated with AI, or created from an existing template.\nFor full instructions, please see the following article:\nEmails >> Send Newsletter >> New Email Newsletter\nRefresh the Newsletter Table\nClick the\nRefresh Table\nbutton to reload the newsletter overview table.\nThis is useful when checking for updated campaign statistics, status changes, or newly created campaigns.\nNewsletter Table Overview\nThe newsletter overview table includes the main details for each campaign.\nThe table may include the following columns:\nActions\nCampaign Name\nTotal Size\nDelivered\nFailed\nOpened\nClicked\nCampaign Name\nThe\nCampaign Name\ncolumn displays the name of the newsletter campaign.\nThis section may also display the campaign ID, created date, and sent date. Campaign names help admins identify newsletters in the overview table, especially when multiple newsletters have been created or sent over time.\nTotal Size\nThe\nTotal Size\ncolumn displays the total number of recipients included in the newsletter campaign.\nThe number shown in this column is clickable. Clicking the number opens a statistics screen that shows the recipients included in that campaign group.\nThe statistics screen can display recipient details such as:\nEmail address\nMember ID\nSmart List association\nRecipient status details\nDelivered\nThe\nDelivered\ncolumn displays how many recipients successfully received the newsletter campaign.\nThe number shown in this column is clickable. Clicking the number opens the recipient statistics screen for the delivered recipients.\nFailed\nThe\nFailed\ncolumn displays how many newsletter emails failed to deliver.\nThe number shown in this column is clickable. Clicking the number opens the recipient statistics screen for the failed recipients.\nFailed delivery statuses may include delivery issues such as bounced emails or rejected emails.\nOpened\nThe\nOpened\ncolumn displays how many recipients opened the newsletter campaign. The number shown in this column is clickable. Clicking the number opens the recipient statistics screen for the recipients who opened the newsletter.\nClicked\nThe\nClicked\ncolumn displays how many recipients clicked a link inside the newsletter campaign. The number shown in this column is clickable. Clicking the number opens the recipient statistics screen for the recipients who clicked a link in the newsletter.\nViewing Campaign Statistics\nThe numbers shown under\nTotal Size\n,\nDelivered\n,\nFailed\n,\nOpened\n, and\nClicked\nare clickable.\nClicking any of these numbers opens a statistics screen for that specific metric. The statistics screen works the same way for each metric and can be used to review the recipients included in that result set.\nFor example, clicking the number under\nDelivered\nshows the recipients who opened the newsletter, while clicking the number under\nClicked\nshows the recipients who clicked links in the newsletter.\nStatistics Screen Options\nThe statistics screen may include the following tools.\nStatus Dropdown:\nFilter the statistics by available recipient statuses.\nSmart Lists Filter:\nFilter the statistics by Smart List association.\nSearch by Keyword:\nSearch within the recipient results.\nList Actions:\nCreate a Smart List from the results or export the results as a CSV file.\nList Actions\nThe\nList Actions\ndropdown may include:\nCreate Smart List from All:\nCreates a new\nSmart List\nfrom the displayed recipient results.\nExport CSV\nFile from All:\nExports the displayed recipient results as a CSV file.\nThese options are useful when admins want to create follow-up lists based on engagement, delivery status, failed emails, opens, or clicks.\nActions\nThe\nActions\ncolumn displays the current status of the newsletter campaign and includes an Actions dropdown.\nCampaign Statuses\nA campaign status label will display in the Actions column.\nActions Dropdown\nThe\nActions\ndropdown includes available options for the selected newsletter campaign.\nCommon options may include:\nView Details:\nOpens a campaign details popup with the campaign ID, sender details, subject, send date, included lists, excluded lists, and total recipients.\nCreate Clone:\nCreates a duplicate copy of the newsletter campaign.\nPreview Email:\nOpens a preview of the newsletter email.\nView Details\nThe\nView Details\naction opens a popup with detailed information about the newsletter campaign.\nThis popup may include:\nCampaign ID\nCreated By\nEmail Subject\nEmail Template\nSend Date\nCompleted Date\nFrom Name\nFrom Address\nIncluded Lists\nExcluded Lists\nTotal Recipients\nThis is helpful for confirming how the campaign was configured after it has been sent or scheduled.\nCreate Clone\nThe\nCreate Clone\naction creates a copy of an existing newsletter campaign. This is useful when a similar newsletter should be reused without starting from scratch.\nAfter cloning a campaign, the new copy can be edited before it is sent or scheduled.\nPreview Email\nThe\nPreview Email\naction opens a preview of the selected newsletter. This allows the newsletter content and layout to be reviewed without opening the campaign editor.\nSort and Filter Newsletter Campaigns\nThe newsletter overview page includes several tools for finding and organizing newsletter campaigns.\nSort by Newest or Oldest\nUse the sort dropdown to organize campaigns by date.\nAvailable options include:\nSort by Newest\nSort by Oldest\nFilter by Status\nUse the status dropdown to filter campaigns by campaign status.\nAvailable status filters may include:\nAny Status\nDraft\nScheduled\nSending\nSent\nCancelled\nFilter by Date\nUse the date filter to find newsletters based on a selected date range.\nCommon date filter options include:\nToday\nYesterday\nLast 7 Days\nLast 30 Days\nThis Month\nLast Month\nYear to Date\nA custom date range can also be selected from the calendar. After selecting the date range, click\nApply\nto filter the newsletter table.\nSearch by Keyword\nUse the\nSearch by Keyword\nfield to search for a specific newsletter campaign by keyword.\nThis is useful when searching by campaign name, subject, or other visible campaign details.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181472617/original/lNWX6oYWFcJsonigoGBL1q6dCeFKDiyJtQ.png?1783132365",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181472637/original/vtYltbyVxFKFoplNqctl1GcrgKfZTo_0Og.png?1783132414",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181472680/original/Cb7cZ4X5eVlPLcJbx37z4JCLbdAOv5F7jQ.png?1783132545",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181472676/original/DGnrNRrqe4UALYkoJMskHFi2bEI_NxtWng.png?1783132530",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181472685/original/HpSxjlUGjiV9Tz74KvU7FBYIxCMsxARn1Q.png?1783132584",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181560332/original/IhhVbYeZQD6kRAZBs7BDRr4elKzL4cCJLw.png?1783358103",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181559158/original/b_Dfr7nkXQCk6HvG32EjJbLfthQnriF7BQ.png?1783357183",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181559209/original/IH-9KT5i2yLcahSuyqKLCoXYFZrUdQU6ig.png?1783357219",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181472690/original/vWYjWpdRu0_19t3XpcCokdClmx2ycQPuHw.png?1783132621",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181557981/original/MqJj59vYAilvnZflIDjxGWuWLjaVQsfp1A.png?1783356363",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181558500/original/5FO1fBiKKuhpyqJUCe946OsmlgVue74DwQ.png?1783356739",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181558510/original/LBnrXnRhD7QA4L0tAmzINwiF5oZnFOqcyA.png?1783356752",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181558519/original/cfhfs3gkXhZBGdUMvwjH4zXN-GrmUGRcEA.png?1783356758",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181559821/original/O4RSsU-GcjcZBfhRA5MuBa8jwgVvrS4mvg.png?1783357662",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181559874/original/PW0_L1oAwzGW7Vm8yFcfo9IhCBIB7khhug.png?1783357690",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181559888/original/4CrjUTtG0vo69Bya7PAXpDIoIx9B7ohUaw.png?1783357720",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181559950/original/WtAWxjmJA5sAtf5sBD6A4E5JGm32qZ4VKw.png?1783357808",
+      "alt": ""
+    }
+  ],
+  "content_hash": "d2d0f5c22c847a323aa89341ffbe39d68104d4ba794c43073e7b1678d1259e77",
+  "fetched_at": "2026-10-19T01:37:52.272351+00:00"
+}

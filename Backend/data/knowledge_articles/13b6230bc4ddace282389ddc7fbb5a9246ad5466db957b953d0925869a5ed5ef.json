@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000050725-how-to-enable-the-recurring-events",
+  "title": "How to Enable the Recurring Events",
+  "text": "How to Enable the Recurring Events\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000050725\nOverview\nWant to publish events that repeat daily or weekly? A recurring event is any event that occurs more than once, according to a specified time interval, such as meetings, courses and more.\nThe Auto-Recurring Events add-on eliminates the need to manually repost events that repeat – simply set how often the event should repeat and the website will automatically do the rest, creating recurring events!\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nAuto-Recurring Events Add-On\nEnabling Recurring Events\nThe events form will add these new fields for the events feature:\nRecurring Event Options\nRepeat Every Day\nRepeat Every 7 Days (Weekly)\nRepeat Every 14 Days (every 2 weeks)\nRepeat Every 21 Days (every 3 weeks)\nRepeat every 28 Days (every 4 weeks)\nDisable Recurring Events\nIf this add-on is not required in the directory, please follow these steps to turn off for the directory members:\n1. Go to Content - Edit Post Settings\n2.  Search for the default or any other event related feature and click Edit:\n3. Scroll down in the\nGeneral Settings\nand expand the Additional Settings:\n4. Enable or disable this feature:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12059686865/original/Oy0S6JGaiIUhJEk_dNHQl1MbkafxRtedQg.png?1573748194",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12106414612/original/DBfRfZfddBMxq4KY7AvmflVl21dTSjzSBA.png?1647473446",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091993575/original/YhS6ZO164a2slPi2RG85D1H6_eBxxd-4mg.png?1619713094",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091993753/original/7BnQUq9N4QWZXdq0vzOM5qboQZlpgKhLmQ.png?1619713328",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091993989/original/U8WxEEkbEukgZDg1Bu42AIEsrY90xyC7Bg.png?1619713724",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091994077/original/gPXMxICQCDSW0C6hovjV692Y1KC-f2Tk8g.png?1619713821",
+      "alt": ""
+    }
+  ],
+  "content_hash": "00f64afa6e1a864535359cb2082cf2a5fe60ef68cefed612dc0bc62ae5b94032",
+  "fetched_at": "2026-10-19T01:31:05.721719+00:00"
+}

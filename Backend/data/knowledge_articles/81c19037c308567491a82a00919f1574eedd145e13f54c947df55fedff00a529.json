@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000047893-finance-payment-gateways-additional-settings-billing-address-countries",
+  "title": "Finance » Payment Gateways » Additional Settings » Billing Address Countries",
+  "text": "Finance » Payment Gateways » Additional Settings » Billing Address Countries\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000047893\nThis section controls the active and featured countries displayed on paid checkout pages.\nHere it is possible to modify the countries that display in paid sig- up forms and choose which countries are displayed or not:\nIn order to select which countries to display on the section above, go to Finance » Payment Gateways » Additional Settings »\nBilling Address Countries\nA new page will open where the Active, Featured and Not Active Countries can be selected:\nCountry Status Types\nNot Active\n(The country is\nnot\ngoing to display as an option on the Sign-Up / Checkout Page)\nActive\n(The country is going to display as an option on the Sign Up / Checkout Page)\nFeatured\n(The country will show up first and so on, on the list)",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091457115/original/5jtXqRgZOyRpvNu1OQEIrCCPuhtwIik9Mg.png?1618607024",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12172226904/original/On2_Vi14LbOdd0o6Pa_ucpnsNJbNbF8lHw.png?1766170793",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12172226957/original/htjOsAPjubFZ6MSrKGX2JFaZooSPyjiOPQ.png?1766170866",
+      "alt": ""
+    }
+  ],
+  "content_hash": "fbb8b4159792ea8c87124ed145cf831146990c35be56753d5b82f43b7293c97c",
+  "fetched_at": "2026-10-19T01:29:34.384087+00:00"
+}

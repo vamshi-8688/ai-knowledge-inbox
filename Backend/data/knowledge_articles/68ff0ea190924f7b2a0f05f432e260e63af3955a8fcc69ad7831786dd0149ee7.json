@@ -1,0 +1,45 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000050599-facebook-pixel-",
+  "title": "Facebook Pixel",
+  "text": "Facebook Pixel\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000050599\nWhat is Facebook Pixel?\nFacebook Pixel\nis code that can be placed on the website. It helps track conversions from\nFacebook\nads, optimize ads based on collected data, build targeted audiences for future ads, and re-market to qualified leads—people who have already taken some kind of action on the website.\nAdding FB Pixel\nGo to:\nhttps://business.facebook.com/\nClick on Events Manager:\nCreate the new Event:\nSelect\nWeb\n:\nNow select\nFacebook Pixel\nand hit\nConnect\n:\nName the Pixel:\nClick on \"\nInstall code manually\n\":\nFacebook Instructions\n: Paste the pixel code into the bottom of the header section just above the </head> tag. Install the base code on every page of the website.\nMake sure to save the Pixel Code, example:\n<!-- Facebook Pixel Code -->\n<script>\n!function(f,b,e,v,n,t,s)\n{if(f.fbq)return;n=f.fbq=function(){n.callMethod?\nn.callMethod.apply(n,arguments):n.queue.push(arguments)};\nif(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';\nn.queue=[];t=b.createElement(e);t.async=!0;\nt.src=v;s=b.getElementsByTagName(e)[0];\ns.parentNode.insertBefore(t,s)}(window, document,'script',\n'\nhttps://connect.facebook.net/en_US/fbevents.js'\n);\nfbq('init', '2956733807889962');\nfbq('track', 'PageView');\n</script>\n<noscript><img height=\"1\" width=\"1\" style=\"display:none\"\nsrc=\"\nhttps://www.facebook.com/tr?id=2956733807889962&ev=PageView&noscript=1\n\"\n/></noscript>\n<!-- End Facebook Pixel Code -->\nNote\n: The Pixel Code added on this article is for demonstration purposes only, the only code that is going to work on the site is the one generated on the Facebook account.\nThen click on Continue:\nWhere do I place this code on the site?\nPlace the Facebook Pixel code in the\nHEAD\nsection of the website and click on Save Changes:\nImportant Note:\nTo learn how to track member sign-ups with Facebook Pixel, please refer to the article down below:\nTracking Member Sign-Ups Events With Facebook Pixel",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12102667049/original/c1ocgv4DC2d9NU--mBJb0y--Eja3F_3fkg.png?1640100691",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12102667128/original/sCZ1rBTg2Tn18xRnf8NLlIu8oCCoX7aQeA.png?1640100776",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12102667188/original/vfavHuu05Fh7WbybyYlSNN-rMp7UyLq7WA.png?1640100818",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12102667058/original/oQqQxRu5cfF5-L0GaZ4uX5E_Zt_AuoRmgA.png?1640100699",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12102667067/original/LbfZNMWc4weXsozOvNwsXvydYZ_cDIdjaw.png?1640100708",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089085966/original/RMnehIAc3Uo35AeGxEYJO1K9QRm8BKIyIQ.png?1613921378",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089085970/original/yA9gJvH3YuB0M-9guSF-mh6j01dyr6ZUOw.png?1613921405",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089085981/original/X3JyOo1zA7qswfYGLYoPQNSYxz-e0HLpMQ.png?1613921481",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12102667563/original/Ubl3dNjk0IKgnzKWshQ5tw4MaYD5uKRMxQ.png?1640101120",
+      "alt": ""
+    }
+  ],
+  "content_hash": "7df81232e5307d8232146b7647d8a735cdd5a50e3ec577c80584fc017a88268c",
+  "fetched_at": "2026-10-19T01:30:58.956405+00:00"
+}

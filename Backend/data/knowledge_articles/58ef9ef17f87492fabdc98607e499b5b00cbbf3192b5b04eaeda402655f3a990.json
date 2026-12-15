@@ -1,0 +1,57 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000073931-global-website-search",
+  "title": "Global Website Search",
+  "text": "Global Website Search\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000073931\nOverview\nThe website’s default keyword search allows users find exactly what they’re looking for… However, visitors need to search member listings and different types of posts separately.\nGlobal Website Search simplifies keyword searches by presenting all the results of a search, regardless of if the results are member listings or different post types.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nGlobal Website Search Add-On\nEnabling the Add-On\nInside the Design Settings there are 2 places where this search module can be selected.\nGo to\nSettings > Design Settings:\nHeader Global Search\nUnder the\nGeneral\ntab open the\nHeader Design:\nSelect the Search Type inside\nHeader Design\n>>\nHeader Search Module\nand scroll down until the Global Search options show up and select \"Global Website Search\" or \"Global Website Search + Location\":\nFront End\nHomepage Global Search\nUnder the\nHomepage\ntab open the\nSearch Box/ Call to Action:\nSelect the Search Type inside the\nSearch Box / Call to Action\nand scroll down until the Global Search options show up and select \"Global Website Search\" or \"Global Website Search + Location\":\nThis will allow the website users to search for a specific keyword and it will show results from all of the available features.\nFront End\nOnce the admin either chooses to add this to the homepage or to the header search this will be added to the HEAD of the site automatically:\n<!-- Google Sitelinks Search Box -->\n<script type=\"application/ld+json\">\n{\n\"@context\": \"https://schema.org\",\n\"@type\": \"WebSite\",\n\"url\": \"addonsdocumentation.directoryup.com\",\n\"potentialAction\": {\n\"@type\": \"SearchAction\",\n\"target\": \"addonsdocumentation.directoryup.com/sitesearch/?q={search_term_string}\",\n\"query-input\": \"required name=search_term_string\"\n}\n}\nThis will allow Google to use a search box within the search results. Here is an example search result for \"Pinterest\" on Google that returns a sitelinks search box for the Pinterest website:\nGlobal Website Search Sidebar\nAlso, adding this search type will change the sidebar that is on the search results pages so it will also use a Global Website search type. The admin will be able to edit this sidebar without any problems:\nTo learn more about sidebar, please follow this article:\nToolbox » Sidebar Manager\nGlobal Website Search URL\nThe admin has access to edit the default URL of this search result by going to Content - SEO Templates and editing the Global Website Search.\nThe admin will also be allowed to limit which post types will show up in the Global Website Search Results:\nWhen this setting is set to no, it will not show any results within the Global Website Search Results:\nAll feature posts within Content - Edit Post Settings have this option giving the admin full control of what will display.\nPagination and Result Limit Settings\nThe Global Website Search add-on search results page displays only the first 10 results for each post type, without pagination. There are no other settings to control this. However, below each post type’s 10 results, a button links to the full results page, where users can view the complete list of results with pagination for easy browsing. This setup ensures that while the initial global search page remains streamlined, users can still access and navigate through all results for each post type if they wish.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091588141/original/pW1I22mUCQSSJeClB_eQt3bHGe0iOuvI2w.png?1618929904",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091588586/original/jXNCkkK-64RenEmhARwiTxxptG_lyEMO8A.png?1618930273",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091588801/original/UPJcvuud3WQYatqBBpyc43vS_Q7ElrVMrA.png?1618930488",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091588969/original/mgCgpIYYivFsg3cn5TcFaXRvi5snYQ1BVQ.png?1618930641",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091590036/original/-ecf8tI8HpLHDCmBm0xEEQDgAQstJpUveQ.png?1618931488",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091590068/original/HBR_jE3SGi7HkC0yoAH-9sPeoAd5SXXa7g.png?1618931531",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091590254/original/gnaejotZfGUKN1JGyvuAi6BrX2-4KOsi_w.png?1618931661",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091591264/original/qj7_GEmLJjs3U977dXf06cj05mA7gI9A1A.png?1618932593",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12081931085/original/e-j7o0LtAud3nPXuiN4Gq3TZpFJU0c_R9Q.gif?1599082643",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12082409004/original/58xTZFLYKxeYqWPUbE_czL-hCNKlcZo0iw.gif?1600147062",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12087617464/original/bp1RrEMVu8-MHm0kJ2bRfN9z5hspPipBDg.gif?1611010520",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12087617547/original/1YynfOH0785r3jqagxUWM4f3uJDLJLbsLw.png?1611010654",
+      "alt": ""
+    }
+  ],
+  "content_hash": "37cea0a019f6b78a2e80ce28832b283fbec8a44fe268b28a80905dcb317f6c92",
+  "fetched_at": "2026-10-19T01:39:03.082386+00:00"
+}

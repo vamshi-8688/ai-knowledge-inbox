@@ -1,0 +1,53 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000002336-how-to-post-a-photo-album",
+  "title": "How to Post a Photo Album",
+  "text": "How to Post a Photo Album\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000002336\nTo post a Photo Album, access the Member Dashboard, on the left sidebar find the Photo Album post type, click on it to make a new post.\nIMPORTANT:\nIf the Photo Albums option is not included in the member dashboard, the post needs to be enabled for the membership plan in the post publishing tab:\nFinance » Membership Plans - Post Publishing\nPhoto Album Form\nAdd some content to the post, for example a title, description, category and more as explained below:\n1.\nPublish content on the site or save it as a draft.\n2.\nAdd the Title of the Photo Album.\n3.\nSelect the Category for the album.\n4.\nEnter keywords that apply. Separate with comma.\n5.\nEnter the main Description of the Photo Album.\nUpload Photos\nAfter all of the details have been saved, add the images to the Photo Album post.\nUpload as many images as needed (Gifs are not supported):\nTitle:\nAdd a Title to the Image.\nDescription\n: Add a Description to the Image\nRotate\n: Option to rotate the images.\nMove to...:\nMove the images to another Photo Album post from the same member.\nAfter adding the photos, there are three additional options:\nScroll to Bottom\n: This button is to jump to the bottom of the page quicker when\na photo album has many images\n.\nDisplay Order\n: Go to the Photo Display Order screen.\nSave Changes\n: Save image titles and descriptions.\nPhoto Display Order\nArrange the Photo Display Order:\nSee how the images can be arranged and select the cover image for the post in the following GIF:\nMember Dashboard Options\nDifferent options are available on this section. For more information, please refer to the image and points shown below:\nPhoto Albums\n: Will show all the photo albums and display the amount of albums in the account.\nAdd a New Photo Album\n: Click to add a new photo album. It will not display if the limit of posts has been reached.\nEntries per Page\n: Click on the dropdown to choose how many entries will show per page (5, 10, 25 or 50 entries).\nOrder of the Posts on the Page\n: Newest, Oldest, Updated (first), Updated (last), Start Date (first), Start Date (last).\nFilter by Status\n: Published, Draft or Expired.\nFilter by Keyword\n: Enter a desired keyword to display all photo albums that contain it.\nPhoto Album Post Module\nOnce the Photo Album has been created, it will display the current Status:\nPublished\nDraft\nExpired\nThe number of\nViews\nand\nBookmarks\nwill only show if the correspondent add ons are active on the site.\nActions Dropdown\nClicking on the\nActions\nButton reveals additional post options:\nView\nEdit\nUpload Photos\nClone\nDelete\n* Keep in mind that the Clone option will only copy the post details, not the images.\nLive Photo Album Post\nOnce published, this is how the Photo Album posts display on the site:\nAll Post Types have a designated search results page:\ne.g.:\nhttp://yourbrilliantdomain.directoryup.com\n/photo-albums",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12163319262/original/klKJHfoXkxGg-z7AmxXMf_J9nNqSRnh2kQ.png?1750789282",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12163319599/original/vm26ksOTDLCiljSKLxx3FHfwqerNhn9bTw.png?1750789597",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12163327252/original/GNfZaeE74uvHK8QC3K-xLQPI58KqcBdFWw.png?1750796947",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12163433355/original/PGj6hzYvO1QCw1jNaB23Tkupz4qmL2ClQA.png?1750955412",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12163432298/original/jQ8pwiLILtt0RXtPaj0NJVJSRCEqSE1buA.png?1750954393",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12072066310/original/3BQyLWDI4ibLf2hTM4jOadd2ffrFu8yoew.png?1578407973",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12072066563/original/PC5j2qRW1bqDIvBte3_BdssF5wuG71IaBg.gif?1578408183",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167329220/original/XRb9yqidnRWoFsPOYmQz3BkoFmbnowEDRA.png?1757609847",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167326844/original/1lTYR9Hx01HL7QX8xpR3aMt_ttL2RtQxyw.png?1757607515",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167326854/original/pPqAAD9tCN8dn0O07JDnTBUb92mCwxaQxQ.png?1757607531",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12163434439/original/2XVtLrQnlJfvOA3ai6HRLk9OWbQeSBOcwg.png?1750956597",
+      "alt": ""
+    }
+  ],
+  "content_hash": "89a43d0f49fa724f2c223e2cf24a0f183d4ae6d56c2b9c10c464a900d3e41d96",
+  "fetched_at": "2026-10-19T01:20:06.047669+00:00"
+}

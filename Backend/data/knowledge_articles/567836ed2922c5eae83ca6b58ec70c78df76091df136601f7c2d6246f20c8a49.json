@@ -1,0 +1,65 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000059648-in-depth-look-into-each-form-field-type",
+  "title": "In-Depth Look Into Each Form Field Type",
+  "text": "In-Depth Look Into Each Form Field Type\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000059648\nWhat Are Field Types?\nThe\nField Type\nsetting determines how a form field displays on the front end.\nField types can be found under\nEdit View\nfor any form:\nSelect Fields\nCheckboxes\nTo add options to a checkbox field, click\nAdd Option\n.\nSpecify the option display name and database variable. The database variable is created automatically but can be edited if needed.\nFront-end view:\nDrop-down List\nThe same logic used for checkboxes applies to drop-down lists.\nFront-end view:\nMultiple Choice Radios\nThe same logic used for checkboxes applies to radio buttons.\nYes or No\nImportant Note:\nFor all select-type fields (Checkboxes, Radio Buttons, and Drop-down Lists), keyword searches will match the saved field label content.\nText Inputs\nCustom HTML\nEmail Address\nSection Title\nImportant Note:\nRequired Field and Database Variable settings are not applicable for this field type.\nSubmit Form Button\nImportant Note #1:\nRequired Field and Database Variable settings are not applicable for this field type.\nImportant Note #2:\nWe recommend using Bootstrap button classes. Reference:\nBootstrap Buttons\nIn the example above,\nbtn btn-danger\nwas used to style the button.\nFancy Fields\nFile Upload Field\nImportant:\nMaximum file size:\n10 MB\nDefault availability:\nListing – Additional Details – Member form\nThis field can be used on other forms with the\nFile Uploads for Forms\nadd-on.\nAdditional Information:\nHow to Use or Modify the Member Upload CV or Brochure Field\nFroala Text Editors\nFroala Text Editor – Basic\nFroala Text Editor – Image Upload\nFroala Text Editor – Image Upload + Pre-Made Elements\nFroala Text Editor – Access Media Manager\nFull details are available here:\nFroala Text Editor: Versions and Upload Capabilities",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12110314650/original/ffNJDym9_RpFAQjKCQBx0yxhm93f31p8HQ.png?1655225916",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12095102871/original/J7oZ7a6I-CuzZmYnzjYkYNjrMtq555pxSg.png?1625581565",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12095103087/original/v8p8ykKsIH5qmg57NpyUOvcsG68NnNuWrg.gif?1625581719",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12095103222/original/_AZyytWQcrQa-T6gTaDpq1BZuYeFfCs1OQ.png?1625581837",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12095103383/original/HfKaLs5AomDtOj3zPfCOJZT7lNmx_Ajq-g.png?1625581985",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12095103297/original/_x8bQGKn1GZqiupxt9932aRYE2edpvzxOA.png?1625581909",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12095103496/original/S_d0P3EZ2D02FchkYfNb85XHFn9E2CvrbA.png?1625582071",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090919347/original/PMtqfpjmTpsyJeq89OCt5gHhTuuHsOvRbQ.png?1617673736",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090919104/original/56jHOBONJ52ylWObN7tbtFsRlUHRkmWVtw.png?1617673297",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090919394/original/QZQsbouWgevObty1_YgNr5B524lUHUBz_w.png?1617673779",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12081107264/original/M2dptRGY6FDFJUnh-t3oYldn4rdphUQmaw.png?1597304157",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094101147/original/olKIgMF983OBuw1qbJt5Y-KO3bYsC4BdlA.png?1623768968",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094101661/original/GnsM7A18ygPLJ56YhdsGxWnWCvjicOJkfw.png?1623769355",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12108766001/original/GqrI0vW-SHnUfjQ3nb0AFl1S_IZhqI4KuQ.png?1652201707",
+      "alt": ""
+    }
+  ],
+  "content_hash": "3e5e332745e7523d2bba863c663f6192e4ff4fb20a8bdfc7721e002fcc69475c",
+  "fetched_at": "2026-10-19T01:34:26.228685+00:00"
+}

@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000101405-how-to-remove-location-searches-from-the-search-modules",
+  "title": "How to Remove Location Searches from the Search Modules",
+  "text": "How to Remove Location Searches from the Search Modules\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000101405\nFor the\nHomepage\n,\nHeader\nand\nMember Sidebar\n, you can just choose search modules that don’t have location in them:\nDesign Settings » Header Design\nDesign Settings » Header Search\nDesign Settings » Search Box / Call To Action\nToolbox » Sidebar Manager\nFor the\nPost Types\nsidebar, the location search field is wrapped with a CSS class that can be targeted with one rule to hide it for all those:\n.location-search-field {\n  display: none;\n}\nThis will hide the rest of the location input fields for posts in the sidebar searches.",
+  "images": [],
+  "content_hash": "e9963610932f220d567a1bd75681685cdfb7c323b80304edcc4ec9ab44bb72ea",
+  "fetched_at": "2026-10-19T02:21:57.983510+00:00"
+}

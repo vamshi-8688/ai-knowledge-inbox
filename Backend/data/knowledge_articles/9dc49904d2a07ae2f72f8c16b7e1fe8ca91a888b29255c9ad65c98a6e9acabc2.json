@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000027134-turning-off-auto-pluralization-for-seo-templates-adding-an-extra-s-",
+  "title": "Turning Off Auto-Pluralization For SEO Templates (Adding An Extra \"S\")",
+  "text": "Turning Off Auto-Pluralization For SEO Templates (Adding An Extra \"S\")\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000027134\nOverview\nAutomatic pluralization (the system adding an \"s\" within SEO templates) can be disabled for a site.\nSteps\nNavigate to\nAdmin\n>\nSettings\n>\nAdvanced Settings\n.\nSearch for\ndisable_plural_text\n.\nSwitch the setting to\nON\nto turn off pluralization.\nClick\nSave Changes\n.\nNOTE:\nThe setting name is\ndisable_plural_text\n, but it is switched\nON\nto disable pluralization, not off. The\nON\nstate activates the \"disable\" behavior.\nDefault Website Language\nWhen the\nDefault Website Language\nis set to a language other than English, and the\nUse same language for text labels and email templates\noption is enabled, the system automatically disables auto-pluralization to ensure accurate text display.\nRelated Reading\nAdditional details on available variables are covered in the \"\nUnderstanding SEO Variables\n\" article.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184799928/original/Qz2StWghxvI1dNhQfZduV9Xj2AxGT-cM6Q.png?1788783894",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184799953/original/FSFNQcFaqtjrH24wUknadD3fScPykW_xKA.png?1788783930",
+      "alt": ""
+    }
+  ],
+  "content_hash": "d7aa45e6d1ccc35373f06a0ccc3b149a524770119191613e661cbaa63fef71d8",
+  "fetched_at": "2026-10-19T01:23:20.441012+00:00"
+}

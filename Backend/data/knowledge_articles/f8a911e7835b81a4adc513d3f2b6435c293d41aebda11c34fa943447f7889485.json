@@ -1,0 +1,41 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000105771-quick-create-wizard-create-invoice",
+  "title": "Quick Create Wizard -  Create Invoice",
+  "text": "Quick Create Wizard -  Create Invoice\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000105771\nCreate Invoice\nWith this tool creating an invoice for any service to any of the members of the site is quite simple\nWho would you like to bill?\nThe first step is to select the member the admin wants to create an invoice or subscription for.\nWhat type of billing?\nChoose whether this is a one-time invoice or a recurring subscription, both scenarios will have similar wizard steps.\nCreate Invoice / Request Money\nWhen selecting the One time Invoice, the wizard will allow the admin to manually add lines to the invoice. The admin can add as many lines as needed.\nStart Subscription / Recurring Billing\nIn this section the admin will have the option to select the membership plans, the billing cycle, when to bill the member the subscription Cycle Start date and a Discount (optional)\nSet billing timing credits and discounts\nLast step before reviewing the invoice, the admin will be able to decide whether to attempt payment collection when creating this invoice or when to collect the payment\nIf there was a discount, this is where it would be set.\nReview and complete\nThe admin will have the option to review and complete the details before creating the Invoice:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180021312/original/-jJ5ER2PwQnR9SpL7vOeczxdtNFXsT8Opg.png?1780873174",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167279019/original/ymFRON9uiyz2oLEy9RYKbm0GXj40G7ox4g.png?1757535262",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167279063/original/FS-jn2mrhQBI8FAvPVq13FNexUvmM1Fmjw.png?1757535287",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167279223/original/QSHcdUTosu1NzEM3lcY6zn8J4KKOdt0Rmg.png?1757535394",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167279579/original/OFeeL0TJI8JYJ0BBw17D_NuxiPQPjHM32A.png?1757535790",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167279249/original/jRybwZQJUBh78ZDfLS47EakAwyz8yLHeuQ.png?1757535427",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167279451/original/dDZWo6dZv7s-xhLC26TYlVW308i1gl0PEw.png?1757535626",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167279489/original/hPcnCflUtqBYA_TfxtGcXeN3BTabdIfJxw.png?1757535676",
+      "alt": ""
+    }
+  ],
+  "content_hash": "cc128ca881ef591bcfd914eab656245416671542db49d8e42f11d76648b912be",
+  "fetched_at": "2026-10-19T02:23:46.835409+00:00"
+}

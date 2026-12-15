@@ -1,0 +1,25 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000055818-how-to-locate-text-labels-on-the-front-end-of-a-website",
+  "title": "How to Locate Text Labels on the Front End of a Website",
+  "text": "How to Locate Text Labels on the Front End of a Website\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000055818\nFirst, access the website from the admin backend in order to display the\nAdmin Bar\n.\nOnce the Admin Bar is active, click on the \"\nShow Text Labels\n\" icon. All the available Text Labels on that specific page, will be highlighted:\nTo look for the Text Label, scroll through the page, the text label will have a yellow background. By clicking on the text label the system will redirect to the\nText Labels\nsection with a search completed of the text label that was selected:\nOr use the\nText Label Search\nthat can be found in the bottom right corner of the screen:\nEdit the Text directly through the\nText Label Search.\nImportant Note:\nT\nhere are some areas the text labels cannot be highlighted by the tool, like if the text label is the placeholder attribute of a field, a <select><option>, or not initially displayed on the page.  However, using the on-page text label editor, the label can be found.\nAdditional Information:\nSettings » Text Labels",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093775171/original/ZU-seyeBsNeH6Af_IDGRciA1XcHtzRGckw.png?1623171503",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105280011/original/Y1o6nNgroHhtyt7fUGx61KnL-whPaTW7fg.png?1645312414",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12117287013/original/-xs3lmpX-T6QdXW9YmhRuMmhaqFQcRHtzg.png?1668520544",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12128340630/original/UUCbu93SnR8dalmszvIlIr8w9xtn0FNKaQ.gif?1689292723",
+      "alt": ""
+    }
+  ],
+  "content_hash": "d37277821d5bc1b1774e932e8067d94122ca8337ca31525231f4ae518a6b119f",
+  "fetched_at": "2026-10-19T01:32:55.490219+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000001964-how-to-post-a-video",
+  "title": "How to Post a Video",
+  "text": "How to Post a Video\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000001964\nTo post a video, access the Member Dashboard and locate the\nVideos\npost type in the left sidebar or\nVideos\nunder\nPublish\nContent\n. Click the option available to add a new post.\nIMPORTANT:\nIf the Videos option is not visible in the member dashboard, the post type must be enabled for the specific membership plan under the post publishing tab:\nFinance » Membership Plans - Post Publishing\nForm Fields\nContent can be added to the post including a title, description, and link, as detailed below:\nPublish Status:\nPublish content to the site or save it as a draft.\nVideo Title:\nEnter the title of the video.\nCategory:\nSelect the appropriate category for the video.\nImage:\nUpload an image to represent the video. If the site has the\nStock Photo Library\nadd-on it will appear under the Upload Image button.\nVideo Link:\nProvide the video URL. (YouTube + YouTube Shorts, Vimeo, Dailymotion, Rumble, TikTok, TedTalk, and Wistia links are natively supported).\nKeywords:\nEnter relevant keywords separated by commas.\nDescription:\nProvide a brief description of the video content.\nVideo Link Requirements\nUsing the Share Link\nWhen providing the video link, ensure the\nShare\nlink is used rather than the browser URL:\nClick\nCopy\nto obtain the correct link. If the link is copied directly from the browser, the thumbnail may not generate properly, resulting in a missing image in the Video Streaming Widget or the\n/videos\nsearch results page.\nRumble Videos\nFor videos hosted on Rumble, utilize the link provided in the\nEmbed IFRAME URL\nfield:\nManaging Saved Video Posts\nOnce the videos are added, the user will see the videos, actions and statistics (this option appears if site has the\nMember Profile Analytics\nAdd-on).\nOnce created, the post will display its current\nStatus\n:\nPublished, Draft, or Expired\n.\nThe number of\nviews\nand\nbookmarks\nwill be visible if the corresponding add-ons are active on the site.\nCreate a new video\n+ New Video\n.\nClick on the Actions button to View, Edit, Clone or Delete.\nMember Dashboard Features\nThe following options are available within the management section of the dashboard:\nEntries per Page\n: A dropdown to select the number of visible entries (5, 10, 25, or 50).\nSorting Options\n: Sort posts by Newest, Oldest, Updated (First/Last), or Start Date (First/Last).\nStatus Filter\n: Filter results by Published, Draft, or Expired status.\nKeyword Filter\n: Displays video posts containing the specified keyword.\nPublic Video Search Page\nEach post type has a designated search results page accessible on the front end:\nExample URL:\nhttp://example.com/videos\nNote\n: To enable this post type for a specific membership plan, visit\nFinance » Membership Plans - Post Publishing\n.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174275700/original/LEcUKCbXZ9TcRZcVZmRqCOTBXgg57HCotQ.png?1770300608",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174275846/original/5hkGVedBVeqeJi9kcj9XT_NjNYWQJakKWA.png?1770300784",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12148045805/original/wgZS6KLBGiHsFzI5RJFqowBZcxgjC8da8w.png?1723852554",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12148045810/original/tSR2Gae-2DI7DIDzlyyoT3ygLPqysowCbQ.png?1723852587",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12147266159/original/x1tID6gs3JNS0SDMF3Fh3s0F9y8LcmuYrQ.png?1722527644",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174276850/original/ruBW4z9D9mVdKkthE4v6Krh_K1ka0SkDOw.png?1770301427",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174277042/original/snz554H2-4hkkVC8KM8UcJhQcLTVddiaHA.png?1770301508",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174277224/original/4F_So6U47oFVb_1C6cPQtZytY3aGs8MQyA.png?1770301698",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174277337/original/mFV7AhxBSDEUeS4kpNswLb4mKuzlOrZG_Q.png?1770301820",
+      "alt": ""
+    }
+  ],
+  "content_hash": "2087d15fdbeaa07681afe58f342b0f3ebbd4aa1ae43ce9f71d7bfedc5904e01f",
+  "fetched_at": "2026-10-19T01:19:57.952017+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000005791",
+  "title": "Email FAQ | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nSection: Emails\nEmail FAQ\nCan I Send A Mass Email Campaign Using Brilliant Directories?\nThe built-in email system is designed for emailing active members who have requested to receive emails from the site. A common example would be sending a mo...\nHow To Access Webmail Through the Admin Area\nWebmail reads and sends a mailbox's email in the browser, with no mail program to set up. The admin opens it from Settings > Domain Manager > Mail...\nConnect An Email Account to Microsoft Outlook\nThe instructions below provide a general outline of how to connect an email account created in your cPanel account to Microsoft Outlook 2016 (desktop applic...\nManage Your Website's Email Accounts With Microsoft 365\nManage a Website's Email Accounts with Microsoft 365  Microsoft 365 can host email for a domain connected to a Brilliant Directories website. Microsoft ...\nEmail Management FAQ\nHow Do I Add Email Accounts?  How Do I Setup A Third-Party Email Application To Access My Email Accounts?  How Do I Send An Email Campaign To An Existing C...",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "662cfc6c35b17df678a1aebf2fd0976a40a4cf836f9021d12178dc87cd7f855b",
+  "fetched_at": "2026-10-19T01:14:09.982237+00:00"
+}

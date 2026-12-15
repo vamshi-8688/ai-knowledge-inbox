@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000087024-front-end-optimization-enable-resource-delivery-via-cdn",
+  "title": "Front-End Optimization: Enable Resource Delivery Via CDN",
+  "text": "Front-End Optimization: Enable Resource Delivery Via CDN\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000087024\nThe\nFront-End Optimization: Enable Resource Delivery Via CDN\nadvanced setting enables additional\noptimization of the website performance\nby having any CSS  or Javascript resources that are referenced on all pages to be served from\nhttps://www.optimizecdn.com\n.\nIf set to OFF, the system will use relative paths from the domain, but if turned ON it speeds up the delivery of resources vs. the relative path of the domain name.\nTo activate the setting go to\nSettings > Advanced Settings:\nFront-End Optimization: Enable Resource Delivery Via CDN\nThis is a recently added update to our software, for which we added code to the following default widgets:\nBootstrap Theme - HEAD\nBootstrap Theme - Footer - Scripts\nBootstrap Theme - Footer - Scripts - User Search Scripts\nIf the site has one or more of these widgets customized the system will check if the website has these custom widgets and if each widget does not have present\nbrilliantDirectories::cdnUrl().\nIf one or more of these widgets are missing this code, a pop up will display with a recommendation:\nAnd the setting will display a warning indication which of these widgets need to be updated or disabled:\nTo fix this, there are a couple of options:\n1. Disable the custom widgets that are indicated in the warning message.\n2. Keep your custom widget, making sure to include the\nbrilliantDirectories::cdnUrl() code,\nby comparing the custom and default widgets and adding it in the right section.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107960602/original/qfL82X9Z70ywb5-Z49PjjqCvsPpl1djQug.png?1650560630",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107961108/original/Lh88XHZuchuIFXbjaglRkturkF19jvxKRw.png?1650561363",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107960839/original/ospi7BTjmq0k7cLXvo9PdmOJLtiDepS6lQ.png?1650561010",
+      "alt": ""
+    }
+  ],
+  "content_hash": "62c54a3f60516117ee1b915b60f0014c9b85eaa44fb60455f459bc746800539c",
+  "fetched_at": "2026-10-19T01:46:14.955550+00:00"
+}

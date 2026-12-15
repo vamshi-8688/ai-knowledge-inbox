@@ -1,0 +1,41 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000002341-how-to-post-a-coupon",
+  "title": "How to Post a Coupon",
+  "text": "How to Post a Coupon\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000002341\nAccess the Member Dashboard, on the left sidebar find the Coupon post type, click on it to make a new post.\nIMPORTANT:\nIf the Coupons option is not included in the member dashboard, the post needs to be enabled for the membership plan in the post publishing tab:\nFinance » Membership Plans - Post Publishing\nAdd some content to the post, for example a title, description, image and more as explained below:\n1.\nPublish content on the site or save it as a draft.\n2.\nAdd the Title of the Coupon.\n3.\nAdd an image to the Coupon.\n4.\nSelect the type of offer for the Coupon.\n5.\nSelect the category for the Coupon.\n6.\nSelect the end date of the Coupon.\n7.\nEnter the Coupon Code.\n8.\nAdd an External Link if necessary.\n9.\nAdd the Company Name\n10.\nAdd the address of the Company or where the Coupon can be used\n11.\nThe Complete address will be auto-populated by typing it in point #10.\n12.\nEnter the keywords that are related to the Coupon.\n13.\nEnter the Description of the Coupon.\nOnce the Coupon has been created, it will display the current Status (Published, Draft, Expired). The number of views and Bookmarks will only show if the correspondent add ons are active on the site. Click\nHere\nto learn more.\nClick on the\nActions\nButton to View, Edit, Clone or Delete the post:\nMember Dashboard Options\nDifferent options are available on this section. For more information, please refer to the image and points shown below:\n1.\nCoupons: Will show all the coupons and display the amount of coupons in the account.\n2.\nAdd a Coupons Click to add a new coupon. It will not display if the limit of posts has been reached.\n3.\nEntries per page: Click on the dropdown to choose how many entries will show per page (5, 10, 25 or 50 entries).\n4.\nOrder of the Posts on the Page: Newest, Oldest, Updated (first), Updated (last), Start Date (first), Start Date (last).\n5.\nFilter by Status: Published, Draft or Expired.\n6.\nFilter by Keyword: Enter a desired keyword to display all coupons that contain it.\nLastly, all Post Types have a designated search results page:\ni.e\nhttp://yourbrilliantdomain.directoryup.com\n/coupons\nNote\n: To enable this post type on a membership plan go to\nFinance » Membership Plans - Post Publishing\n.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12081857469/original/sNvMi9sShVO_ybnkw2MvYKE3k1Dvq42_tA.png?1598966626",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12073280394/original/BtJ6fI8IU3cYJaI0yy3d60hLZ7gXW59sow.png?1580420833",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12073280486/original/OvtUmbgtMyLYpVWcZCmbh8JdA6JiiQWZSg.png?1580421023",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12073280517/original/K30knt69qroGIANif1MHkFC6am_ClOH4_Q.png?1580421093",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12081857656/original/IU1vbA3WYmImQxEcAvcLCSCQ2YFt5H45sA.png?1598966803",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12073280786/original/YQ2yZm0ZPg1vdh4KOk9M2klfvgtVBJuyVg.png?1580421496",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12081869708/original/L8oy8ajOEm_k5Eb-CDBhQ6V4hHLsC-z3hA.png?1598980271",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12073280839/original/zu2hRrMgMPXMYYBIk44ftHTsXETM4kSvDA.png?1580421577",
+      "alt": ""
+    }
+  ],
+  "content_hash": "1f0d891a953d28a52ba894c3853eb78025e4ba3230f8bac562b6baa3aca6200a",
+  "fetched_at": "2026-10-19T01:20:12.577330+00:00"
+}

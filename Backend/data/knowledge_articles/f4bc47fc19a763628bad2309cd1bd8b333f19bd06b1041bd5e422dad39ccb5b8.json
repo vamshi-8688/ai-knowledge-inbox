@@ -1,0 +1,29 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000080093-how-to-edit-the-reviews-form",
+  "title": "How to Edit the Reviews Form",
+  "text": "How to Edit the Reviews Form\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000080093\nEdit the Reviews Form:\nNavigate to Toolbox - Form Manager look for the form:\nListing - Write Review\nHover over 'Actions' and click on Customize:\nThe Title and Review fields can be edited inside the Reviews Form. Bear in mind that the option to make the Title field required will not display, due that this field will always be required.\nThe email address is a mandatory field. Even though the form has the option to turn off the required field, the reviews feature is coded to require this field always.\nAdditional Information:\n»\nToolbox » Form Manager Folder\nEdit the Rating Criteria\nThe Reviews form also includes a list of criteria to rate the member:\nThe rating criteria can be edited through the text labels. Go to:\nSettings > Text Labels\n> search for \"rating criteria\":\nIMPORTANT\n: If one of the 6 labels is left blank, it will not appear on the form:\nFor more infomration please refer to the following articles:\n»\nHow to locate Text Labels on the Front End of The Website\n»\nSettings » Text Labels",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12102346892/original/puXVx5eBP5wTe8DciNNV8LZmswvAV4mpAg.png?1639489761",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12102347353/original/Z5x-dOafm-BTkTy5JAfjFNpKNx0wfvPtEQ.png?1639490137",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093765961/original/KNelS5lVPeRmM0vlFhCVWsAVnSzYwmKoTg.jpeg?1623162333",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12102347825/original/TIY0rhZtD1_aYn81mcOLiPS-E2TgCoDJ-g.png?1639490546",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12102348434/original/Uj3gb_ZCaXj5LI7EqZkl8DqvsCpHSuzRGg.png?1639490952",
+      "alt": ""
+    }
+  ],
+  "content_hash": "397d92d60accff9f163ec903e9a4117301cdaa80216a461a67eb453f0bea5d64",
+  "fetched_at": "2026-10-19T01:43:23.817781+00:00"
+}

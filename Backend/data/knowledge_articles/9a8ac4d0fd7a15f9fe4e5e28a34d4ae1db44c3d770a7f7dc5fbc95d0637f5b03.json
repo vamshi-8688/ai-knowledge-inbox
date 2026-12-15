@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000060081-how-to-search-for-sub-account-members-in-the-database",
+  "title": "How To Search For Sub Account Members In The Database",
+  "text": "How To Search For Sub Account Members In The Database\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000060081\nTo see the list of members who have been added as a sub account, Navigate to\nDevelopers\n-->\nMySQL Database\n:\nClick on the database that ends with wording \"\ndirectory\n\":\nConduct a search for the table\nusers_data\nand open it by clicking on it:\nClick on\nSQL\n:\nPaste the specified SQL code and click\nGo\n:\nThis is the SQL code needed to run:\nSELECT * FROM `users_data` WHERE parent_id > 0\nWhich will display your members that are added as sub accounts:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181295265/original/JTbR7UUvK-JVmiCXwHSzwsduycvxoxcIgw.png?1782859186",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12054756843/original/-TTymp_26JNpYlimLXee1IrWG4XeblcAHg.png?1564938216",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12054756885/original/wAcgeIaMYrBS2xKDcwFmB8yjTBnTlpMWAw.png?1564938245",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12054756890/original/I5MGdBi_epDaBJGuBdTxjKQulEDix-Fmqg.png?1564938274",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12054757050/original/_YVNJ-7l0NYNcVZxLqXDm9JV7yiuukkWbQ.png?1564938618",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12054757088/original/BV7BBbaW87IVCxmHtUMKyv2iBru04Z39Wg.png?1564938703",
+      "alt": ""
+    }
+  ],
+  "content_hash": "84fc3061e9e88af9ddb51690a217d6a82b7d9e2be1d9efa4aba6e58197cc6af9",
+  "fetched_at": "2026-10-19T01:34:39.328429+00:00"
+}

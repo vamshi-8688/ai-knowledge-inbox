@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000039516-12-29-17-software-updates",
+  "title": "12/29/17 - Software Updates",
+  "text": "12/29/17 - Software Updates\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000039516\nWe made updates to several Default Widgets this week. If you have customized any of these widgets and would like to update your customized widget, you can find the latest code in the corresponding Default Widget. Please remember that if you have a custom version of any of these widgets, our latest updates have not been pushed to your website.\nUpdates:\nWe refactored one of the core files that loads every time a frontend page of a website is requested in order to make it process faster.  We also removed several lines of code that were present to support pages that have since been deprecated.\nWe fixed an issue that was affecting the normal behavior of the US MAP Search Widget.\nWidget Involved:\nBootstrap Theme - Homepage Search - Clickable USA Map\nWe improved the CSS of the Edit Package Data Flow Lightbox (Lead Settings section) in the Admin.\nWe released version 2 of the Add-On Manager System.\nWe improved the Restore Default Code Module in the Edit Post Setting section on the Admin in order to remove the blank lines that were added when the code was restored from default.\nWe removed the Recaptcha Update Message from the Admin when the Software Version is lower than 4.",
+  "images": [],
+  "content_hash": "edaaedd45fdc64f345450ac3720ad22f63a455b5de08d5cbad533f0c5f17fd74",
+  "fetched_at": "2026-10-19T01:26:26.969732+00:00"
+}

@@ -1,0 +1,101 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000050711-everything-about-froala-wysiwyg-text-editor",
+  "title": "Everything About Froala WYSIWYG Text Editor",
+  "text": "Everything About Froala WYSIWYG Text Editor\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000050711\nWYSIWYG is an acronym for \"what you see is what you get\". In computing, a WYSIWYG editor is a system in which content can be edited in a form closely resembling its appearance when printed or displayed as a finished product, such as a printed document, web page, or slide presentation.\nWYSIWYG editors can be found in multiple locations both on the admin side and on the front end throughout the BD platform.\nAdmin Section Froala\nThese are the areas of the admin dashboard that contain Froala editors.\nWeb Page Builder\nMy Content -->\nWeb Page Builder\n--> Click “New Webpage” OR “Edit” on the preferred webpage\nWYSIWYG editor options are highlighted below:\nForms Inbox\nEmails →\nForms Inbox\n→ Click on “Reply”\nWYSIWYG editor is highlighted down below\nCompose Emails\nEmails →\nCompose Emails\nWYSIWYG editor is highlighted down below\nEmail Templates\nEmails →\nEmail Templates\n→ Click “New Email Template” OR “Edit” OR “Customize”\nWYSIWYG editor is highlighted down below:\nNote: Use\nBD Butler\nto create a distinctive email design with AI.\nFront-end Froala\nThe only access website members have to the WYSIWYG editor is through\nwebsite Posts\n.\n*\nPosts\nare anything that members can post via their member dashboard. Click\nHERE\nfor additional information.\nOn the image below there is an example of how the editor displays to members when creating a Product post.\nIn-depth Look & Features\nAll the sections of the software mentioned above have a WYSIWYG editor. As per default settings, the posts use a Public Version Froala, which means some features will be different from the Admin Froala. To learn more about the different Froala versions, click on this article\nFROALA Text Editor: Versions and their Upload Functionalities\nHTML 5:\nThe Froala Rich Text Editor is built respecting and taking advantage of HTML 5 standards.\nCSS 3:\nWhat better way to improve user experience than using CSS 3? Subtle effects make the editor even greater.\nKeyboard Shortcuts\nShortcuts enable users to activate specific commands using only the keyboard.\nBold\n: Ctrl + B\nItalic\n: Ctrl + I\nUnderline\n: Ctrl + U\nStrikethrough\n: Ctrl + S\nIncrease Indent:\nCtrl + ]\nInsert Link\n: Ctrl + K\nInsert Image\n: Ctrl + P\nUndo\n: Ctrl + Z\nResponsive Design\nContent will be responsive. Easily upload images and edit them using the additional Image Options. Click on the following article for more details and information on\nHow to Post Images On WYSIWYG Editors\nFont Family\nSelect the desired font family. This option will only be available in the admin Froala editor.\nLearn more here:\nFROALA Text Editor: Versions and their Upload Functionalities\nBasic Styling\nBasic styling, such as bold and italic are built-in in the main code. Perfect for a simple WYSIWYG HTML editor.\nFont Size\nChange the font size with pixel precision. No more \"small\", \"medium\", \"large\" and nothing between them.\nColor Picker\nChange the text or background color as desired by selecting from the color palette. The color palette will also have up to 9 custom colors pre-selected to match the Main Website Colors selected through the Color Sets or Design Settings.\nCode View\nThis option will allow users that have knowledge about HTML more control when it comes to creating content.\nTable\nThis functionality allows adding tables to the content of a web page.\nEach cell has its own FROALA editor options:\nClick on these helpful articles for more information on Tables:\nFroala Editor - Tables\nWeb Page Builder: How Tables, Columns and Rows Behave on Mobile Devices\nLine Height\nThis option is available to change the spacing between lines of text.\nClear Format\nThis option removes styles and formatting when pasting text from another source.\nAfter pasting the text highlight it and click on the \"Clear Formatting\" button to remove styles.\nIcon Picker\nAdd different icons using this Froala option. This is only available on the admin Froala, click here to learn more:\nFROALA Text Editor: Versions and their Upload Functionalities\nInsert Link & Button\nTo add a link select the \"insert a link\" option and add the information as needed.\nOnce the link has been added, it's possible to make it a button. Click on the style option and choose the preferred button:\nTo learn more about the color of the buttons, click on the following article:\nDefault Button Link Colors\nExample",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181398806/original/ZUpSRfrLXdeR4ZcBDSC64L3siRwLDQq6Hw.png?1783006524",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181398848/original/i5fPLuARoytbZV9g2CKRKVYJBAzYQxv-oA.png?1783006580",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12171166220/original/BOiSyBJL509TFPjfi7jOYZGbyNl4pTEEuA.png?1764259287",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12171166245/original/Q5x0MrQ_fLxoAJrLRqqhsi6FXqJOOTd7yg.png?1764259318",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12171166259/original/znOmtncXfU5AHJjR-2lIIhKTWsEq4N6RDw.png?1764259342",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12171166336/original/ST_MMTPQ-76vtXwekmWj4bOmNIj1kY99XQ.png?1764259470",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181399092/original/fWNa2jxCB-Kb4CPdVHsMv4CVxqdgHtpy3Q.png?1783006716",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12171166612/original/yJw2GhGworkzE4m7tXfsArwQrmRy_onamA.png?1764259825",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12171166655/original/FNIwMhPejulCzO52iINq17oIvyExT9tXCA.png?1764259927",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181399359/original/R7Yk3as6485w90yUO29-QgrIQZ1-WUhs9g.png?1783006942",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181399426/original/GSOcFg28MD_lpNavZV-iT3dwceMH1_PJyA.png?1783006998",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181399500/original/ZYwdLEL0F_VGiKB5LTPizl-yQwyZSFibYA.png?1783007045",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181399562/original/NGtHzdVcHAWRx69AMOliEdxVLGxEtuhndg.png?1783007100",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181399626/original/4Y2gnvSQiCzVW7bmTJJjLpDuF2ZSiaZTNw.png?1783007177",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181399649/original/LA6Ez4s1A2HJTvAnTUgHfpg8nO4kiCVo5Q.png?1783007217",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181399702/original/Y778mlPzXS4Hj9V_yMoPrShbV144oWOLjA.png?1783007267",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124819167/original/m92yw73EhcnSmfYiWhLqDHS3Vhm1C9mQDQ.png?1682974759",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124819174/original/0EDr3nMbLKIPGPBFtSuaMxySeNfc0cs-vg.png?1682974769",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124819204/original/9ZK7wo0XkDBT7ODC0tN5Ms0YEdek9etk8g.png?1682974790",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124819205/original/1zc2RoFZTIi_TbHmTNBaDPG4iM6HnBwP-g.png?1682974799",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124819230/original/0-0MGZZt9gyg6BKu8gygOD1taX3xQyS2LA.png?1682974810",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124819237/original/BsRslz2GpSJYC18kDXgtv5cFyW5L5MBmFg.png?1682974822",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12147839065/original/yGPbbEXzbEwiapBCiRIAJtIqGruQrpmnWw.gif?1723561989",
+      "alt": ""
+    }
+  ],
+  "content_hash": "d369f13b877cd995cb6ca1695f7a80f4feb4ef98bffdafa38628ddbd35468848",
+  "fetched_at": "2026-10-19T01:31:03.388147+00:00"
+}

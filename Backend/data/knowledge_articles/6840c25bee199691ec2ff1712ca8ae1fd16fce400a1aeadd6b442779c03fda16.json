@@ -1,0 +1,29 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000000876-my-content-media-manager",
+  "title": "My Content » Media Manager",
+  "text": "My Content » Media Manager\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000000876\nThe Media Manager helps keep all of the images and files being used by the Admin neatly stored in one place.\nWithin the Media Manager, the administrator can:\nUpload Images & Files\nCreate Folders\nRename Images & Files\nDelete Images & Files\nIMPORTANT\n: When using Safari, the cookies must be enabled in the browser. Please see:\nEnable Cookies in Safari\nHow To Upload Images & Files\nOpen\nMy Content\n>\nMedia Manager\n.\nClick\nUpload Image or PDF\n.\nClick anywhere within the upload box.\nSelect the image or file to upload and click\nOpen\n.\nOnce the green check mark appears, click\nBack To All Media\n.\nThe file extensions accepted by the media manager are:\n.doc\n.docx\n.eot\n.epub\n.gif\n.ico\n.jfif\n.jpg\n.jpeg\n.otf\n.pdf\n.png\n.ppt\n.pptx\n.rtf\n.svg\n.ttf\n.txt\n.vcf\n.webp\n.woff\n.woff2\n.xls\n.xlsm\n.xlsx\n.xml\n.json\n.csv\n.tsv\nImage & File Options\nHovering over an image reveals several options:\nDownload\nPreview\nRename\n-\nHow To Rename Images & Files From The Media Manager\nErase\n-\nHow To Delete Images & Files From The Media Manager\nRight clicking on an image will also reveal additional information:\nFILE INFO\nincludes:\nName\nDimensions\nFile Size\nDate Uploaded\nCopy URL\nImportant Note\nWhen an image is uploaded with spaces in the file name, the system automatically replaces each space with a dash by default to avoid broken image paths. The same applies to folder names. If an image or folder name contains parentheses, the system automatically removes them.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12176443783/original/-0rfoE7wMQNNGz0qB7Si4A7zoveRoqSypg.png?1774366392",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12176443830/original/6uArjXfb_CBIX2cC8QDsjsg_x-wO03sd2A.png?1774366434",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132670574/original/aFatpnkCaNIdHkP7lJaTHb0IDEAI47IytQ.png?1697129338",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12096049320/original/EosSj0nVtA7mCro2myA1AbuH_oOEOYffZQ.png?1627394131",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12096049262/original/ZrfN4E-EnIjy1gWXtXgLtAza6DM1KOk7gw.png?1627394074",
+      "alt": ""
+    }
+  ],
+  "content_hash": "364290ca53b7b4e2731bb3bc11bc4bd9fddb346b69547b6ad743cfbcde22e917",
+  "fetched_at": "2026-10-19T01:19:44.437869+00:00"
+}

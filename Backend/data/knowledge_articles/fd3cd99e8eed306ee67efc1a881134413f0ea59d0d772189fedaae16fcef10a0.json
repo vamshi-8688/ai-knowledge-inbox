@@ -1,0 +1,25 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000069107-member-leads-edit-leads",
+  "title": "Member Leads » Edit Leads",
+  "text": "Member Leads » Edit Leads\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000069107\nBy default all sites come a two ways for the visitors and members to submit a lead - The Get Matched page/form and the Profile Contact forms.\nDuring this process the form submitter may accidentally select the wrong Sub Category or make a typo while filling out their information. At which point they may reach out to the site Admin through the Contact Us form about this error - with this functionality it is possible to go in and edit the lead information.\nHow to Edit a Lead\n1)\nGo to\nLeads » Manage Leads\nIn this example, the visitor selected \"6:00 AM\" instead of \"4:00 AM\".\n2)\nInside the Actions drop-down, select \"\nEdit Lead\n\":\n3\n)\nThis will open a popup with the Lead Form, now it is possible to change the information that was incorrectly submitted:\nThe changes are immediately reflected:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127284061/original/4KJBQPZgnUm7kNmYw2xpVAtrEK3HOb0Tqw.png?1687409768",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127284077/original/3Ikm2NS_DBqwIRrFyYPbbE_akhmJrJZt7w.png?1687409788",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127284126/original/6edwIIa4KUZ2e5rGyXsJxbtbGXRmDVDwFQ.png?1687409932",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127284135/original/-jCB638fiIS5vm7vLyFW-SpEK5pJQV2FxA.png?1687409987",
+      "alt": ""
+    }
+  ],
+  "content_hash": "b1310b4235c04464e5f76d15532720389aebe9de54938c07092439d61e44f11e",
+  "fetched_at": "2026-10-19T01:37:05.355136+00:00"
+}

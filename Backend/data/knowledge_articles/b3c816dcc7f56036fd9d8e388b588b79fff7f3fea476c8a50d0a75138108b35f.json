@@ -1,0 +1,45 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000098739-design-settings-homepage-select-content-to-display-custom-content",
+  "title": "Design Settings » Homepage » Select Content to Display » Custom Content",
+  "text": "Design Settings » Homepage » Select Content to Display » Custom Content\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000098739\nCustom Content\nThis article goes over the available settings to edit the Custom Content sections on the homepage of the website, there are a total of 10 Custom Content sections. This section is meant to be displayed on the homepage exclusively and it consists of a Froala editor. To learn more about the available settings on the Froala editor, navigate to the following link:\nEverything About Froala WYSIWYG Text Editor\nVisual Guide of the Custom Content Settings\n1. Hide On Mobile?\nThis setting controls if this section will be displayed on mobile devices or not.\nNo\nThis will show the section on mobile devices.\nYes\nThis will hide the section on mobile devices\n2. FROALA Editor\nThe settings available for each Custom Content section is the FROALA editor, to learn more about the available settings navigate to the following link:\nEverything About Froala WYSIWYG Text Editor",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12140066190/original/GuXkxa_e4jHn7DHRi09yIkYS5sv9LH3WDA.png?1710259598",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12140066472/original/utJEalW8ob9eNLKqqWdjvj5Ea82l1k3Xwg.png?1710259821",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12140066526/original/RNtZ6ulCPAp_Yco8e6EN8vKGUxSqaXbF7Q.png?1710259909",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12140067657/original/q82LDUyy8tMNfvBMwiZalqSboOK8VEKslQ.png?1710260837",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12140067891/original/xDBlpkwvRhKtrRaaPDEUrN_GlqDFuVDLTw.png?1710260993",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12140068011/original/CBGUH3PX1Tycml0GX9HipWW3AWZflW76Ow.png?1710261079",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12139804412/original/Ol1shLcqe11VTYVCylSAW9Soblj5wpXt0g.png?1709778962",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12140075901/original/EOM9T7twas49YrELibi7_V5zRW8EbbjvEA.png?1710267458",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12140075902/original/ya-zi-yvWE6VtTn4i-rZhGu55-vzsD2pgA.png?1710267459",
+      "alt": ""
+    }
+  ],
+  "content_hash": "e1eb91518c23473ab689f98937ad22397a8b12ff6240eda1b5f588c74991ee76",
+  "fetched_at": "2026-10-19T02:20:27.885514+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000033106-how-to-edit-the-top-header-menu",
+  "title": "How to Edit the Top Header Menu",
+  "text": "How to Edit the Top Header Menu\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000033106\nThe Top Header Menu is the bar that appears at the very top of every Brilliant Directories website, typically displaying contact details and quick links. This article covers editing its content and links.\nTo edit the content in the Top Header Menu or add additional links, follow the steps below.\n1.\nGo to\nToolbox >> Menu Manager\nand click\nCustomize\non the\nTop Header Menu\n:\n2.\nIn the Customize view, update the menu item's text and add a link if needed.\nThe text can include the following dynamic variables:\nThe variable\n%%%website_phone%%%\noutputs the phone number entered under\nSettings >> General Settings >> General\n:\nThe variable\n%%Profession%%\noutputs the\nProfession Name\nvalue entered under\nSettings >> General Settings >> General\n.\nTo add or disable the search module that appears in the header, refer to this article:\nShow Header Search",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180302071/original/uqnuxvX4-SMVUzdV8IsVqQDJ-Azr0t0iSw.png?1781233957",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180302203/original/9FiPyguxJrtpvzOAb8bzwx59BRMEc7ZLmw.png?1781234230",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180302327/original/IMET1MNfPxZn1laYvql5te29WQz-hoFfQQ.png?1781234589",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180302396/original/j5mnTnZSXUHhdRhBN_L_S2j0uZ6zp1BqYA.png?1781234793",
+      "alt": ""
+    }
+  ],
+  "content_hash": "e3e9d879f870c86583c9ba45b7692fe4f75250c466faf860324bf9b964b4835f",
+  "fetched_at": "2026-10-19T01:24:38.961805+00:00"
+}

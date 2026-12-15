@@ -1,0 +1,45 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000078290-how-to-customize-a-form",
+  "title": "How To Customize a Form",
+  "text": "How To Customize a Form\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000078290\nTheBy default, new websites launch without any customized forms:\nTo customize a default form, click Customize under Actions:\nThis opens the Edit view of the selected form:\nWhat Counts as a Customization\nA form is only registered as \"Customized\" when at least one form field setting is actually changed. Clicking\nSave Changes\nwithout making any changes:\ndisplays an error message, because no changes were made to the default form:\nFor a form to be considered customized, at least one of these highlighted settings on a form field must be changed:\nAdditional information:\nIn-Depth Look Into Form Fields And Their Settings\nSaving the Customized Form\nAfter making the preferred changes and clicking\nSave Changes\n:\nThe system displays the changes in the Form Preview:\nThe newly customized form will then display under the Custom Forms section:\nImportant Note: When to Change the Form's Nickname and Variable Name\nChanging the form's nickname and variable name is recommended when:\nThe form is a feature form for a cloned or newly created feature that is not a default feature (for example, turning blog articles into website news while keeping the original blog articles feature).\nThe form is a listing form for a newly created membership level. Unique form names on each level keep things organized. See\nHow To Assign Different Member Forms To Various Membership Levels\n.\nThe form is a website form that will be called on a custom widget (for example, creating a second Contact Us page).\nChanging the form's nickname and variable name is not recommended when:\nThe form is a feature form for the existing default feature.\nThe form is a listing form shared across all membership levels.\nThe form is a website form called on multiple widgets. For example, changing the variable name of the default Contact Us form will stop it from displaying on the front end, because the default widget calls the form by its original system name.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169819624/original/OJUz8cUsg7LILO75yis8NaTL_wLJzXLOOA.png?1761872934",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169819630/original/5Q4PyB8mu7PuibXi6gwkGooGXu7Ksi5FDQ.png?1761872961",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090907825/original/BJhuGok25c1coQxm7bM5HIP-3cg9xPb7Eg.png?1617651380",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089766515/original/lLgB9HH511NDGsfLNv59EAHgTrq92kMnNA.jpeg?1615297946",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090907841/original/1nJMxzKx_M9UR8cQxVv3NVZ8_AH8Oaz6bg.png?1617651414",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090907911/original/ppr-XZfBQYnd3GG_Xyxy7lnjUnYTs795Tg.png?1617651470",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090907931/original/IdRAweuaBmFCzoYTxmeilwoSzIKlYSa-6g.png?1617651512",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090907966/original/vxLrMDTwAUyFXnK22rcw5s9_zpwmbOR7Yg.png?1617651573",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169819641/original/Aes40-E2wQUksxo12JRESRA0eP51mVCHZQ.png?1761873038",
+      "alt": ""
+    }
+  ],
+  "content_hash": "d3fac35e257a1587c9bc59ac1153ed7514e1a5c85fc0eead190fd0568ab7c62c",
+  "fetched_at": "2026-10-19T01:41:33.431878+00:00"
+}

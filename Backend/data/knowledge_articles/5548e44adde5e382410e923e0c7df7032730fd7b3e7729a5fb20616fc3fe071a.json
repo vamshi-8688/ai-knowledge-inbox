@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000015920-setting-up-paypal-express-standard-free-as-the-payment-gateway",
+  "title": "Setting Up PayPal Express/Standard (Free) As The Payment Gateway",
+  "text": "Setting Up PayPal Express/Standard (Free) As The Payment Gateway\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000015920\nFor the best results, it is\nrecommended to use the Stripe payment gateway\n.\nBefore setting up a payment gateway, review this article to learn about the differences between\nStripe and PayPal Express/Standard\n.\nEnter the Gateway Credentials\nHowever, if PayPal Standard (Free) is preferred, complete the steps below after\nentering the payment gateway credentials\nby going to Finance >> Payment Settings >> Select  PayPal Express/Standard:\nThen add the credentials:\nFor assistance in locating the PayPal API Username, API Password, and API Signature, refer to the\nofficial PayPal documentation\n.\nIMPORTANT:\nThis guide applies only to PayPal Standard (Free).\nIf the PayPal account is a paid Business account that uses PayPal Payflow, refer to the\nPayPal Payflow setup guide\ninstead.\nInstant Payment Notification (IPN) URL\nAfter PayPal Standard has been activated as the website's payment gateway, the IPN URL can be found on the\nPayment Gateways\npage in the Admin.\nIf the IPN URL cannot be located, it can be created using the following format by replacing\nwww.domain.com\nwith the website's domain:\nhttps://www.\ndomain.com\n/checkout/notifications/paypalipn\nFor example, if the website domain is\nwww.marys-website.com\n, the IPN URL would be:\nhttp://www.\nmarys-website.com\n/checkout/notifications/paypalipn\nConfigure the Instant Payment Notification (IPN) Settings\nNOTE:\nPayPal provides several account layouts, so the screenshots and navigation shown below may differ depending on the account. If the available options do not match the screenshots, contact PayPal Support for assistance enabling IPN notifications using the IPN URL described above.\nThe screenshots below were captured using a U.S. PayPal Standard (Free) account during the fourth quarter of 2016.\nSign in to the PayPal account and open\nSeller Preferences\nfrom the left navigation menu.\nAlternatively, access the Seller Preferences page directly:\nhttps://www.paypal.com/us/cgi-bin/webscr?cmd=_profile-display-handler&tab_id=SELLER_PREFERENCES\nSelect\nUpdate\nnext to\nInstant Payment Notifications\n.\nSelect\nChoose IPN Settings\n.\nComplete the following steps:\nEnter the IPN URL into the\nNotification URL\nfield.\nSelect\nReceive IPN messages\n.\nClick\nSave\n.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181852946/original/ke0_eTxINEnd9yWkGlDbuK0UvwFZyHh4-g.png?1783724206",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181852885/original/I1yrD2VAw3NR2gb2yXx4LMwvMAThl6Bwig.png?1783723836",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12009079645/original/blob1472662204625.png?1472662204",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12009079704/original/blob1472662284451.png?1472662284",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12009079732/original/blob1472662321028.png?1472662321",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12009079836/original/blob1472662520936.png?1472662520",
+      "alt": ""
+    }
+  ],
+  "content_hash": "81fe4a6df2aee53be99c2053b73d5e5e04b8246c4e0decfe104adf4098d60666",
+  "fetched_at": "2026-10-19T01:21:56.820096+00:00"
+}

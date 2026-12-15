@@ -1,0 +1,41 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000002337-how-to-post-a-job-offer",
+  "title": "How to Post a Job Offer",
+  "text": "How to Post a Job Offer\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000002337\nTo post a job, access the Member Dashboard. On the left sidebar find the Job Listing  post type, click on it to make a new post.\nIMPORTANT:\nIf the Job Listings is not included in the member dashboard, the post needs to be enabled for the membership plan in the post publishing tab:\nFinance » Membership Plans - Post Publishing\nAdd some content to the post, for example a title, description, image and more as explained below:\n1.\nPublish content on the site or save it as a draft.\n2.\nAdd the Title of the Job Post.\n3.\nAdd an image to the Job Post.\n4.\nEnter the Company Name.\n5.\nSelect the Category for the Job post.\n6.\nChoose the start date of the job post.\n7.\nEnter the Yearly Salary.\n8.\nSelect the Employment Type.\n9.\nAdd the address of the Workplace.\n10.\nThe Complete address will be auto-populated by typing it in point #9.\n11.\nEnter keywords that apply to the post, separate them with a comma.\n12.\nAdd an External Link, if necessary.\n13.\nEnter the Description of the Job Post.\nOnce the Job Listing post has been created, it will display the current Status (Published, Draft, Expired). The number of views and Bookmarks will only show if the correspondent add ons are active on the site. Click\nHere\nto learn more.\nClick on the\nActions\nButton to View, Edit, Clone or Delete the post:\nMember Dashboard Options\nDifferent options are available on this section. For more information, please refer to the image and points shown below:\n1.\nJob Listings: Will show all the job listings and display the amount of job listings in the account.\n2.\nAdd a Job Listing: Click to add a job listing. It will not display if the limit of posts has been reached.\n3.\nEntries per page: Click on the dropdown to choose how many entries will show per page (5, 10, 25 or 50 entries).\n4.\nOrder of the Posts on the Page: Newest, Oldest, Updated (first), Updated (last), Start Date (first), Start Date (last).\n5.\nFilter by Status: Published, Draft or Expired.\n6.\nFilter by Keyword: Enter a desired keyword to display all job listings that contain it.\nLastly, all Post Types have a designated search results page:\nEG:\nhttp://yourbrilliantdomain.directoryup.com\n/jobs\nNote\n: To enable this post type on a membership plan go to\nFinance » Membership Plans - Post Publishing\n.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12081854955/original/BssezU5BcyolWi8eaZ13kgBCzuv9y_c98w.png?1598964437",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12073268880/original/fqI2H_pKVotwzIZ_6Jsb8yk-w2ENYgnGrA.png?1580402634",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12073275065/original/8fsmPXyCWb2y9SkkWDSllTVP6YPz3iRZ1w.png?1580411584",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12073275166/original/izjKZrEXanEk922JF8n1vyysXhE6MCiHLg.png?1580411745",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12081855264/original/HsJQrrCsnLb598PqgUCOAaBGyXTsrFrYjA.png?1598964713",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12081855312/original/WZOC3SQjigmsmEveJ98alCraMPVSacLuUg.png?1598964758",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12081855583/original/nIb1p5DqQDCWzx7Xb3YcQHn94bE7k9kT3g.png?1598965085",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12073278430/original/rczw2FUsHPbBkwnuy3mUcNCyr-FCWqlvIA.png?1580417166",
+      "alt": ""
+    }
+  ],
+  "content_hash": "3d16cb40124f124106595042332652dc2e962f1f1174efb85ec4f04bf4de6494",
+  "fetched_at": "2026-10-19T01:20:07.782411+00:00"
+}

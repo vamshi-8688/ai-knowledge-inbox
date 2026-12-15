@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000109762-settings-domain-manager-speed-tests",
+  "title": "Settings » Domain Manager » Speed Tests",
+  "text": "Settings » Domain Manager » Speed Tests\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000109762\nThe\nSpeed\ntab in\nSettings > Domain Manager\nruns Google PageSpeed Insights tests for the website homepage and keeps previous results for comparison.\nBefore starting\nThe website must have a successfully detected HTTPS certificate, and the administrator must have permission to view website resources. If the tab is missing, check\nSSL\nand the administrator's access permissions first.\nRun a performance test\nOpen\nSettings > Domain Manager > Speed\n.\nFind\nPageSpeed Insights\n.\nClick\nRun the test\n.\nKeep the page open while the mobile and desktop tests complete.\nReview both sets of results.\nA run normally takes around half a minute, but the testing service can take longer. The panel allows one combined mobile-and-desktop run every 24 hours per website. If a recent result is already available, use it and the saved history instead of repeatedly starting another run.\nRead the results\nCompare the mobile and desktop scores separately. Review the metrics, flagged issues, and suggested improvements below the scores. Scores describe the test conditions at that time; they are not a guarantee of every visitor's experience or a promised search ranking. Alongside performance, the results show Google's\nAccessibility\n,\nBest practices\n,\nSEO\n, and\nAgentic browsing\nscores.\nUse the history to compare measurements after a website change. If a test fails, confirm that the homepage loads over HTTPS and review the error before retrying when permitted.\nExample test results. A comparison graph becomes available after a second saved test.\nImprove and measure again\nStart with the specific large files, loading delays, or other issues identified in the result. Retest after the change when the next test is available. See\nbandwidth optimization\nfor related advice on resource use.\nThe Speed tab uses Google PageSpeed Insights to test the website’s performance and track results over time. If you need help investigating an issue, the Brilliant Directories support team may use additional diagnostic tools to take a closer look.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12185668543/original/pws_cE31A0OSeOyupdm51PTxXBF0jYZgVA.png?1790182298",
+      "alt": "Google PageSpeed results with the score row marked, and a saved history row"
+    }
+  ],
+  "content_hash": "1b6f5e1e7e05525cfbb970c48afab74c54c31486037141cdbbfb2a1e5cc05bde",
+  "fetched_at": "2026-10-19T02:28:21.477727+00:00",
+  "image_insights": [
+    {
+      "image_url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12185668543/original/pws_cE31A0OSeOyupdm51PTxXBF0jYZgVA.png?1790182298",
+      "source_article": "https://support.brilliantdirectories.com/support/solutions/articles/12000109762-settings-domain-manager-speed-tests",
+      "insights": "The interface displays a \"PageSpeed Insights\" section with the following key elements:\n\n1. **Performance Scores**:\n   - **Desktop Performance**: 87\n   - **Mobile Performance**: 62\n   - **Accessibility**: 97\n   - **Best Practices**: 100\n   - **SEO**: 100\n   - **Agentic Browsing**: 1/2\n\n2. **Test Description**: A brief explanation of how the test evaluates page performance, indicating it simulates real user experiences.\n\n3. **Run Test Button**: A prominent button labeled \"Run the test\" for initiating a new performance test.\n\n4. **Performance Detail Link**: A link labeled \"Performance detail and how to improve it\" for accessing more information on improving scores.\n\n5. **Historical Performance Graph**: A note indicating that a graph will display historical scores once a second test is conducted.\n\n6. **Timestamp**: The date and time of the test (9/23/2026, 10:38 AM).\n\nThis interface provides essential metrics for assessing website performance and areas for improvement.",
+      "model": "gpt-4o-mini"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000109264-bd-butler-scheduled-ai-tasks-skills-and-routines",
+  "title": "BD Butler: Scheduled AI Tasks, Skills and Routines",
+  "text": "BD Butler: Scheduled AI Tasks, Skills and Routines\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000109264\nBD Butler can create website content as a one-time task or automatically on a recurring schedule.\nScheduled tasks run in the background through Brilliant Directories. The website admin does not need to remain open, and the computer does not need to stay turned on while a task is running.\nThis article expands on the main\nBD Butler\narticle and covers the Tasks, Skills, and Routines available inside BD Butler PRO.\n[Read] BD Butler\n[WATCH] AI Website Automation: Schedule Content Creation\n[WATCH] Scheduled AI Tasks: Create Website Content While You Sleep\nUnderstanding Skills, Tasks and Routines\nBD Butler uses three connected components:\nSkill:\nA predefined job BD Butler knows how to complete, such as creating a blog article, event, or job listing.\nRoutine:\nA saved Task that runs repeatedly according to a selected schedule.\nTask:\nA single execution of a selected Skill.\nFor example, the\nCreate a Job Listing\nSkill can be run once as a Task or saved as a Routine that searches for and creates new job listings every week.\nAvailable Skills\nThe following 3 built-in Skills are currently available.\nCreate a Blog Article\nResearches a topic related to the website and\ncreates an article\nthat can include:\nSEO-focused written content\nAn article image\nInternal links to related website content\nLinks to relevant external sources\nPost and SEO details\nCreate an Event Post\nSearches for a real upcoming event and creates an\nevent post\nusing information from the event’s official source.\nThe instructions can focus the search by:\nLocation\nIndustry\nEvent type\nAudience\nDate range\nCreate a Job Listing\nSearches for an active\njob opportunity\nand creates a formatted job listing.\nThe instructions can focus the search by:\nJob title\nIndustry\nLocation\nExperience level\nEmployer type\nWhen information is available, the generated listing can also include compensation details and a link to the employer’s official job page.\nCreate a New Task\nClick the\nNew\nTask\ntab.\nSelect the\nSkill\nto run:\nBlog, Event, Job\nEnter a nickname for the Task.\nAdd Custom Instructions\nCustom instructions tell BD Butler what type of content to create.\nThis field is optional. Without additional instructions, BD Butler can review the website name, URL, menus, categories, footer links, and recent content to determine a relevant topic.\nAdding instructions provides greater control over the results.\nBlog Article Example\nCreate articles about preparing for a first half marathon. Cover training plans, recovery, nutrition, and choosing a running coach.\nEvent Post Example\nFind upcoming small-business networking events in Austin, Texas. Only include events with an official registration page.\nJob Listing Example\nFind active remote marketing manager positions at software companies in the United States.\nInstructions can also define the preferred structure, including:\nArticle length\nSections to include\nLocations to target\nTopics to avoid\nPreferred audience\nWhether FAQs or bullet points should be included\nInternal or external linking preferences\nFor recurring Routines, use instructions broad enough to produce different results during future runs while remaining focused on the same subject.\nChoose the Number of Posts\nSelect how many items BD Butler should create during each run.\nAvailable quantities include:\n1 post (2 credits)\n2 posts\n(4 credits)\n3 posts\n(6 credits)\nA maximum of three posts can be created during one Task. Keeping each run within this limit helps maintain consistent research and content quality.\nFor a Routine, the selected quantity will be created each time the Routine runs.\nFor example, a weekly Routine set to create three blog articles will attempt to create three new articles during every weekly run.\nChoose Draft or Published Status\nSelect how the generated content should be saved.\nPublish Live\nThe content is published automatically after the Task is completed successfully.\nBefore using this option with a recurring Routine, run the Task at least once in draft mode and review the results.\nSave as Draft\nThe content is created but does not appear publicly until it is reviewed and published manually.\nDraft mode is recommended when testing a new Skill, prompt, or recurring Routine.\nChoose the Post Author\nSelect the member or admin account that will be assigned as the author of the generated content.\nThe selected author will appear as the content owner when the post is created. One author can be selected for each Task or Routine.\nSchedule the Task\nA Task can run once or be placed on a recurring schedule.\nRun Once Now\nRuns the Task one time immediately.\nThis option is useful for:\nTesting new instructions\nReviewing the type of content produced\nCreating a single article, event, or job listing\nConfirming the selected author and post status\nHourly\nRuns the Task approximately once every hour.\nDaily\nRuns the Task approximately once each day.\nWeekly\nRuns the Task on selected days of the week.\nDifferent Routines can be assigned to different days. For example:\nMonday: Industry blog articles\nWednesday: Upcoming events\nFriday: New job listings\nScheduled Tasks may run up to approximately 15 minutes before or after the selected time. This built-in offset helps distribute scheduled processing and means a Routine may not always begin at the exact minute shown.\nSet the Number of Runs\nRecurring Routines can continue until they are manually stopped or can be limited to a specific number of runs.\nA run limit can be useful for short content campaigns.\nOnce the selected number of runs has been completed, the Routine stops automatically.\nManage Existing Routines\nSaved Routines can be managed from the Routines list.\nAvailable actions can include:\nStart or stop a Routine\nEdit the Routine settings\nRun the Routine manually\nClone the Routine\nReview previous runs\nEdit a Routine\nEditing a Routine changes the settings used during its next run.\nThis can be used to update:\nCustom instructions\nContent quantity\nAuthor\nPublishing status\nSchedule\nRun limit\nPreviously completed Tasks and content are not changed.\nClone a Routine\nCloning creates a copy that can be adjusted without changing the original Routine. For example, an existing job listing Routine can be cloned to target a different city, job title, or experience level.\nRun a Routine Manually\nA saved Routine can be run manually without waiting for its next scheduled time. This creates an additional Task using the Routine’s current settings.\nCompleted\nThe\nCompleted\ntab provides a history of AI Tasks that are finished, currently processing, or were stopped before completion.\nEach task card can display:\nThe task nickname\nThe selected Skill\nWhether it was a manual or scheduled run\nThe date and time it started\nThe processing time\nThe number of credits used\nThe admin account that initiated the task\nThe current task status\nAlthough the tab is labeled\nCompleted\n, it also includes tasks that are still running or were stopped.\nFilter the Task List\nUse the available filters to locate a specific task.\nThe status dropdown includes:\nAny Status\nDone\nRunning\nStopped\nEnter a task nickname in the\nFilter by name\nfield to narrow the results further.\nClick\nRefresh\nto check for updated task statuses.\nRunning Tasks\nA task that is still processing displays a blue\nRunning\nstatus.\nRunning tasks include a\nStop\nbutton that can be used to cancel the task before it finishes.\nThe BD Butler window and browser do not need to remain open while a task is processing. Return to the Completed tab later and click\nRefresh\nto check its progress.\nCompleted Tasks\nA successfully completed task displays a green\nDone\nstatus.\nCompleted task cards can also show:\nHow long the task took to complete\nHow many credits were used\nA\nRe-Run\nbutton\nAn arrow for opening additional task details and results\nUse\nRe-Run\nto repeat the task using the same configuration.\nStopped Tasks\nA canceled task displays a red\nStopped\nstatus.\nThe task card includes a message confirming that the task was canceled. When applicable, it will also confirm that no credits were used.\nStopped tasks can be run again by clicking\nRe-Run\n.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182580649/original/NUPFMB5fSofO3AiSglqfzqeA9zslyOt4_g.gif?1784911443",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182580735/original/8KkIgNP-4Gtnw7a7OC49BJnLrkor-ko73A.png?1784911579",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182582318/original/ZnJCjyABUW2Bp8fLgO974gfLaKEhM4aBEw.png?1784913148",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182582571/original/k4-8StSnzI_bQ_9uOCtpz5ig6pgKtrmRZw.png?1784913378",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182584742/original/XXYYD-df-7N648eCZZktIaMvcvi6hkC45g.png?1784915543",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182584762/original/E9RE4QieSgm2skB1nPW1Y8YJbG6rFnVRlw.png?1784915567",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182584772/original/31d6ZsZC7uZqvqxnKVYKSl7wU_5lWf2uKQ.png?1784915588",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182585239/original/lq-sdzcLg2PruXcJk69lonzbShTM1NPuDQ.png?1784915923",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182585459/original/VDFZHr1xuVXPI_ycd-2tdVBhrlWwggclNw.png?1784916034",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182585535/original/tw9LPzpXF0Pk7HK6xGYNPhWB9DTBO6Kt2w.png?1784916142",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182601123/original/6i6gdka-kqxL1giMDRZApAdRya_rrQZ3yA.png?1784939437",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182601157/original/x6GJL_Yj2UJKi7NkrfgpMzjH3AwPNgbI0Q.png?1784939658",
+      "alt": ""
+    }
+  ],
+  "content_hash": "75d989c4665e5352c2e366eb8bfa5da939450ed8857db30c5214bd8815a77e49",
+  "fetched_at": "2026-10-19T02:27:57.118324+00:00"
+}

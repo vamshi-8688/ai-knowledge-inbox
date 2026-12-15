@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000048798-how-to-edit-the-default-search-results-url-of-post-types-events-classifieds-etc-",
+  "title": "How to Edit the Default Search Results URL of Post Types (Events, Classifieds, Etc.)",
+  "text": "How to Edit the Default Search Results URL of Post Types (Events, Classifieds, Etc.)\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000048798\nTo change the default URL of a post type, please follow the steps below.\nGo to My Content >>  Edit Post Settings. Search and click Edit for the post type that needs to be updated.\nScroll down, find the URL Permalink field, and update the URL as desired.\nImportant:\nMake sure to not have any spaces or special characters in the new URL.\nWhen Saving the Post Type, a message will display to confirm this change: \"The URL of this Post Type is being changed from classifieds to brilliant-classifieds. This action will also update the slug URL of all associated posts.\"\nThis means that already created posts showing under the URL  /classifieds now are going to display under /brilliant-classiffieds.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184883564/original/xRZHTjcYJEWEtH595GMzYQM2cIacv_Ynew.png?1788903994",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184883194/original/lAvNhO06yfw822t1HQGcbBOpk6S3ItrcWw.png?1788903566",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184883495/original/rV5QaELJlOxRSgUeFv0dilR6sfY9KrdcqA.png?1788903952",
+      "alt": ""
+    }
+  ],
+  "content_hash": "49054284d41d919f44fba9a8656e4ef70c178596817c3cb2a1b23e441071d086",
+  "fetched_at": "2026-10-19T01:30:03.452373+00:00"
+}

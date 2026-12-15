@@ -48,32 +48,3 @@ Note: External email-provider integration and actual automatic sending are not i
 | Testing | Pytest |
 | Frontend | Next.js, React, TypeScript |
 
-## 3. Project Structure
-
-```text
-ai-knowledge-inbox/
-â”œâ”€â”€ app/
-â”‚   â”œâ”€â”€ api/routes/
-â”‚   â”œâ”€â”€ core/
-â”‚   â”œâ”€â”€ db/
-â”‚   â”œâ”€â”€ models/
-â”‚   â””â”€â”€ services/
-â”‚       â”œâ”€â”€ knowledge/
-â”‚       â”œâ”€â”€ inbox/
-â”‚       â””â”€â”€ sow/
-â”œâ”€â”€ data/
-â”œâ”€â”€ evals/
-â”‚   â”œâ”€â”€ rag_test_cases.json
-â”‚   â”œâ”€â”€ inbox_test_cases.json
-â”‚   â””â”€â”€ results/
-â”œâ”€â”€ frontend/
-â”œâ”€â”€ scripts/
-â”œâ”€â”€ tests/
-â”‚   â”œâ”€â”€ api/
-â”‚   â”œâ”€â”€ unit/
-â”‚   â””â”€â”€ fixtures/
-â”œâ”€â”€ AI_LOG.md
-â”œâ”€â”€ DESIGN.md
-â”œâ”€â”€ EVALS.md
-â”œâ”€â”€ README.md
-â””â”€â”€ requirements.txt

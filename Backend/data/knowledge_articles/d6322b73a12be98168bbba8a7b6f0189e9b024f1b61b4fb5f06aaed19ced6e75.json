@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+  "title": "Emails » Email Accounts",
+  "text": "Emails » Email Accounts\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000558363\nEmail accounts (mailboxes) at the website's own domain, such as\nsupport@example.com\n, are created and managed in\nSettings > Domain Manager > Mailboxes\n. The\nEmails > Email Accounts\nmenu item opens that tab directly.\nBefore starting\nConnect a custom domain to the website. A free\ndirectoryup.com\naddress has no mailboxes of its own.\nConfirm which provider receives the domain's email. Mailboxes on the website's hosting receive new mail only when the domain's MX records point to them.\nOpen the email accounts\nIn the admin, open\nEmails\n.\nClick\nEmail Accounts\n.\nDomain Manager opens on the\nMailboxes\ntab, which lists the mailboxes, their storage use, and where the domain's email is delivered.\nEmail Accounts in the Emails menu (1) opens Domain Manager on the Mailboxes tab (2).\nCreate and manage mailboxes\nOn the\nMailboxes\ntab,\nAdd a mailbox\ncreates a new mailbox with its password and storage limit. Each mailbox in the list offers\nOpen webmail\n,\nSet up\nfor the settings to enter in Outlook, Apple Mail, or a phone, and\nMore\nfor changing the password or storage limit or deleting the mailbox. The full steps are in\nSettings » Domain Manager » Mailboxes and Email Routing\n.\nGeneric addresses such as\ninfo@\nare more often treated as spam by receiving mail systems. Addresses such as\nsupport@\n,\nadmin@\n, or\ncontact@\nare usually a better choice.\nWhen the previous Email Accounts page appears\nThe previous\nManage Email Accounts\npage still opens in two cases:\nThe website uses a free\ndirectoryup.com\naddress. The page explains that a live domain name must be connected before email accounts can be set up, and offers\nConnect Live Domain\n. See\nHow to Connect a Domain to a Brilliant Directories Website\n.\nThe administrator's role does not include access to the Domain Manager's\nMailboxes\ntab.\nOn a free directoryup.com address, Email Accounts shows the previous page with Connect Live Domain (1).\nAdditional notes\nEmail replies do not have a separate reply-to address. Responses go to the address that sent the original message.\nTo read a mailbox in the browser, see\nHow To Access Webmail Through the Admin Area\n.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186415572/original/0_RFHNGWzxRNTrt3i385M8zCmScYPSCYpg.png?1791392588",
+      "alt": "Admin Emails menu with Email Accounts highlighted (1) and Domain Manager opening on its Mailboxes tab (2)."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186358595/original/8ZBIk7xdczVdG2JjzsZeChbSSdKHPbks4Q.png?1791318600",
+      "alt": "Manage Email Accounts message saying a live domain must be connected first, with the Connect Live Domain button highlighted."
+    }
+  ],
+  "content_hash": "30d6002bd45442029a2ea402e30e2980aaeb0ac3b4c7eaaac826c95bd49265aa",
+  "fetched_at": "2026-10-19T01:17:40.427707+00:00"
+}

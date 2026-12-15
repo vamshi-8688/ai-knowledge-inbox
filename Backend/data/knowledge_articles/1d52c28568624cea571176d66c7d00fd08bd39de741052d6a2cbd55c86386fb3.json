@@ -1,0 +1,41 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000098368-block-traffic-by-country",
+  "title": "Block Traffic by Country",
+  "text": "Block Traffic by Country\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000098368\nSay goodbye to unwanted website traffic and hello to a more secure and personalized website with the Block Traffic by Country website add-on.\nEasily prevent visitors from specific countries from accessing the front-end of your website, enhancing security and tailoring the website experience to the target audience. Ensure that only the desired audience can access the website.\nThis add-on identifies a visitor's country based on their IP address. And based on the geo-location of the IP address , the rules set with the add-on will control a visitor's ability to access the website.\nKey Features & Benefits\n:\nAllow traffic from all countries except specified countries\nAllow traffic only from specific countries\nWebsite visitor location determined by their IP address\nEnhance security by preventing traffic from countries known for malicious activity\nReduce spam by blocking traffic from countries notorious for spamming\nTailor content based on the geographic location of your visitors\nMore easily comply with regional regulations by restricting access to specific countries\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nBlock Website Traffic By Country Add-On\nUsing the Add-On\nGo to:\nGeneral Settings > Localization >\nBlock Traffic by Country\nThis will allow website owners to block unwanted traffic from entire countries.\nThere are 3 options:\nDisable Setting\nOnly Allow Traffic From\nBlock Traffic From\nDisable Setting\nThis will deactivate the setting from allowing or blocking specific countries. Sign ups from all countries are allowed.\nOnly Allow Traffic From\nThis will set the countries that\nare\nallowed to sign up on the website. If the country is not in the list, users in those countries will\nnot\nbe allowed to sign up on the website.\nBlock Traffic From\nThis will decide the countries that are\nnot\nallowed to sign up on the website. If the country is not on the list, users in those countries\ncan\nsign up on the website..\nAdding Countries\nClick on the white space and a\nCountry List\nwill appear:\nScroll or type in the country:\nSelect the country to add it to the list:\nRemoving Countries\nUse the \"\nX\n\" to remove a country from the list:\nBlocked Countries\nWhen a country is blocked from the website, there is a\n403 Forbidden\nwarning:\nAPI Requests Are Not Blocked\nRequests to the website's API (addresses that begin with\n/api/v2/\n) are not blocked by this add-on. Integrations such as BD Butler, Zapier and n8n keep working even when their requests come from a country that is blocked, or from a country that is not on the \"Only Allow Traffic From\" list. API requests still need a valid API key. All other pages are still blocked or allowed by the country rules.\nWebsites that already use this add-on.\nThe API exemption is added to the website's\n.htaccess\nfile when the country rules are regenerated. That happens when the\nBlock Traffic by Country\nsettings are changed and saved, not when the tab is saved without a change, and not when the website cache is refreshed. To add the exemption to an existing website, go to\nSettings >> General Settings >> Localization\n, add a country to the list (or remove one), click\nSave Changes\n, then put the list back the way it was and click\nSave Changes\nagain. Websites that set up the add-on after this change receive the exemption automatically.\nImportant Notes\nEven if your website only serves a single country or market, sometimes your members and visitors are accessing your website while traveling or from other locations. Be cautious when deciding to block countries.\nIf you're working with staff or team members abroad, make sure you're not blocking their access to your website.\nSometimes search engines like Google, Bing and other tools need to crawl your website from IP addresses and countries that you may have blocked. So use the tool as needed and with intent.\nRemember, you can always block and unblock countries temporarily based on your needs.\nThe most practical use of this add-on is to block traffic from countries that are delivering spam to your website. When the spam stops, you may choose to unblock and allow the country again.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12138729760/original/fsaOA593CDPU6yUuVvSuy8MZR5-OX_TRhg.png?1707930744",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12138731296/original/xl9m59hsvphpsEzGD1AFredFRHbnGRkU-g.png?1707931993",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12138735151/original/Mk1x1PA3SIyISXwVoEB5YTnJVvrK4yi0pw.png?1707936030",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12138733171/original/d9gXI30rZOdURB6gm1zKk1WFtJ7mxP1HKQ.png?1707933868",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12138733216/original/MNnnw8a27twGSZPznf78KifqW0jGAVnBfA.png?1707933909",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12138733354/original/Wmqk5wvp_wnZyUMDiHvaXRE1bCh7hoAgjQ.png?1707934085",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12138733403/original/Mx4RoUJb_ylwJBneeyEAQ6W_SrFIXNPXUg.png?1707934149",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12138736778/original/chp13resLPO43z3mn2MQDhkjymgapU3NUg.png?1707937970",
+      "alt": ""
+    }
+  ],
+  "content_hash": "5f544347752fe01fe0f699282ef7809502a1257768edb11c005d14a7fe20433b",
+  "fetched_at": "2026-10-19T02:20:16.532006+00:00"
+}

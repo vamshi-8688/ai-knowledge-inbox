@@ -1,0 +1,57 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000049987-changing-a-members-password",
+  "title": "Changing a Members Password",
+  "text": "Changing a Members Password\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000049987\nThere are four methods\nthrough which a member's password\ncan be changed or reset on a Brilliant\nDirectories site:\nVia the Admin Dashboard\n— the\nadministrator sets a new password\ndirectly on the member record.\nVia the Member Dashboard\n— the\nmember changes their own\npassword from their front-end account\narea.\nVia the Password Retrieval Link\n—\nthe member requests a reset email from\nthe\n/login/retrieval\npage.\nMethod 1 — Via the Admin Dashboard\nThe administrator can manually set a new password for any member from within the Search Members section of the admin dashboard.\nTo change a member's password via the admin dashboard:\nNavigate to\nMy Members » Search Members\n.\nLocate the target member in the results table.\nClick the\nActions\ndropdown for that member's record.\nSelect\nChange Password\nfrom the dropdown options.\nThe Change Password module will appear.\nEnter the new password in the module.\nSave the change.\nMethod 2 — Via the Member Dashboard\nMembers can change their own password independently from within their front-end member dashboard. No administrator action is required for this method.\nTo change a password via the member dashboard:\nThe member logs in to the site and accesses their member dashboard.\nThe member navigates to the password change area within the dashboard.\nThe member enters and saves a new password.\nMethod 3 — Via the Password Retrieval Page\nEvery Brilliant Directories website includes a default password retrieval page accessible at\n/login/retrieval\n. Members can use this page to request a password reset email if their current password has been forgotten.\nTo reset a password via the retrieval page:\nThe member navigates to the site's\n/login/retrieval\npage.\nThe member enters their registered login email address in the field provided.\nThe member clicks\n\"Get My Password\"\n.\nThe system sends a password reset email to that address.\nThe member opens the email and clicks the reset link.\nThe reset link redirects the member to a page where a new password can be set.\nThe /login/retrieval Page in the Web Page Builder\nThe\n/login/retrieval\nretrieval page is a standard web page managed through the Web Page Builder, and is editable in the same way as all other site pages.\nNavigation Path:\nAdmin Dashboard » My Content » Web Page Builder\n⚠ NOTE — Page Not Appearing in Web Page Builder:\nIf the\n/login/retrieval\npage does not appear in the Web Page Builder, an installer is available to restore it. The installer option will be visible within the Web Page Builder interface.\nThe retrieval page contains the\n[widget=Bootstrap Theme - Member Login Page]\nwidget, which controls the password retrieval functionality on the page. This widget can be reviewed and configured from within the Web Page Builder like any other page widget.\nReference:\nContent » Web Page Builder\nCustomizing the Password Retrieval URL\nThe default\n/login/retrieval\nURL can be changed to a custom path if needed. This setting is managed from within Advanced Settings.\nNavigation Path:\nAdmin Dashboard » Settings » Advanced Settings\nReference:\nSettings » Advanced Settings",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181026803/original/jNXwND1YlxgiJIo3j899VW2HimadDHPkHQ.png?1782399421",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12115850330/original/j3Sy5ZScEcgU7c_WivU9TniBNZ6BRWPghg.png?1665624457",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091358060/original/CiCTs-L9uPYS65umyUCf0pYGPQH85AT71A.png?1618446268",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091358110/original/WNK-IOvfi56dt-FMGLs-6rZRX7LRQB9OVQ.png?1618446417",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091358957/original/Vp--94y_zuD_7Fx4YlR9Di-1Z5Qbxkbu9Q.png?1618448886",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091359006/original/b0S-CW3CWyPurbgYipf0zbVBtK5XPQzWSg.png?1618449112",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091359026/original/nQdo2GPJ738qm_Om_wm3JRCc1vhwnmdklg.png?1618449171",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180871886/original/4e3UdpTIVxQhvtK0CcYSMCd_tGF3jWUQVQ.png?1782216179",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181781959/original/dtdxAXOtQgBanlDmh4pNws5YPryPZifVRQ.png?1783620862",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12123565180/original/HkPqe9yNXR2akFmtLk2HIPX0e5mpj4nhJA.png?1680570133",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181794534/original/hoGsFH1ZUUYfISMYCcSnub-k59tpFCAa8w.png?1783634118",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181795150/original/wMXbx9bV8vxYfEmMSGalTmx16g_MGkTB1Q.png?1783635092",
+      "alt": ""
+    }
+  ],
+  "content_hash": "920289fc8d37f785712823b9461d94cd98094d559c88842e4b03155550f0738a",
+  "fetched_at": "2026-10-19T01:30:48.115499+00:00"
+}

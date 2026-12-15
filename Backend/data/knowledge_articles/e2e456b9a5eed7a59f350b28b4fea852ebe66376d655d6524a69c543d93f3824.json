@@ -1,0 +1,37 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000035358-click-to-call-member-add-on",
+  "title": "Click to Call Member Add-on",
+  "text": "Click to Call Member Add-on\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000035358\nOverview\nWith the Click-to-Call Member add-on, member phone numbers are converted into clickable links. Visitors can click the links to instantly call members from their computers and mobile phones.\nEven better, if the website is also using the Profile Analytics add-on, each click-to-call is tracked so members can see how many visitors have called them directly from the website.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nClick-To-Call Members Add-On\nEnabling the Add-On\nNavigate to Finance - Membership Plans:\nClick on \"Edit\" for the membership plan that needs to be activate it for:\nClick on the \"Profile Page\" tab:\n2. Scroll down to the\nSelect Member Information to Display on Profiles\nand make sure that the ability to show the phone number is set to \"Yes\"; if this is set to \"No\" the phone numbers will not show at all.\n3. Finish activating this by selecting \"\nYes\n\" to Enable Click to Call.\n4. Click on \"Save Changes\".\nThe profile will now show like this:\nFor the Search Results page, it will display as shown below:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090402676/original/lXo-qp8IrWWHX1hFZsWWFcmshpR1icelXQ.png?1616565066",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090402707/original/OboJqRXA1vk19YCdsJrRNQvsheQRHPZSow.png?1616565143",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090402743/original/vHANVdsVZOrdPkLV6IffArkAWwCpO93guw.png?1616565224",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090402779/original/6nVf7me80mVDh3yoYqr8nok0uPRzrDBidg.png?1616565332",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090402783/original/eUYdjQovS9I1oIdLGBtgxDD21iKWppgY3w.png?1616565355",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090402810/original/lf4s-947coXxceuyTmbXqEoNACCkxmY36w.png?1616565439",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12117304321/original/DvevQCGmo63KoQFdr-9uKYgq_WZojbc35g.png?1668537612",
+      "alt": ""
+    }
+  ],
+  "content_hash": "c69b3559adb4f2c68f13ebbb98774bd2be835ffd964066ff3d5be94e737706b8",
+  "fetched_at": "2026-10-19T01:25:26.628607+00:00"
+}

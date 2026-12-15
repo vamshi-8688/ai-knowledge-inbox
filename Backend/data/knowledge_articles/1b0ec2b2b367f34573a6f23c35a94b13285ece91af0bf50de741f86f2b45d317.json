@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000041647-02-23-18-software-updates",
+  "title": "02/23/18 - Software Updates",
+  "text": "02/23/18 - Software Updates\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000041647\nWe made updates to several Default Widgets this week. If you have customized any of these widgets and would like to update your customized widget, you can find the latest code in the corresponding Default Widget. Please remember that if you have a custom version of any of these widgets, our latest updates have not been pushed to your website.\nUpdates:\nWe fixed an issue which was affecting the behavior of the redirect action when a visitor submits a form.\nWidget Involved:\nBootstrap Theme - Function - Form\nNow the Listing and Specialty features are enabled by default when and Admin creates a new Product.\nWe released a Security Update to the Admin Accounts module on the Site Admin.\nWe released a new tool that helps Site Admins to easily change the Text Labels without the need to go to the Admin area.  This new tool can be found in the Admin Bar after visiting a site as \"Admin\".\nNote:\nThis tool is still in Beta.\nWe refactored several core files that make all frontend pages of websites load faster.",
+  "images": [],
+  "content_hash": "5a1e7c5f0e732ec5495b1f60479d63f8525e55772f73fcab1de290983743d508",
+  "fetched_at": "2026-10-19T01:26:52.573698+00:00"
+}

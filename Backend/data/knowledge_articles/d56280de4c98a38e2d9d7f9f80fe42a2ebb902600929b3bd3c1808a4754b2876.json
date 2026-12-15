@@ -1,0 +1,37 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000003018-how-to-localize-the-website",
+  "title": "How to Localize the Website",
+  "text": "How to Localize the Website\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000003018\nThe\nPrimary Country\nsetting is used to fall back on or recommend to users when maps/map searches are needed.\nPrimary Country Setting\nGo into\nSettings >>  General Settings >> Localization:\nLocation Search Suggestions\nBy default, whenever a user does a\nsearch by location,\nit will recommend suggestions from all around the world; however, if the website is intended to be used in one country only, the searches should be in the intended country.\nDefault Map Pin\nThe\nPrimary Country\nsetting is also used to set the default map pin:\nThis applies to the following forms:\nLead Form\nMember Contact Details (\nshown above\n)\nService Areas\nSingle Image and Group Posts\nThe map pin location can be customized using the advanced settings\nDefault Center Map Location\nSystem Variable\n: default_center_map_lat_lon\nWhen using this setting, add the latitude and longitude coordinates separated by commas.\nExample:\n41.019696,-99.888992\nService Areas Display Behavior\nAlso, if the\nLocation Search Suggestions\nsetting is configured to\nInclude All Countries\n, the country associated with the Service Areas will be displayed:\nIf the setting is configured to\nOnly Search Within Primary Country\n, the country associated with the Service Areas will be hidden:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12177863202/original/LrQp3KAsYY6PHoWgQNgsJqMH1-Wn917wlQ.png?1776864874",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12177864272/original/FWiK6L7xdcCWAW4Vrks3i1iqoXN0c2iOMw.png?1776866006",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12177864303/original/nbmLLnV0Q-ncToNz1FtItRSbx4n7b123Nw.png?1776866036",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107661987/original/RwEkMEbbhCutel2HccGGxk-K1N6M2pBrIw.png?1649915304",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12177863372/original/wgO1DTs9o7-d1NeYeFn7xkaedntt8harKw.png?1776865106",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12177600173/original/yyaSW-Sej13AjU8GLux1SBACmNUEXdYZ7Q.jpeg?1776359243",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12177600190/original/MUq1OBd2c8DpQfqLuUgOwuyuMlNoV3lLcg.jpeg?1776359255",
+      "alt": ""
+    }
+  ],
+  "content_hash": "a500f96f9b1908de488b51a3f24dff5bedb9197cfc94eb48151181f9578c81aa",
+  "fetched_at": "2026-10-19T01:20:24.372723+00:00"
+}

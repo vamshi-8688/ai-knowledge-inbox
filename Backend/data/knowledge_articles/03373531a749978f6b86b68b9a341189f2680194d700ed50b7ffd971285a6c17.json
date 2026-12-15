@@ -1,0 +1,49 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000045147-my-members-search-members-overview",
+  "title": "My Members » Search Members Overview",
+  "text": "My Members » Search Members Overview\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000045147\nThe Search\nMembers section is\none of the most\nfrequently used areas\nof the admin\ndashboard. It provides access to member\nrecords, filtering tools, bulk management\nactions, and AI-assisted member data\nqueries, all from a single screen.\nTo\naccess the section:\nNavigate to\nMy Members\nin the admin dashboard.\nClick\nSearch Members\n.\nThe Search Members screen is organized into four main areas:\nSearch Filters\n— narrow the member list by specific criteria.\nMember Sidebar\n— toolbar containing member management tools.\nBD Butler Tool\n— AI assistant for member data queries and actions.\nMember Search Results Table\n— the list of member records matching the active filters.\n1 - Search Filters\nA set of filters is displayed at the top of the Search Members page. These allow the administrator to narrow the member results list based on specific criteria before taking any action.\nFull Reference:\nMy Members Search Members - Search Filters\n.\n2- Member Sidebar\nThe Member Sidebar is located in the upper right area of the Search Members page. It contains three tools for managing and importing member records.\nAdd New Member\nOpens the Add New Member form, allowing the administrator to manually create a member account directly from the admin dashboard without requiring a front-end sign-up.\nFull Reference:\nHow to Add Members Manually via Admin\nSync Members with Google Maps\nOpens the Batch Geocoder tool, used to assign latitude and longitude coordinates to member records in bulk so they become searchable by location.\nFull Reference:\nHow to Geocode Members\nList Actions Dropdown\nA dropdown menu containing three additional member management options.\nImport Members via CSV File\nImports member records into the site from a CSV file. Template files and import guidelines are available in the reference article.\nFull Reference\n:\nHow To Import Members Via CSV File\nExport List of Current Members\nExports the currently filtered member data, including fields such as email addresses and phone numbers, into a downloadable CSV file.\n⚠ ADD-ON REQUIRED — Export Member Data:\nThis option is only available when the\nExport Member Data\nadd-on is active on the site. If the add-on is not active, this option will not appear in the List Actions dropdown.\nCreate Smart Lists from Current Results\nGenerates a Smart List based on the filters currently active in the Search Members section. The Smart List automatically groups members who match those filter criteria.\nFull Reference\n:\nMy Members » Smart Lists\n3 - BD Butler Tool\nThe BD Butler AI tool is located below the Member Sidebar on the right side of the Search Members page. It is designed to assist administrators with member data queries and certain member-level actions without requiring manual navigation through the dashboard.\nThe tool can be used to ask questions about member data and to perform actions such as changing the top-level category for one or multiple members.\nFull Reference:\nBD Butler Tool\n4 - Member Search Results\nThe Member Search Results Table is displayed below the filters and sidebar. It lists all member records that match the currently active search filters.\nFull Reference:\nMember Search Results Table\nSort Options\nThe results table can be sorted using the following options:\nSort Option\nDescription\nSort Name A–Z\nAlphabetical ascending by member name.\nSort Name Z–A\nAlphabetical descending by member name.\nSort ID Highest\nMembers with the highest system ID shown first.\nSort ID Lowest\nMembers with the lowest system ID shown first.\nSort Newest First\nMost recently joined members shown first.\nSort Oldest First\nEarliest joined members shown first.\nSort Most Revenue\nMembers with the highest revenue shown first.\nSort Least Revenue\nMembers with the lowest revenue shown first.\nSort Most Credits\nMembers with the most credits shown first.\nSort Least Credits\nMembers with the fewest credits shown first.\nFull Reference:\nMy Members - Search Members - Sorting Options\nBulk Actions\nThe far-left column of the results table contains checkboxes for selecting individual member records. Selected members can then have a bulk action applied to them simultaneously via the Bulk Actions dropdown.\nFull Reference\n:\nBulk Actions For Search Members Section\nVerified Members Indicator\nWhen a member has been set to Verified status, a verified icon is displayed alongside their record in the results table.\nReferences\n:\nHow to Verify a Listing\n·\nQuick Edit Module For Members\nInternal Notes Indicator\nWhen internal notes have been added to a member record via the Quick Edit module, a notes icon is displayed alongside that member's record in the results table. This provides a visual confirmation that notes exist without requiring the Quick Edit module to be opened.\nReference\n:\nQuick Edit Module For Members",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181025555/original/jTQg5MVxENDExT6e87rO3wW3cq9JdOGfhg.png?1782398505",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181025561/original/xh70KL56DGWhvQO3wNy7lpy4lXGmn6Crag.png?1782398524",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181025621/original/WEopf71komckUJUTHqRJriHOZr7A5VMA2g.png?1782398555",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12159696476/original/xvycJj2MByMtuBXvYn_E2KI_rLFKZWaf-w.png?1744238991",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181025654/original/7oYhlfFsg3zQHAP2yjksLmyXD-bE5_oLnw.png?1782398591",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12131603093/original/Z_xv2tKlhxJ78ZrtSZs4c_nXi45rHBpr1w.png?1695226004",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12159696951/original/SyS_D2sjszsx83MdyZOgG_nzf_dTOPyZYg.png?1744239895",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12131603514/original/5GmnlEs1hAD7zOS05pw5ET-hWIJDJ5OrdA.png?1695226319",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12131606533/original/Qb5tiGKcpDchlgAnd5Hep1si4G9LOja8cQ.png?1695228841",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12131606601/original/3khA5IiFwP-Yckqv3fFWk0xgv9CTynKciA.png?1695228942",
+      "alt": ""
+    }
+  ],
+  "content_hash": "098f1624a350b2320bf0118949b69f3bd31dd4c4b8476de2f0f824ccbd8fdb65",
+  "fetched_at": "2026-10-19T01:28:14.152393+00:00"
+}

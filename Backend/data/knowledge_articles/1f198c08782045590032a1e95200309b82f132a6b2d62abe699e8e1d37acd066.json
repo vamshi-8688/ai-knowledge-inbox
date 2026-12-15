@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000099697-how-to-set-the-404-redirect-page-as-the-homepage",
+  "title": "How to Set the 404 Redirect Page as the Homepage",
+  "text": "How to Set the 404 Redirect Page as the Homepage\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000099697\nTo set up a 404 redirect to the homepage in Brilliant Directories, you'll need to use the Advanced Settings. Here's how:\nNavigate to the \"\nSettings\n\" section.\nClick on \"\nAdvanced Settings\n\".\nTo set a new 301 redirect page, search for the \"\nDefault 404 Error Page\n\" setting.\nUse the\ndropdown\nto select the existing Web Page that will be used as the redirect.\nSelect the \"\n/home\n\" option.\nClick on the \"\nSave\n\" button to apply the redirect page.\nThis will ensure that any visitors who try to access the non-existent page will be redirected to your homepage instead of seeing a 404 error.\nIf you need more information, this article may be helpful:\nUpdate 404 Error Pages",
+  "images": [],
+  "content_hash": "21bb2da70996d282cc7749b2b0a826da98c3ef69ac3f493d5175673eff5efcaf",
+  "fetched_at": "2026-10-19T02:20:46.112326+00:00"
+}

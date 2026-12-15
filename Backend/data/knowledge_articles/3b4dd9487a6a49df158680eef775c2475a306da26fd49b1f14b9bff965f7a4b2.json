@@ -1,0 +1,121 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000048476-account-dashboard",
+  "title": "Account Dashboard",
+  "text": "Account Dashboard\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000048476\nIt is really important to know where to find the Site ID. Especially when an admin account has multiple sites, this information needs to be included when submitting a new support ticket.\nTo find the Site ID, log into the\nadmin\n, and look at the top left corner of the page, click on the website logo website, a pop-up will show on the top left corner, this will display the website name, ID, status and license linked to this site, as well as the domain that's currently connected:\nAt the top right corner, there will be an option button to\n\"View My Websites\"\n. Alternatively, click on the\n\"Manage Websites\"\nlink.\nThis will display all websites linked to this particular admin account (active, cancelled and pending activation). This section also includes a list of the\nAdd-ons pending activation\n, as well as the\nQuick Start videos\nand at the bottom, there is also a shortcut link to\ncontact support\n.\nWebsite Snapshot\nThe Admin Dashboard now always displays a website snapshot/preview for each site, providing users with a quick visual reference directly from the Account Dashboard. Once the To-Do List is completed, the Website Snapshot remains visible for easy access to the website at any time.\nAccount Dashboard Header\nThe Account Dashboard header provides quick access to key navigation areas, including My Websites, Support, notifications, and account settings. It centralizes essential tools and alerts, allowing efficient management of websites and account activity from a single location.\nMy Websites\nSelecting My Websites redirects to the main Account Dashboard page. This page displays all associated websites and provides options to manage, activate, or create new sites.\nSupport\nSelecting the Support button opens a dropdown menu with access to support resources and assistance options. The menu includes links to view support tickets, use the BD Helpbot, watch setup videos, search help articles, or create a new support ticket.\nMore information about the Support portal:\nUsing the Support Center\nView Support Tickets\nSelecting\nView Support Tickets\nredirects to the support ticket dashboard. This page displays all submitted tickets and provides the option to open a new support ticket if none currently exist\nBD Helpbot\nSelecting\nBD Helpbot\nopens an interactive support chat window in Beta mode. This feature provides automated assistance for questions and troubleshooting, with the option to create a standard support ticket if needed.\nQuick Setup Video Guides\nSelecting\nQuick Setup Video Guides\nopens a page featuring step-by-step tutorial videos for setting up and customizing a website. The page provides organized video resources covering topics such as design, payments, membership plans, and general configuration.\nSearch Help Articles\nSelecting Search Help Articles redirects to the\nHelp Center\nsearch page. This page allows browsing and searching through documentation articles to find guidance and detailed instructions.\nCreate Support Ticket\nThe\nCreate Support Ticket\npage displays a contact form to submit a new support request. It includes fields to select the website, choose a ticket type, enter a subject and details, and optionally attach files before submitting the ticket.\nActivity Feed\nSelecting the\nActivity Bell icon\nopens a side panel displaying real-time website updates and notifications. If no activity is available, the panel provides an option to enable notifications or configure settings.\nDDC\nSelecting DDC displays information about Directory Discount Club membership benefits. This includes access to grandfathered discount rates on lifetime sites and VIP Add-Ons.\nDirectory Discount Club\nUser Account\nSelecting the account email (signed in as dashboard@documentation.com) opens a dropdown menu with account-related options. This menu provides access to referral settings, notification preferences, dark mode, and the option to sign out.\nRefer & Earn 50%\nSelecting\nRefer & Earn 50%\nredirects to the Referral Program page. This page provides details about earning 50% commissions, explains how the program works, and includes options to join the program or access the affiliate login.\nNotification Settings\nSelecting\nNotification Settings\nopens the page to manage website activity alerts. This page allows configuration of notification frequency and selection of specific notification types to enable or disable.\nDark Mode\nSelecting Dark Mode allows administrators to switch the interface theme from light to dark. This option provides flexibility to choose the preferred visual display style.\nAccount Snapshot\nThis section shows a snapshot of the website stats.\nThe\nActive Sites\nsection displays the total number of currently active websites in the portfolio. It provides a quick overview of all live sites under the account.\nThe\nTotal Revenue\nsection displays the combined revenue generated across all active websites. Revenue may include amounts from sites using different currencies.\nThe\nT\notal Members\nsection displays the combined number of members across all active websites. It provides a quick overview of total user accounts within the portfolio.\nNew Website Button\nThis button leads to the Brilliant Directories\nCompare Pricing Plans\npage.\nMy Active Sites\nSelecting My Active Sites displays a list of all currently active websites within the account. This section allows management and access to each live site.\nThis section includes information pertaining to each individual site:\nSort Dropdown\n– Displays sorting options for the website list (Site ID Highest/Lowest, Name A–Z/Z–A, Revenue Highest/Lowest, Members Highest/Lowest).\nWebsite Count Indicator\n– Displays the total number of websites associated with the account.\nRole Filter\n– Filters websites by assigned role (Owner or Collaborator).\nSearch Field (Filter Name or ID)\n– Filters websites by website name or Site ID.\nView Toggle (Grid/List)\n– Switches between grid view and list view display formats.\nSite ID Badge\n– Displays the unique Site ID assigned to the website.\nWebsite Preview Thumbnail\n– Displays a visual preview of the website homepage.\nWebsite Name\n– Displays the internal website name.\nWebsite URL\n– Displays the primary domain associated with the website.\nStart Date\n– Displays the website creation or activation date.\nRole Badge\n– Displays the assigned role (Owner or Collaborator).\nEnvironment Label\n– Displays the environment classification (e.g., Internal).\nTotal Revenue\n– Displays cumulative revenue generated by the website.\nTotal Members\n– Displays the total number of registered members.\nAdd-Ons Status\n– Displays active add-ons associated with the website.\nBusiness Credits Indicator\n– Displays available and total business credits.\nManage Site Button\n– Provides access to the website’s Admin Dashboard.\nMore Options Dropdown\n– Provides additional actions (Contact Support).\nMore Options Dropdown\nThe More Options dropdown provides quick access to additional tools and actions for each website.\nView Limits\nSelecting View Limits opens a resource usage panel for the selected site.\nThis includes:\nMembers, Email Sends, Business Credits, Storage, Bandwidth\nThis feature allows users to monitor their current usage and understand how close they are to their plan limits.\nContact Support\nSelecting Contact Support provides direct access to support resources.\nThis option allows users to: open the support center, submit a support ticket, and get assistance related to the selected site.\nMove to Another Site\nMove to Another Site allows users to transfer resources between websites within the same account.\nPreviously, transfers required contacting support, now they are self-managed.\nTransfer Business Credits\nTransfer custom amounts of Business Credits between sites. Specify exactly how many credits to move between sites. This is useful for reallocating credits based on each site’s needs.\nTransfer VIP Add-Ons\nMove the entire VIP Add-Ons package to another site, including all included features. Individual add-ons cannot be transferred separately, so everything is moved together as a complete package.\nReady to Activate\nSelecting\nReady to Activate\ndisplays websites that have been created but are not yet live. This section allows activation of sites when ready to launch.\nInactive Sites\nSelecting Inactive Sites displays websites that are currently not active. This section provides options to re-activate eligible sites or contact support if needed.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180020872/original/EWngNivweIkHlAL6Bx6ubl_N1Oj-VOrqMg.png?1780871848",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180020905/original/kTKcM5IVToaDxajqStB_s6YBWIJcci899A.png?1780871940",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174773757/original/-OFBgfxPaYfyI8bqJQn6VELLjQRFvEbCmQ.png?1771282092",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180810754/original/AAg4HNEG5LsS-L7Bx-cMC-tpQB8Rz3WMBQ.png?1782135637",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174773858/original/YrmFjq9vFWbjQznrpFfx9eUYElzBzVpYpw.png?1771282254",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174774285/original/rX9jH2aa_9h-ztGeaTSKrMuPHVdOxX7Alg.png?1771283193",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174798574/original/7O1AqpHnVx5p0iqAB_7omQ4wbiTMu55pgQ.png?1771338237",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174774563/original/EUHbRX521ZxjuTpKf7nAkvStdVdYN2vWoQ.png?1771283413",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174774628/original/9a6iwzZDb4qJfcmbaBiO0jP3jtjS2uAYUg.png?1771283550",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174791371/original/iQfu3_yk_6N7d85DCKxcOSaE17uhoT-MRg.png?1771327719",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174774756/original/7j6mT2uZJd7tyyF-760wuVVLGxx8XlyGgA.png?1771283850",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174791483/original/ayM-dZU7TcnvbZXniVJKVLkwDdCDpNqmUw.png?1771327915",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175411835/original/9x3_A6vopHHL2dudcRDTwTmKGhVU4uRssQ.png?1772504172",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174791637/original/msogLBYCh4rc195f1Q84Ziu81uvtQHfgkA.png?1771328222",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174799253/original/oxFeIn1kGFZLEF9QihN-XqygXRREQeimHw.png?1771338897",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174799348/original/M-pTCrYLGP7D6MWQvzp6cMPpgeyZldIVgA.png?1771338982",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174791846/original/EluJJQCCNDxQsgnc2iDrZusfZXjmPQ67eQ.png?1771328676",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174792153/original/ZKbxlxs4mRTdGh7tfABFdhMzhsW33KJfyA.png?1771329295",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175414165/original/5UDF3n0_WeIR3lCZHWZliGQpbtqE_0JBBA.png?1772510519",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174792293/original/nHoPeEC9Dk0tCZbbdLcrGEZqdFrdt3ewfA.png?1771329541",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12177063529/original/rKy4xzqpDpG5HFCuOlNPgyum7sDOKGdy7Q.png?1775525870",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12177063683/original/M136NSw3DCRMsUTdAYDq-WPrriLemuzHNQ.png?1775526161",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12177063808/original/iBHifyD1hVHTiqMUAXTAC3vXDG-JCSfoIQ.png?1775526415",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12177099794/original/H8XXPHsUpssDj68qnqU_8Amdv-clANjeeA.png?1775575786",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12177063912/original/BdgIcWgr5CrnT9uHh-qdKrt8exOMw-SBcg.png?1775526688",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12177064033/original/WIpzdhkZAkG3puHP25LHdcMORnXhmVVlRQ.png?1775527009",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175413818/original/Nso9YCSyOG_fxai6S5g4J9k9qEwKJGeTkw.png?1772509514",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174792345/original/No6Bg6xAG-Xe8Nxgxcf53Pr3mXx68bSkaA.png?1771329626",
+      "alt": ""
+    }
+  ],
+  "content_hash": "835fce47bbfeb285e843fa8079ee3fc8c61dd154dccf20080ee38b45d16cb968",
+  "fetched_at": "2026-10-19T01:29:56.944649+00:00"
+}

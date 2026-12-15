@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000005705",
+  "title": "Payment Settings | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nSection: Finance\nPayment Settings\nFinance » Payment Gateways » Additional Settings » Billing Address Countries\nThis section controls the active and featured countries displayed on paid checkout pages.   Here it is possible to modify the countries that display in paid...\nSupported Payment Gateways\nThis article covers the payment gateways and currencies supported by the software.     After connecting a payment gateway, any money received will be deposi...\nFinance » Payment Settings - Setting Up A Payment Gateway\nSee the steps below for connecting a payment gateway (Stripe, PayPal Standard, 2Checkout, PayPal Payments Pro, Authorize.net...).     1. Set Up An Account  ...\nSetting Up PayPal Payflow\nWhen it comes to accepting online payments, there are essentially 2 components: the Payment Gateway and the Merchant Account.     The payment gateway is a p...\nSetting Up Verifone As Your Payment Gateway\nFor the best results Stripe is the recommended payment gateway.     However, for those who would like to setup 2checkout as their payment gateway, foll...\nSetting Up PayPal Express/Standard (Free) As The Payment Gateway\nFor the best results, it is recommended to use the Stripe payment gateway.  Before setting up a payment gateway, review this article to learn about the dif...\nSetting Up PayFast (South Africa) As Your Payment Gateway\nFor Brilliant Directories users in South Africa, PayFast is the recommended payment gateway solution.  To configure PayFast as the payment gateway, the Mer...\nStripe or PayPal Express/Standard?\nRecommended Payment Gateway: Stripe.com  Stripe is the recommended payment gateway solution for Brilliant Directories websites.  Main Differences  PayPal E...\nStrong Customer Authentication (SCA) Regulation\nWhat is Strong Customer Authentication (SCA)?  Strong Customer Authentication (SCA) is a requirement introduced as part of the PSD2 regulation in Europe on...\nFree Trial Payment Intents - Stripe\nWhen viewing Stripe, some payment intents may appear with a \"Cancelled\" status.  Understanding Cancelled Payment Intents in Stripe  When viewing ...\n« Previous\n1\n2\nNext »",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "f0eaae46e02b3e20bc20f53a4aa239bdd99b26ab1848e8f0280dcd9b22e0dccf",
+  "fetched_at": "2026-10-19T01:13:39.378701+00:00"
+}

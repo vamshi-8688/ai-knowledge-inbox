@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000095724-php-code-snippet-to-check-if-a-member-user-is-logged-in",
+  "title": "PHP Code Snippet to Check If a Member/User is Logged In",
+  "text": "PHP Code Snippet to Check If a Member/User is Logged In\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000095724\nThe code snippet below will determine if members are currently logged into their accounts on the website.\n<?php\n// Check if the user is not logged in\nif (user::isUserLogged($_COOKIE)) {\n?>\nTEXT TO DISPLAY WHEN MEMBER LOGGED IN\n<?php } ?>\nReplace \"\nTEXT TO DISPLAY WHEN MEMBER LOGGED IN\n\" with your desired content. This content will be displayed only when a user is logged in.",
+  "images": [],
+  "content_hash": "d70bb34b8a05e4ebed4e1369c622e7a3f7cd84cbe6a7ea8ee0015ba3d293d3dc",
+  "fetched_at": "2026-10-19T02:19:18.044621+00:00"
+}

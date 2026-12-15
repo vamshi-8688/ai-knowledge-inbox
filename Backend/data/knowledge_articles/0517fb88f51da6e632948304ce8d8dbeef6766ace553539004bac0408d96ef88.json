@@ -1,0 +1,29 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000078317-cancellations-from-owner-s-perspective",
+  "title": "Cancellations from Owner's perspective",
+  "text": "Cancellations from Owner's perspective\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000078317\nTo learn more about the cancellation process from a member's perspective, please read:\nCancellations from a Member's Perspective\n.\nWhen a member cancels an account, the site admin receives a copy of the cancellation email sent to that member:\nThis email is automatically sent to the Default Website Email configured under Settings » General Settings:\nImportant Notes:\nWhen a member cancels an account, the system automatically terminates all active subscriptions to prevent future charges.\nWhen the member status is \"\nCANCELLED\n\", the profile will not appear in search results as well as their streaming content such as videos, articles, photos, etc.\n“It is recommended to leave the member's status as ‘\nDELETED\n’ rather than removing the account completely from the site, just in case the member wants to come back later or the admin wants to contact them in the future.\nIf the member returns, the admin can change the status to \"\nActive\n\" again. To do this, click Actions » Quick Edit:\nThen select ‘Active Account’ from the Account Status field:\nIf the admin does not wish to receive an email notificationafter a member cancellation, enable the following advanced setting:\nnot_receive_email_after_cancellation",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089850657/original/muvNlnq1KvIU3h8DOGehOw4yYVIheeOCtA.png?1615429009",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12166154497/original/BH7cHIViyw9Cv2oi0h429-pyXvAIh9PWhA.png?1755698579",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12166154576/original/S5qiQHHcswg-fvIjO0HdNfWjfvOPIehNNQ.png?1755698647",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12166154626/original/jc68aAi2OzuN4ok73XQ968VBHYE36WC_Nw.png?1755698697",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12166154706/original/K_kETXu65PTgMUMolqGg7PU6qCBDQjGowg.png?1755698797",
+      "alt": ""
+    }
+  ],
+  "content_hash": "d361fd931f615f1327d3960f0f366d8602cb1288f869200e6fff7266dfcad0e8",
+  "fetched_at": "2026-10-19T01:41:39.987444+00:00"
+}

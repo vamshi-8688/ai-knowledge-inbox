@@ -1,0 +1,109 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000078956-design-settings-section-settings",
+  "title": "Design Settings » Section Settings",
+  "text": "Design Settings » Section Settings\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000078956\nSection Settings\nThese settings control the layout and design of the streaming sections for the website's homepage. To learn more about these sections navigate to the following link:\nDesign Settings » Select Content to Display (Stream Content On The Homepage)\nTo edit the Section Settings navigate to:\nSettings\nDesign Settings\nHomepage Tab\nVisual Guide of the Search Box Design\n1. Display Post Details\nThis setting controls the behavior of the information displayed on the homepage streaming widgets, the options are On Hover or Always Show.\nOn Hover\nAlways Show\nCard View\n2. Hover Background\nThis setting controls the background color for the hover effect on the streaming homepage widgets.\n3. Hover Font Color\nThis setting controls the font color for the hover effect on the streaming homepage widgets.\n4. \"Read More\" Button\nThis setting controls the style for the button on the streaming homepage widgets.\n5. \"View All\" Button\nThis setting controls the style for the button on the streaming homepage widgets.\n6. Image Aspect Ratio\nThis setting controls aspect ratio of the images used in the streaming sections on the homepage, the default is 16:9 which is a rectangle. Another option is 4:3 which is also a rectangle, and the other option is 1:1 which is a square.\n16:9\n4:3\n1:1\n7. Image Behavior\nThis setting controls the size of the image within the container inside the streaming widget, the options are Enlarge to Fill Space, which is the default setting and Shrink to Fit Space\nEnlarge to Fill Space\nShrink to Fit Space",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136505882/original/WemeK9aYh-ZPO4ldAS4wY2KI3rEWn8CHkg.png?1703887697",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136505935/original/pHcFUvdEUt_X6LBxaD1TY5VSriCDzpnzSw.png?1703887972",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136505952/original/NRX7kgsEM9l2Emoulp7M0hbgxR4XW7G2aQ.png?1703888014",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136505964/original/umODw19P0dHJLprrT0Ny1yfsOa-PsJqjbw.png?1703888083",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136505978/original/SjVRW7WQdJY5l9ic8US4zk-Mck47q0vFEA.png?1703888108",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182118672/original/FpxllmICddAdtNfGzb5wwg99wdIHqc7KDQ.png?1784173120",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182119602/original/acD7jExoStRSei8AA3uOWDh_Xb5NunGADw.png?1784175351",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136506099/original/5A4XGLGufZFUw8qguQZd_38CiU6gpRMWgw.png?1703888210",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136506102/original/ZV8QntPU-MwjiwHAkhvjCsUPEA07QtJWew.png?1703888230",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136506122/original/8eda6PThx7Yj4rfq6uooVCIzTSvmk4pz_g.png?1703888289",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136506154/original/QYfx5QlTcNlzMtFBOt069qgYGFRHpNmYcA.png?1703888339",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136506176/original/6JXB6YxKTyjW0M2G_ljYHQx75Pm_i_2WsQ.png?1703888438",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136506172/original/KwutynGy14NS1TLM6sOhCLCqb4jVy1hVqA.png?1703888425",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136506181/original/migsz0dBAeqnIugrVrFqVACCHGScxq2SRQ.png?1703888476",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136506185/original/sPvauGZM6c6zmdYZWdo5_sgF1EeEjPX5ZA.png?1703888505",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136506267/original/EvQUhTuT3bHIsG8hXDjDmHABF19lYcsXGQ.png?1703888666",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136506282/original/2lUm8BFJjILEdnPt-lhN4NIPpi4yCbgEjw.png?1703888688",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136506300/original/Sfjxc3Qi2DfzleIauZpUybkeDRm2eL-z6w.png?1703888745",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136506313/original/pqfvupl7jNNkfV6Ho-RurYiYL6HhhsSADQ.png?1703888766",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136506353/original/rwPIsZ-YYniKudxpKncCp5_eN7TzdXU0GA.png?1703888819",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136506359/original/J8yTWcVqphBvxMGpb1oWtAfKdSccwZuVYA.png?1703888842",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136506386/original/Dzuq9YVhZ_8oBUm0pmMi6hkJTQUIL_gVbw.png?1703888983",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136506406/original/hERFZ74VgQcO-arpARcg5X6syFU-jPZMTA.png?1703889033",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136506412/original/e39LtudoLbTjDl3ew5-xalHWoLwjE3M1lA.png?1703889088",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136506416/original/h9vODQG4T4PZ77YhLCbj5Sv_h9iZD-Lw-Q.png?1703889114",
+      "alt": ""
+    }
+  ],
+  "content_hash": "4e6fdaccef177a7c609edf7d9bee6f559311ece11d4325254377a9ffd73d9453",
+  "fetched_at": "2026-10-19T01:42:44.199904+00:00"
+}

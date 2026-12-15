@@ -1,0 +1,41 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000078394-create-html-css-js-php-txt-etc-file-extensions-using-webpage-builder-ftp-alternative-",
+  "title": "Create .HTML, .CSS, .JS, .PHP, .TXT, etc File Extensions Using Webpage Builder (FTP Alternative)",
+  "text": "Create .HTML, .CSS, .JS, .PHP, .TXT, etc File Extensions Using Webpage Builder (FTP Alternative)\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000078394\nBrilliant Directories allows users to create and save .HTML, .CSS, .JS, .PHP, .TXT etc file extensions using the Webpage builder. The best approach towards this setup will be to first create the document as a widget and then save the page with the Page Type Custom Widget as Webpage.\nTo get started navigate to\nToolbox - Widget Manager\nand create a new widget with the file content. For this example we will create a CSS file to be used to set the style of the page:\nClick on\nCreate New Widget\nWe recommend adding the file type to the corresponding tab, since in this case we are adding a CSS file, the content is added to the CSS tab:\nOnce the content has been added, save the widget.\nThe next step will be to create the static page, we recommend setting up the page type for these pages that have different extensions, as\nCustom Widget as Webpage\nOnce the page type has been selected, and the widget created, the option to select the new custom widget will show up in the dropdown:\nAdvanced Tip For Developers:\nThe\nSelect Content Type\nsetting will allow users to specify the content type\nThis should only be selected if the content type needed is known, otherwise can be left as default. If the content type is not listed, the header at the top of the custom widget can be customized with the content type of choice.\nThe next step will be to save the static page with the correct file extension. In this example, we will save the file as \"\nnewstyle.css\n\"\nOnce the webpage has been saved, it can be referenced or linked to using the full URL path.\nImportant Note:\nThese pages can be excluded from the\nSitemap\nif needed by checking the\nExclude from Sitemap\noption under Page Options.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181733438/original/2qZo5q3PzFDwDl02mhqiv3Wp5vUfzaW9Kg.png?1783557217",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181733445/original/Kw4pxHch7DXwL25SfdDUn4xJtqBVT-g32A.png?1783557262",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181733630/original/bxOndXpWCldjQpv2TJG26zk9czZOCh3pyw.png?1783557750",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181733647/original/u6XU416IaCIyax2-jKCWVU2UPW2I0ho9Fw.png?1783557839",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181733667/original/iu_V322WEClEoiG3y2AEXBYINywLDh5bKQ.png?1783557869",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181733678/original/1fnC4tNme5NFkAwXc5lxhHjwC9jZXuP7bw.png?1783557904",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181733690/original/LNF61MYw4FA4MemkildiPu9_aREPpgGslw.png?1783557926",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181733697/original/VT8wwltau7L5b7tpNyCyUR-tFrT75WbZDQ.png?1783557949",
+      "alt": ""
+    }
+  ],
+  "content_hash": "8c252074d89d7f5196a9c6233b6db9f36cd9e2647651c25367679ee141d3fee5",
+  "fetched_at": "2026-10-19T01:41:44.489375+00:00"
+}

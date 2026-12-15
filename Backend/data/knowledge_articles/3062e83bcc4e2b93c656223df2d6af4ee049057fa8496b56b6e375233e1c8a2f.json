@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000078809-how-to-enable-the-discussions-post-type",
+  "title": "How to Enable the Discussions Post Type",
+  "text": "How to Enable the Discussions Post Type\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000078809\nThe Discussions Post type\nalong with the free\nCommunity Comments\n, will allow members to post content and easily connect with one another. This feature essentially has the same functionality as a forum.\nThe comments need to be enabled for this post type:\nCommunity Comments Add-On\nThis post type is enabled per Membership Plan, giving the admin the opportunity to choose which members can post a Discussion topic, and which others can only view and comment. Click on the following article for more information ->\nFinance » Membership Plans - Post Publishing\n.\nIt can also be edited as any of the available post types. Here's an article to learn more on\nEdit Post Settings\nCreate A Discussion\nFollow these steps to publish a Discussion on the website:\nAccess the Member Dashboard, on the left sidebar find the Discussions post type. Click on it to add a new Discussion.\nAdd some content to the discussion, for example a title, description, image and more as explained below:\n1. Publish content on the site or save it as a draft.\n2. Add the Title of the Discussion\n3. Add an image to the Discussion.\n4. Select the category. For more information check this article ->\nHow To Add or Edit Categories For Post Types (events, coupons, classifieds, etc)\n5. Enter keywords that apply. Separate with comma.\n6. Add content to the article, use the\nFroala Editor\nto give the desired style and structure.\n7. Save the changes\nOnce the Discussion post has been created, it will display the current Status (Published, Draft, Expired).\nClick on the\nActions\nbutton to View, Edit, Clone or Delete the discussion:\nDiscussion Post Example\nThis is how a Discussion post appears live on the website:\nAll  Post Types have a designated search results page:\nEG:\nhttp://yourbrilliantdomain.directoryup.com/discussions\nPost Bookmarks and Views\nThe number of views and Bookmarks will only show if the correspondent add ons are active on the site:\nMember Profile Analytics\nBookmark My Favorites Add-On",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090851720/original/aijEjbbIIG0QysOsntFS3Nb55l4mCAf0PA.png?1617457636",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090851778/original/3SnGUp2bQXkqDG0EVgL2VC921pcSEih_sA.png?1617457971",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090852440/original/NPUwq4UUtJbsTSOGViq7Dx2G5VgC43QiQQ.png?1617460720",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090852503/original/BkVZz9yfXO-B8BjUB0cPBJ3QRKAZqotDmQ.png?1617460935",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090852566/original/7PezkVA1bqPJvcAyDlT1HjfNpFD-iqNm5A.png?1617461270",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090852550/original/gsUv1G42n2zb1ix5-CRn1baCs2CKd1QJyQ.png?1617461166",
+      "alt": ""
+    }
+  ],
+  "content_hash": "f82045d6606db94983c9d99865b324c0f47d99ee4e0221d5720e43e6091517a0",
+  "fetched_at": "2026-10-19T01:42:22.292576+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000005721",
+  "title": "Advanced Settings | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nSection: Settings\nAdvanced Settings\nSettings » Advanced Settings\nThere are many Advanced Settings to configure the website for different specific tasks, and they are divided into 6 categories:   Global  URL Rules  Members...\nDifferences Between Strict (Bounds) & Not-Strict (Radius) Location Search Settings\nWhat are Strict (Bounds) and Not-Strict (Radius) searches?     There are 5 different types of locations that can be searched for on the site (with the alter...\nProtect the Login Page From iFrame Embeds\nThis Advanced Setting will protect the Login page (/login) from being called from an iframe that is not on the same domain name.     The purpose of this sec...\nHow To Customize The Member Profile URL Structure\nBy default the URL structure of member profiles is: Country Name / City Name / Top Level Category / Member Name             Editing Member URL Structure    ...\nHow To Customize The Post URL Structure\nBy default the URL structure of a post is: post type / post title         The way to customize this structure is by navigating to Settings >> Advanced...\nHow To Setup Member Logo as Backup\nIf a member does not have a profile photo, with this setting enabled the system will use the member's logo as a profile photo - and vice versa.     Navi...\nHow to Activate Sales Representative Tracking\nWithin the BD platform, it is possible to activate Sales Representative Tracking for members.     To activate this feature, navigate to Settings >> Ad...\nHow To Disable Option To Complete Member's Address Based On The Map's Marker\nMember's of the directory have the option to select and set their location based on the location of the marker in the map on the Contact Details form:  ...\nHow to Whitelist and Allow 3rd Party iFrames to be embedded within the Froala Text Editor\nBy default, the platform supports iframes from Youtube, Vimeo, Facebook, and SoundCloud. The rest of the platforms that provide sharable content through ifr...\nHow To Hide Top-Level Category From Member's Profile Page\nIn order to hide the top-level category from the member's profile page:             Navigate to Settings - Advanced Settings and search for \"Hide T...\n« Previous\n1\n2\n3\nNext »",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "18ec31bcb94bd8ab45ea7b4676726d6dd014252b9646da9ec4622c6c281f5b02",
+  "fetched_at": "2026-10-19T01:13:57.077679+00:00"
+}

@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000103981-03-28-2025-software-updates",
+  "title": "03/28/2025 - Software Updates",
+  "text": "03/28/2025 - Software Updates\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000103981\nWe made updates to several default widgets this week. If you customized any of these widgets and want to update them, you can find the latest code in the corresponding default widget. Please remember that if you have a custom version of any of these widgets, the latest updates will not be pushed to your website.\nAdded support for the Finnish language\n.\nFixed an issue that prevented exporting the 'member_email' data from the Transaction History page in the Admin.\nUpdated the website logo width validation on the frontend of sites.\nWidget Involved:\nBootstrap Theme - Custom Appearance Settings\nFixed an issue that was affecting the ability to search members when using the \"Find Duplicates\" filter on the Search Members page in the Admin.\nReleased a security update to the Community Comments Add-On.\nWidget Involved:\nBootstrap Theme - Function - Comment Handling\nFixed an issue that prevented the \"Type of Offer:\" from displaying properly on Coupon details pages.\nPost Type Involved:\nCoupons",
+  "images": [],
+  "content_hash": "c809ca37b2a12d224fdd572a933eecb9b4cab617c974fea8c9333424975f3ba9",
+  "fetched_at": "2026-10-19T02:23:04.151792+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000045203-detect-visitor-locations",
+  "title": "Detect Visitor Locations",
+  "text": "Detect Visitor Locations\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000045203\nOverview\nEnable the website to detect and grab a visitor’s geo-location. Once detected, the visitor’s location will automatically be inserted into the location search fields on the website.\nThe Detect Visitor Locations add-on saves visitors an extra step by automatically using their current location when conducting local searches on the website.\nVery Important\nFor this add-on to work, the site needs to have an\nSSL Certificate\ninstalled and\nGoogle Maps API Integration\nneeds to be completed.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nDetect Visitor Locations\nEnabling the Add-On\n1. Go to Settings » Design Settings » Search Results Pages:\n2. Now\nEnable\nor\nDisable\nthis functionality:\n3. Select the icon that will appear in the Location Search when the addon is enabled:\nDetect Location Permission\nWhen this add-on is enabled, an\nicon\nwill display throughout any of the location-related search modules:\nClicking on it will prompt the browser with this message:\nOnce permission is given, the location will auto-populate within the location fields.\nPrompt\nAutomatic Location Module\nBy default the system will wait until the user clicks on the detect location icon to autofill the users location:\nHowever the popup can be set to automatically appear on the page when a user visits the page with the advanced setting:\nPrompt Visitors To Share Their Location Automatically On Page Load?\nSystem Variable:\nlocation_auto_fill_at_once\nAutomatically prompting the user to allow the website to \"\nKnow your location\n\" prior to clicking or completing a search:\nHow the Add-On Works\nGets the location of the user's device using the very accurate HTML5 Geolocation API (not the user's IP)\nSearches that location using the Google Maps Geocoding API to get the user's city as recognized by Google Maps\nInputs that city into the location search fields of the site automatically\nWhen doing a search, the search is based on the center of the city that was processed using the steps above. It is not calculating distance between the user's device and the members in search results.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12129185376/original/sz_4FgOCsUqjpiF-cyOT_YkZUZ-iUo_AoQ.png?1690867620",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12128888571/original/D9v9c5Fv5NadhAdkF5tbA8Fpr3Tr3M5vLA.png?1690302631",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12128888578/original/xM6vzvJPoZcpjgb7E-2yF5_lDfbJqRHpMg.png?1690302637",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12096320162/original/Go5N0XRNVNmTb1y1igEJXE21if5wbke83w.png?1627942497",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12096320180/original/q8otuNybamM8zMN1AVmUXd9WbG-P6U2BjQ.png?1627942536",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12096320196/original/ljQGD8fQPyfdkWtY1KOmgjXBW4h6P5Rfog.png?1627942577",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12128972504/original/PFxa7QWVlPLzRROanZx51CroAZTQ39gHZg.png?1690420578",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12128972254/original/h3vBcM18-4rh_wCem927a8qdQE6oSMcMhA.png?1690419860",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12129185283/original/bhvHQZ1EgaY4GEVXJLsDQZUYOA2ZTuDSeQ.png?1690867433",
+      "alt": ""
+    }
+  ],
+  "content_hash": "ab834b6e8f284bb2098b51b67bb55cf7b494113bc72baefffdb79d36979fafc1",
+  "fetched_at": "2026-10-19T01:28:18.801520+00:00"
+}

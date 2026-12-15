@@ -1,0 +1,29 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000093278-workaround-center-website-logo",
+  "title": "Workaround: Center Website Logo",
+  "text": "Workaround: Center Website Logo\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000093278\nOverview\nOn all Brilliant Directories websites, the Logo is placed to the left within the header:\nThis leaves room for the Logo and the Header Search and links without crowding all of the elements. There aren't any setting to change the placement of the logo but it can be centered using custom CSS.\nThis workaround is really only recommended for websites using uploaded images as their logo. Since this does shrink the space on the header-right elements... so it would behave differently on every site that has the right elements.\nThis works best on sites that are\nnot\ndisplaying a header menu.\nCentering the Logo\nUse the CSS code below:\n#website_logo {\n  margin-left:41.66666667%;\n  width:16.66666667%;\n  margin-top: 15px;\n}\n\n.header-right-container {\n  width:41.66666667%\n}\n\n@media only screen and (max-width: 991px) {\n  .header-right-container {\n    width:100%\n  }\n  #website_logo {\n    margin: 0 auto;\n    width: auto;\n  }\n}\nCopy the code and paste it inside the\nDESIGN SETTINGS > CUSTOM CSS / HEAD > Additional CSS:\nOnce the code is saved, it centers the Logo:\nWe recommend hiding the header menu and search module when using this code:\nWhen using the header menu and search module, notice that the \"\nSearch\n\" button has been moved, depending on how many items and the size, the Header Menu may not display as expected.\nFor any design adjustments more than this, we suggest reaching out to a web designer:\nhttps://marketplace.brilliantdirectories.com/",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124356752/original/m_baeeWUCJFxYufTXx1KaCQ1P9WRRIg1Cw.png?1682011189",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124428460/original/Vaz3kXPSe_5xz9MIZWMa3UBGLwzjaSwosg.png?1682125108",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124554857/original/cMrTagGAtPa8jivfgT7rUPYrJYVMRVUb1w.png?1682434888",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124553671/original/OScJu2Tre8hAA-W7ZQlxu1E9IUHCUiaU7A.png?1682433818",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124555305/original/3RTq3wHPWf_SLB0WJlpwK0Tu0DS3rKyk0g.png?1682435285",
+      "alt": ""
+    }
+  ],
+  "content_hash": "f6b388fb61707cdc96cc0f8e2bff1d3143cbd4d39b73b6a0563f264b2de14718",
+  "fetched_at": "2026-10-19T02:06:55.215184+00:00"
+}

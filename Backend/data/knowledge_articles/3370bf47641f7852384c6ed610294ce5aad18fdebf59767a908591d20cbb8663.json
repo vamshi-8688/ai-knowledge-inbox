@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000044726-settings-design-settings-color-sets",
+  "title": "Settings » Design Settings » Color Sets",
+  "text": "Settings » Design Settings » Color Sets\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000044726\nUnderstanding Color Sets\nBrilliant Directories recognizes that not every website owner has a background in graphic design. While some users excel at sales, business development, and operations, others may prefer a simpler approach to website design customization. To help streamline the design process, Brilliant Directories, in collaboration with its user community, has created a collection of ready-made color templates.\nMore than 300 professionally designed Color Sets are available, providing a wide range of style options for different industries, branding preferences, and website aesthetics. To streamline the selection process, Color Sets are organized by color tags, allowing administrators to browse templates by preferred color scheme quickly.\nThis categorization helps reduce the time required to find a suitable design and makes it easier to identify Color Sets that align with an organization's branding requirements.\nWhat Are Color Sets?\nThe software includes a wide range of design settings that allow for fully customized color schemes and branding.\nColor Sets provide a simplified alternative by combining multiple design settings into predefined templates that can be applied with a single selection.\nAccessing Color Sets\nColor Set options can be found in the Admin Panel under:\nSettings → Design Settings → Color Sets\nApplying a Color Set\nTo apply a Color Set to the website:\nSelect the desired Color Set template.\nClick the\nSave Changes\nbutton in the upper-right corner of the Admin Panel.\nRefresh the website cache. For additional information, refer to\nRefreshing the Cache of the Website\n.\nRefresh the Admin Panel page by pressing\nCtrl + Shift + R\non the keyboard.\nVisit the website by clicking the website preview button in the upper-right corner of the Admin Panel.\nFinalizing the Changes\nOnce applied, the selected Color Set will update the website's design settings based on the predefined color combination included in that template.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180139603/original/LQHhWQ2naspKPV5sw5-prDDw_KxLFQUyjg.png?1781024214",
+      "alt": ""
+    }
+  ],
+  "content_hash": "f1be8de994503a9df2822c726e020f0c9740de4b90301ac99ab4f035ae17cbd4",
+  "fetched_at": "2026-10-19T01:27:51.347131+00:00"
+}

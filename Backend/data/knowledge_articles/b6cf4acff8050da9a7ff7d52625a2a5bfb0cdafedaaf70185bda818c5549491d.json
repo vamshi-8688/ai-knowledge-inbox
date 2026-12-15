@@ -1,0 +1,133 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000107806-bd-butler",
+  "title": "BD Butler",
+  "text": "BD Butler\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000107806\nBD Butler is an AI assistant integrated directly within the Brilliant Directories admin area to help generate content, build page elements, review website data, and prototype functionality while working inside the platform.\nIt can be used to quickly create written content, layout components, interactive tools, and data-based summaries without leaving the editing environment.\nRather than only producing basic text, BD Butler can generate structured elements and functional components that can be immediately used within supported areas of the site. It can also process follow-up instructions, allowing administrators to refine or expand results step-by-step.\nBD Butler does not share data outside of the current chat session being used.\nWhere the BD Butler Button Appears\nThe BD Butler button appears in supported areas of the Brilliant Directories admin so it can be used directly where content, member data, and transaction activity are being reviewed or edited.\nWeb Page Builder\nCustom Widgets\nEmail Templates\nSend Newsletters\nSearch Members\nTransaction History\nWhen BD Butler is opened from content-focused areas, it can help generate pages, email copy, layouts, widgets, and code-based components.\nWhen BD Butler is opened from data-focused areas such as\nSearch Members\nor\nTransaction History\n, it can help answer questions about member activity, revenue, payments, subscriptions, and related website performance data.\nBD Butler PRO Header Options\nWhen BD Butler PRO is open, the header shows the current editing area, the plan credit usage, and additional controls for managing the chat session.\nThe credit badge shows how many plan credits have been used for the current billing period. Hovering over the badge displays a quick explanation of how credits work.\nCredit usage note:\nOne credit equals one AI interaction. This applies whether BD Butler is generating a full SEO page, writing a blog post, creating a widget, reviewing revenue data, or answering a quick request.\nMore Menu\nThe\nMore\nmenu provides quick access to chat and credit-related options without leaving the BD Butler window.\nAvailable options include:\nView Chat History:\nOpens previous BD Butler chats.\nRename Chat:\nUpdates the name of the current chat session.\nPurchase AI Credits:\nOpens the credit purchase screen.\nAuto-Refill Settings:\nOpens the automatic credit refill settings.\nChat History\nThe\nChat History\nscreen stores previous BD Butler conversations for the website.\nChats are organized into two views:\nThis Page:\nShows chats connected to the current page or editing area.\nOther Pages:\nShows chats from other pages or areas of the website.\nClicking any chat in the history will reopen that conversation so it can be reviewed or continued.\nArchived Chats\nThe\nShow archived\noption displays chats that have been archived. When viewing archived chats, the option changes to\nShow active\nso active chats can be displayed again.\nRename Chat\nChat names can be updated to make previous BD Butler conversations easier to identify later.\nOpen the\nMore\nmenu\nSelect\nRename Chat\nEnter the new chat name\nClick\nSave\nRenaming a chat only changes the label shown in Chat History. It does not change the content of the conversation.\nNote:\nOnly existing or active chat conversations can be renamed. The rename option will not apply to a new chat that has not been started yet, or when no conversation has been initiated.\nPurchase AI Credits\nAdditional AI credits can be purchased directly from the\nAI Credit Usage\nscreen.\nOpen BD Butler PRO\nClick the\nMore\nmenu\nSelect\nPurchase AI Credits\nChoose the credit amount\nReview the current balance and new balance\nComplete the payment\nAI Credit Usage\nThe\nAI Credit Usage\nscreen shows how many plan credits have been used and how many purchased credits are available for the website.\nPlan credits are included with the active BD Butler PRO plan and reset on the first day of each month. Purchased credits are separate from plan credits and can be added when more usage is needed.\nBD Butler uses plan credits first before applying any purchased credits.\nPurchased credits do not expire at the end of the month. Any unused purchased credits will stay in the account and can be used in future months.\nMonthly plan credits, such as the 30 included credits, reset on the first day of each month and do not roll over.\nPlan Baseline\nThe\nPlan Baseline\nsection shows the included monthly credits for the website and how many have been used in the current month.\nFor example, if the screen shows\n1/30 Plan Credits Used\n, that means 1 credit has been used out of the 30 included plan credits for the current monthly cycle.\nPurchased Credits\nThe\nPurchased Credits\nsection shows any additional credits that have been purchased for the website.\nIf no extra credits have been purchased, this section will show\n0 Available\n. Purchased credits are available after the monthly plan credits have been used.\nPurchase History\nThe\nPurchase History\nscreen shows AI credit purchases and auto-refill activity for the website.\nThis section can be used to review when credits were purchased, how many credits were added, and whether the purchase was completed manually or through auto-refill.\nIf there are no purchases yet, the screen will show that no purchases are available for the website.\nAuto-Refill Settings\nAuto-refill keeps purchased credits topped up automatically. When the purchased credit balance falls below the selected threshold, the saved payment method is charged for the selected refill amount.\nThis helps prevent BD Butler from stopping mid-conversation when the included plan credits and purchased credits have already been used.\nEnable Auto-Refill\nTo enable auto-refill, check\nEnable auto-refill\nand choose a refill amount.\nOpen BD Butler PRO\nClick the\nMore\nmenu\nSelect\nAuto-Refill Settings\nCheck\nEnable auto-refill\nSelect the refill amount\nEnter the minimum balance threshold\nClick\nSave settings\nRefill Amount\nThe refill amount controls how many credits are purchased each time auto-refill is triggered.\nThe same credit packages available for manual purchases can be selected for auto-refill:\n$10 → 100 Credits\n$20 → 200 Credits\n$50 → 500 Credits\n$100 → 1,000 Credits\n$250 → 2,500 Credits\n$500 → 5,000 Credits\n$750 → 7,500 Credits\n$1,000 → 10,000 Credits\nRefill Threshold\nThe refill threshold controls when auto-refill runs. For example, if the threshold is set to\n10\n, the saved card will be charged for the selected refill amount when the purchased credit balance falls below 10 credits.\nThe default saved card is used for auto-refill. If no card is saved yet, a card must first be added by purchasing AI credits manually.\nAuto-refill turns off automatically after 3 failed charges.\nPurchase Credits\nAvailable credit packages include:\n$10 → 100 Credits\n$20 → 200 Credits\n$50 → 500 Credits\n$100 → 1,000 Credits (+250 bonus)\n$250 → 2,500 Credits\n(+500 bonus)\n$500 → 5,000 Credits\n(+1,500 bonus)\n$1,000 → 10,000 Credits\n(+5,000 bonus)\nThe purchase screen shows the current credit balance and the new balance before payment is completed.\nPayment Method\nAfter selecting a credit package, enter the payment method details to complete the purchase. The payment button confirms the selected amount and the number of credits being added to the website.\nPayments are processed securely through Stripe. The selected card may also be used for future payments when authorized.\nSearch Members\nBD Butler can also be accessed from the\nSearch Members\npage to help review and understand member-related data.\nThis can be useful when looking for patterns across members, comparing membership plans, reviewing account activity, or asking questions about specific groups of members.\nGo to\nMembers\nOpen\nSearch Members\nClick the\nBD Butler\nbutton\nWeb Page Builder\nUse BD Butler to generate page content, layouts, and structured elements directly while creating or editing website pages.\nGo to\nMy Content\nOpen the\nWeb Page Builder\nEdit or create a web page\nClick the\nBD Butler\nbutton\nTransaction History\nBD Butler can be accessed from the\nTransaction History\npage to help review payment and revenue-related activity.\nThis makes it easier to ask questions about revenue, invoices, payments, refunds, subscriptions, and other transaction data without manually sorting through the full transaction history.\nGo to\nFinance\nOpen\nTransaction History\nClick the\nBD Butler\nbutton\nEmail Templates\nUse BD Butler to draft and refine email content or generate structured layouts for emails sent from the website.\nGo to\nEmails\nOpen\nEmail Templates\nEdit or create an email template\nClick the\nBD Butler\nbutton\nSend Newsletters\nUse BD Butler to draft and refine newsletter content before sending emails to selected members or email lists.\nGo to\nEmails\nOpen\nSend Newsletter\nEdit or create an email newsletter\nClick the\nBD Butler\nbutton\nCustom Widgets\nUse BD Butler to create or modify custom widgets, including interactive tools, design components, and dynamic page features.\nGo to\nToolbox\nOpen the\nWidget Manager\nEdit an existing custom widget\nClick the\nBD Butler\nbutton\nBD Butler is available only when editing a widget inside the\nCustom Widgets\narea. It will not appear when creating a new widget or when selecting\nCustomize\non a default system widget.\nUsing BD Butler\nBecause BD Butler accepts sequential instructions, administrators can refine results step-by-step. For example, an initial prompt can generate written content, followed by additional prompts to restructure the layout, add structured data, or transform the content into a more advanced landing page design.\nThis workflow allows pages, tools, marketing elements, member summaries, and revenue insights to be reviewed or generated directly within the Brilliant Directories platform.\nCommon Examples\nCommon examples of tasks BD Butler can assist with include:\nCreating functional widgets such as calculators, tools, or interactive components\nGenerating page layouts and structured landing page sections\nProducing SEO-focused content targeting specific keywords or locations\nAdding structured data such as JSON-LD schema markup for improved search visibility\nConverting basic written content into fully structured landing pages\nReviewing member activity and membership plan performance\nSummarizing transaction data and revenue trends\nGenerating Page Layouts\nEnter a prompt into BD Butler and it will generate content directly inside the module.\nWhen BD Butler finishes generating content, it will appear directly in the module with options to preview the result, expand the view, or view the generated code.\nFrom there, one of the following actions can be selected:\nReject:\nDiscard the generated content.\nAccept:\nApply the generated content.\nAccept & Save Changes:\nApply the content and save the changes.\nFinished Page\nExample Prompts\nExample prompts that can be used with BD Butler include:\nCreate a mortgage calculator widget with an amortization table.\nBuild a continuous scrolling testimonials carousel.\nGenerate a pricing comparison table with a monthly and yearly toggle.\nWrite a full SEO page targeting “Best Dentists in Austin.”\nConvert this content into a structured landing page with clear hierarchy and JSON-LD schema markup.\nShow how many active members are on each membership plan.\nSummarize revenue by month for this year.\nPricing Comparison Table\nEnter a prompt into BD Butler and it will generate a structured widget that can be reviewed, expanded, or copied into the website.\nExpand Results\nThe BD Butler module can be expanded to show the full generated result.\nView Code\nThe generated code can be viewed instead of the preview when the output needs to be copied, reviewed, or manually adjusted.\nFinished Widget\nThe finished widget can be pasted into any page or location on the site where custom code or widgets are supported.\nWhat Can You Ask BD Butler?\nBD Butler can answer questions about content, members, categories, transactions, and revenue depending on where it is opened in the admin.\nAsk about any of these site topics:\nMembers\nRevenue\nTransactions\nMembership plans\nCategories\nWebsite performance\nWebsite Performance\nCommon examples include:\n“What is the current refund rate?”\n“What is the average revenue per member?”\n“Which membership plan generates the most revenue?”\n“How many free versus paid members are there?”\n“Which members are expiring in the next 7 days?”\nRevenue Insights\nBD Butler can help summarize revenue activity from transaction data, including monthly totals, plan performance, refunds, past-due invoices, and payment trends.\nThis is especially useful when reviewing financial activity from the\nTransaction History\npage.\nExample revenue questions include:\n“What is the total revenue this month?”\n“Which membership plan generated the most revenue?”\n“What is the average revenue per member?”\n“Can revenue be broken down by month for this year?”\n“Who are the top paying members this year?”\nAdvanced Analysis\nFor more advanced analysis, BD Butler can also handle deeper queries such as:\n“Who are the top paying members this year?”\n“Which invoices are past due by more than 60 days?”\n“Have any payments been received today?”\n“How many annual subscribers are using a coupon?”\n“Can revenue be broken down by month for this year?”\nFilters can be combined, edge cases can be explored, and custom queries can be created to uncover patterns that may not be immediately visible.\nTimeout Reference\nScenario\nTime\nMessage\nWhy This Happens\nConnection Timeout\n~60s\n“It looks like the connection to BD Butler was interrupted. Please check your internet and try again.”\nThe browser lost contact with the server. This is usually caused by unstable internet, Wi-Fi drops, or other connection interruptions.\nResponse Timeout\n~90s\n“BD Butler is taking longer than expected to respond. Try again, or break your request into smaller parts.”\nThe connection is still active, but the AI has not started returning a response yet. This can happen with large or complex prompts.\nMaximum Request Time\n~3.5 min\n“This request exceeded the maximum processing time. Try breaking it into smaller, more specific requests.”\nEvery request has a hard limit to prevent runaway processing. If this happens, the request was likely too broad or complex.\nStopped by User\nInstant\nNo message\nThe user clicked Stop or navigated away. BD Butler stops immediately.\nBD Butler: Vibe Coding Video\nWatch a\nLIVE Webinar\nreplay.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180992753/original/ScHDIiw6iWvCD8wZaWIt_TXrIxOC4Ro2Og.png?1782351081",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180994213/original/p8Zf6rTa9K6np31ngQwRHV8tAhnTTWODgg.png?1782351886",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180994226/original/WXyOheSKpUHA1SniJq-S-6zIYacMr74CFA.png?1782351892",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180994326/original/e5F4FQBWKyREJTcMQbCJhX0jn97b2JU3lA.png?1782352066",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180994913/original/2AQQJyci1XM1QwVOaWaeg1oNoOiqwJHimw.png?1782353698",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180994918/original/1vT5HVajqEpdpHhpMc1Bs0MyRGKWP9fcow.png?1782353757",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180994964/original/Y9-lkcSVSiLFc4kCxH63KN5jCAo7HzWtDQ.png?1782354026",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180995002/original/h7pRMTpOorRs1-8psBAdV52RMeDossBfjQ.png?1782354080",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180995027/original/QRN0c2X__0hMJqy5oX9_tl29_1mVpgQjsg.png?1782354126",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180995141/original/uGaAt06uJy9CxWeNK-3Q3tWu1LxDlxp8Ig.png?1782354341",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180995073/original/bJOf59qwL7yUyZGjR3Ki4Cc85mYDNSZ37w.png?1782354251",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180995034/original/2sAfkTeKaht0xTWhLzx1H9wTxiLzzztlRA.png?1782354169",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180995147/original/Y00kVsewaW-q1bugnezJeS-HF5pdzBGydg.png?1782354394",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180995160/original/01mYsHKaN7OiFq4XpM6HnEyg_lXb1SlTqg.png?1782354446",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182386038/original/8tKu9y6bsBBE-E7gZGBmmnuoMuug9xfTng.png?1784648824",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180995815/original/TCeuasmNEsLbt7RIgz1uwLrI0EtufUL5Tw.png?1782356343",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180995658/original/kYfPCEiRloYCdfAkJfeGiOCqQIOSRVorKA.png?1782355936",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180995835/original/wVR7wHz3ZlW4IpcxrRK3e4h7ZWHAs-0oFw.png?1782356411",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180995710/original/SnTFqCW4OGI71_x3bx5fl4eYMpSp13cgSQ.png?1782356086",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180995791/original/0pBYMfNs1r2NlvSG_xriPX4lh8KM99IA0A.png?1782356209",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180995807/original/JqbsnYcsS3Evq_W-Ztt3lfDILldYVHOvcg.png?1782356287",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182017928/original/_HBuMMwBiYhWskc6GbDbE4lfTVuTF_iPXQ.png?1784045360",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182018539/original/US1CWv5xXBWsc_NVlA22d8fb3VV3sdwA8A.png?1784045883",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182018527/original/Dk5Y5zTjRm9qCR5wyFdRKE5YYUSlebXavg.png?1784045872",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182019261/original/xKRl3rfYX6kI03cI3cpXNITY-ZTv4XR2NQ.png?1784046361",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182019534/original/vX5fSU6BVljW___fX-Tq7DFKVQ0PAnGaWw.png?1784046617",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182019481/original/tvWw1M2IoxT3jyEoTKF72jGXv_mkbpP2Dg.png?1784046558",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182019492/original/NvxGg646-wMeID4ZbgAssB78TPG6hE_m4Q.png?1784046570",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182019678/original/xvN67oYN6L8DZ9C9CP_IWmkyHB4vsEaAMw.png?1784046684",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182020452/original/YNyXBu0hzzhhwJnefzuTXi-LONwxRrseig.png?1784047256",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182020444/original/q0AgZoqOtEXjpuc-4RH3Ge1wgSWgkDV-mA.png?1784047239",
+      "alt": ""
+    }
+  ],
+  "content_hash": "52187f12d48fcbdb7c0498a96baca845d2c9bea58e29cfcece1344c15102ade7",
+  "fetched_at": "2026-10-19T02:24:44.691019+00:00"
+}

@@ -1,0 +1,65 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000046572-free-trial-period",
+  "title": "Free Trial Period",
+  "text": "Free Trial Period\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000046572\nOverview\nThe Free Trial Period add-on allows administrators to offer a specified number of free days on individual paid membership plans. Depending on the website’s payment gateway and selected authorization option, members may be required to enter payment information during signup.\nIf a member does not cancel before the trial ends, the regular membership payment becomes due.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nFree Trial Period Add-On\nFeatures and Benefits\n:\nIncrease paid membership signups\nAdd a free trial period to individual membership packages.\nChoose how many days the trial period lasts\nTrial info is automatically displayed on checkout pages\nPayment information can be optional or required, depending on the selected authorization option and payment gateway.\nMembers are automatically charged once their trial ends\nMembers are not charged if they cancel before their trial ends\nHow to Enable a Free Trial for a Membership Plan\n1. Open the Membership Plan\nGo to\nFinance » Membership Plans\n.\nClick\nEdit\nfor the membership plan that will offer the trial.\n2. Open the Sign Ups & Upgrades Tab\nSelect the\nSign Ups & Upgrades\ntab.\n3. Enable the Free Trial Period\nTwo sets of options are available and can be configured independently:\nNew Signups:\nFor members subscribing to this plan for the first time.\nPlan Changes:\nFor existing members switching from another plan to this one.\nFor either option, set\nEnable Free Trial Period\nto\nYes\n.\n4. Specify Number of Trial Days\nIn\nNumber of Free Trial Days\n, enter the duration of the trial. For example, enter\n7\nto offer a seven-day free trial. Click\nSave Changes\nwhen the configuration is complete.\nCredit Card Requirements and Authorization Options\nUnder\nFree Trial Additional Options\n, select how payment information will be handled during the free trial. The available options depend on whether the website uses an on-site or off-site payment gateway.\nRelated Article:\nSupported Payment Gateways: On-Site and Off-Site Payment Gateways\nOff-Site Payment Gateways\nNo credit card required for free trial:\nMembers can begin the free trial without providing payment information. They must add a valid payment method before paid billing can begin.\nOn-Site Payment Gateways\nNo credit card required for free trial:\nMembers can begin the free trial without providing payment information. They must add a valid payment method before paid billing can begin.\nAdd credit card on file without authorization:\nMembers must provide a credit card during signup. The card is saved but is not charged or authorized until the free trial ends.\nAuthorize a $1.00 charge when card is required:\nMembers must provide a credit card. A $1 authorization is processed to verify that the card is valid and active.\nAuthorize full subscription amount when card is required:\nMembers must provide a credit card. The full subscription amount is authorized to confirm that sufficient funds are available. The regular payment is processed when the free trial ends.\nWhat Members See at Checkout\nWhen No Credit Card Is Required\nCredit-card fields are hidden during checkout. The member must add a valid payment method before paid billing begins. If payment cannot be collected when the trial ends, the member is marked as\nPast Due\n.\nWhen Authorization Is Required\nWhen a credit-card authorization option is selected, the checkout form displays an authorization notice explaining how the member’s card will be handled.\nCustomize the Authorization Message\nTo customize the authorization title and message:\nGo to\nSettings » Text Labels\n.\nSearch for\nCredit Card Authorization\n.\nEdit the following labels:\nCredit Card Authorization Title\nCredit Card Authorization Message\nSave the changes.\nVerify the Free Trial for New Signups\nAfter saving the membership plan, open its signup page to confirm that the free-trial information appears correctly.\nGo to\nFinance » Membership Plans\n.\nFind the configured membership plan and click\nEdit\n.\nClick\nSign Up Page\nat the top of the page.\nIn the\nSelect a Payment Option\nsection, confirm that the trial duration and payment start date are displayed correctly.\nVerify the Free Trial During a Plan Upgrade\nFree trials can also apply when an existing member upgrades to an eligible membership plan. The destination plan must have the free trial enabled and must be configured as an available upgrade option.\nWhen the member selects the plan from the Upgrade/Downgrade page, the trial duration and payment start date appear with the plan’s payment information:\nFor instructions on making the plan available during an upgrade, see\nHow to Setup Upgrade/Downgrade Options for Membership Plans\n.\nCustomize the Free Trial Display Text\nWhen a free trial is enabled, the trial duration and payment start date appear during checkout:\nTo customize this text:\nGo to\nSettings » Text Labels\n.\nSearch for\nFree Trial\n.\nEdit the applicable labels.\nSave the changes.\nThe following five labels are available for editing:\nLabel Description\nVariable Name\nDefault Text\nLine 1 Before Days\nfree_trial_period_line1_before\nThis plan includes a.\nLine 1 After Days\nfree_trial_period_line1_after\nDAY FREE TRIAL.\nLine 2 Before Start Date\nfree_trial_period_line2_before\nYour payment will start on.\nLine 2 After Start Date\nfree_trial_period_line2_after\nType additional text if needed.\nLine 3 (Additional Info)\nfree_trial_period_line3\nAdditional text displayed under date.\nThe “before” and “after” labels are combined with a dynamically generated value, such as the number of trial days or the payment start date.\nAdditional Notes\nThe following conditions apply when using the Free Trial Period Add-On:\nMembers must cancel before the trial ends to avoid the first regular membership charge.\nFree trials can apply to both new signups and eligible membership-plan upgrades.\nWhen no card is collected during signup, the member must add a valid payment method before paid billing begins.\nIf payment cannot be collected when the trial ends, the member is marked\nPast Due\n.\nPast-due transactions can be reviewed under\nFinance » Transaction History » Past Due\n.\nAdditional Resources\nFree Trial Payment Intents - Stripe\nFinance » Transaction History",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183888073/original/kBC6zHk29feJz_cx0VPDoG2GPFxbucTwFg.png?1787185908",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183888077/original/EJSGZeHrjqGdnRfkaVHDFqEGdwNVMlshcg.png?1787185938",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184819365/original/csYOZEFLEpim0IlwmDDHo_dtNpQ0PNcfQg.png?1788814606",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183888110/original/Vje1kLItj_4XypV9CNcGFlt5CzERVMV9Nw.png?1787186029",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12159746037/original/8VlhDIRGxlDZWO0nM10P_hMTuFyetPG1bw.png?1744310179",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183888590/original/B2cV_7IvAYt1YwUfNWYRz8E3a_iUKXlNcg.png?1787187255",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12159746053/original/Z4akLTlBgROGz9aAdctiZTdYGif8OyYghQ.png?1744310228",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12159746079/original/P7ZBh2HRJWcsKM1QUX8Sh_B5lVk0Lo4kRQ.png?1744310250",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182875264/original/KmnK07XPDz0iSMRYUvMhDcInjAszjX5lYw.png?1785426100",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182875396/original/HZNMn5Cr_i-acBHj0PbK-r7UV8nwSg1jlQ.png?1785426152",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182875973/original/f6-mFnHXz8pv1xwoxgI0wWaL7rDis5NeHQ.png?1785426588",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183888750/original/DnIHntPJGRcw3ZeBf14gLpua9QTUzRApXw.png?1787187967",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182875995/original/MiYp7poPw6il05rMMMWlrzWtUHH2M82Lww.png?1785426639",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182875476/original/QB4i9bDp8sl1louiJ7gOSqr_Im4H01Y6tQ.png?1785426192",
+      "alt": ""
+    }
+  ],
+  "content_hash": "36234af1728939bf58bb60586b6f667dc046396467ca76df7b700e186b52b51c",
+  "fetched_at": "2026-10-19T01:28:42.887591+00:00"
+}

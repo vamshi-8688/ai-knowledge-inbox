@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000097730-how-can-i-create-a-new-text-label-or-custom-text-labels",
+  "title": "How Can I Create a New Text Label or Custom Text Labels",
+  "text": "How Can I Create a New Text Label or Custom Text Labels\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000097730\nBrilliant Directories does not currently include a feature for creating custom text labels. However, the same result can be achieved by creating a custom widget that contains the desired text and displaying it anywhere on the website using a widget shortcode.\nCreating a Text Label Widget\nLog in to the Admin Area.\nNavigate to\nToolbox → Widget Manager\n.\nClick\nNew Widget\n.\nIn the\nHTML\ntab, enter the text that should be displayed.\nAssign the widget a descriptive nickname that makes it easy to identify later.\nFor example, if the widget displays the text\n\"Join Us\"\n, a nickname such as\nText - Join Us\nhelps keep similar text label widgets organized.\nSave the widget after entering the desired content.\nDisplaying the Text Label\nOnce the widget has been created, it can be displayed anywhere that supports widget shortcodes.\nFor example:\nCopy\n[widget=Text - Join Us]\nWherever this shortcode is added, the widget's content will be rendered on the page. This approach makes it easy to reuse the same text in multiple locations while only needing to update it in one place.",
+  "images": [],
+  "content_hash": "0b67099a01d9f742725b6aa3640a82c25c6deace8a7bc84b195a0ac79b00e2db",
+  "fetched_at": "2026-10-19T02:20:01.732563+00:00"
+}

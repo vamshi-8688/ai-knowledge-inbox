@@ -1,0 +1,41 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000065931-how-to-add-videos-on-web-pages",
+  "title": "How To Add Videos On Web Pages",
+  "text": "How To Add Videos On Web Pages\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000065931\nBrilliant Directories software offers multiple options on how to add videos to web pages.\nIn this article, we will be going over each of these options.\nAdding Videos Via Insert Video Button\nCreate\nor open a web page.\nOnce on the page where the video will be added, click on the\n\"Insert Video\"\noption available on the text editor:\nTwo options to add a video will become available: By URL or embedding a code.\n1. By URL:\nCopy the URL of the video.\nPaste it accordingly by selecting the\nURL\noption:\n2. Embedded Code Option:\nSelect the \"Embed\" option of the video.\nEmbed the code accordingly:\nIn this example, after embedding the code and clicking\n\"Insert\"\n,  the video was successfully added:\nAdding Videos Via Code View\nCreate\nor open a web page.\nOnce on the page where the video will be added, click on\n\"Code View\"\noption that is available on the rich text editor:\nCopy the embed code from the video and paste it here:\nOnce the video has been added to a page, using one of the different method explained above. This is what the page will look like:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12125215228/original/EcIAc50wx6JcQ3tLaJPD-l1zzDVQ22xjNg.png?1683662149",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124820994/original/Cxs_8jT0m_Wk0E7R3OT6yZSj232NdmnyxQ.png?1682976970",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124821001/original/1xAx02l2p_a6YuJYx8OBbhW2afocQXFOcQ.png?1682976978",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124821006/original/AOld3ZWRef9srFsRWJxlWuHgTvH0X9Y8_w.png?1682976988",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124821007/original/KAZkjhCfWHDMsDMNnQic12G22fP6pbNnLg.png?1682976995",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124821013/original/0rwDfvN-zp1us4HbCOB3JD2LFWov4ZZKeQ.png?1682977014",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124821019/original/h4hS5JjNUGzToyOhkALMxPQWVZcOkJ-R9w.png?1682977022",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12125215198/original/ps8eww1KYEZXA6WC2aAvX2fPG4hzDr3Ihw.png?1683662109",
+      "alt": ""
+    }
+  ],
+  "content_hash": "4a304b080b51a4edad9b43c99b90a25e4c90b884eb378ab116c14ea53521b504",
+  "fetched_at": "2026-10-19T01:35:59.911246+00:00"
+}

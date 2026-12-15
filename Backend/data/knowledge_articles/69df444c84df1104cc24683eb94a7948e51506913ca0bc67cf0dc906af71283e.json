@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000067547-bookmark-counter-add-on",
+  "title": "Bookmark Counter Add-on",
+  "text": "Bookmark Counter Add-on\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000067547\nOverview\nThe Bookmark Counter add-on provides additional functionality to the Bookmark My Favorites add-on by displaying a live counter of how many times a post or member listing has been bookmarked/favorited.\nStir the competitive spirit of the website visitors. Prompt them to take action by showing how popular certain posts are.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nBookmark Counter Add-On\nEnabling the Add-On\nGo to\nSettings >>\nDesign Settings\nexpand the\nButton Colors\nsection.\nFind:\nEnable Bookmark Counter\nFront-End\nWhen enabled, the Post Search Results will show how many times a post has been liked:\nMember Search Results are going to show the total for that profile:\nSort Options\nWith this add-on enabled, the search results will display sort options for \"\nSort by Most/Least Likes\n\":\nThere are text labels for the select options:\nSort By Least Likes\nSystem Variable\n: sort_by_least_likes\nSort By Most Likes\nSystem Variable\n: sort_by_most_likes\nThese text labels need to have values in order for the sort options to appear in the search results. If there is no text for either of these labels, members and website users will not be able to sort by Most Likes and Least Likes.\nMember Dashboard\nThe Liked content will display in the member dashboard sidebar:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12122715404/original/SEHNJ0FXr9ibTwGTk6plukhwAVH5N0NK9A.png?1678983475",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089796871/original/-e9f3ujlCI6frj2D0yfzCMDG7Rcds8bmEw.png?1615347201",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089796894/original/_ShbMdk_oD05c_G0ax70ME8cFmE0-eWVxA.png?1615347262",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12122717003/original/6VKX88q3em0CBBNseQ2A4vKjWWUzygnT2Q.png?1678985079",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12122717460/original/o9lYzfn-p47J7OhSUViGRoRD7Mi-M9p4fQ.png?1678985470",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12122716101/original/Qsi9ZlBtsSkWolGzXxjDnMC_wi3-1ByDfg.png?1678984134",
+      "alt": ""
+    }
+  ],
+  "content_hash": "3c7d64391bb1f52321167f16e3e8eaf395b82d8348b6c7449d801fbd8df178b6",
+  "fetched_at": "2026-10-19T01:36:31.960296+00:00"
+}

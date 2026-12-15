@@ -1,0 +1,117 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000069934-google-maps-reducing-usage-and-costs",
+  "title": "Google Maps: Reducing Usage and Costs",
+  "text": "Google Maps: Reducing Usage and Costs\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000069934\nGoogle Maps is used for everything related to locations in the system\n:\nContact Details form\nMembers choosing Service Areas in the Member Dashboard\nMembers setting locations for posts when creating them\nDisplaying maps on profile pages\nDisplaying maps in the sidebars of profile pages or post pages\nUsers searching for members and posts by location\nUsers sharing their location to auto-fill location search fields (\nDetect Visitor Locations add-on\n)\nRemoving any of this functionality will impact the user experience, so it is a matter of deciding which trade offs are not as important to make and disable that functionality accordingly.\nHow to Limit Maps\nLimiting the areas on the site using location search fields of any kind which uses the \"Places API (New)\" and \"Geocoding APIs\":\nSearch Modules\nThe first step in reducing Google Maps API usage is to remove location searches from the website.\nHomepage\nThe homepage typically uses a category and location search module.\nChange the search module to one that doesn't search by location.\n** Do not use any of the \"Location Search\" or Maps **\nAdditional Information:\n»\nSearch Type - Search Box / Call to Action\nHeader Mini Nav & Sidebars\nThese are search modules that appear at the top of every page or in the sidebars.\nIn the Design Settings change the module to one that doesn't search by location.\n** Do not use any of the Location modules **\nAdditional Information:\n»\nHeader Design\nSidebars\n** Do not use any of the Location modules **\nAdditional Information:\n»\nToolbox » Sidebar Manager\nGet Matched Form\nLocation fields and/or rendering the Google Map in Get Matched lead forms (though this is probably minimal compared to searches).\nGet Matched Page\nThis is a popular page and calling the maps or allowing location matches can increase API usage.\nProfile Pages\nThis is a popular page and calling the maps or allowing location matches can increase API usage.\nRemove Lead Forms Location Searches\nThe leads form has special settings that control the location fields, no need to edit the actual lead form.\n1)\nSet the Location Fields to \"\nOFF\n\".\n2)\nDecrease usage by switching to \"\nOnly Input\n\"\nAdditional Information:\n»\nLeads » Manage Leads » Lead Settings » (Auto-Match Workflows) » Form Settings\nMember Profile Pages & Search Results\nThe display of Google Maps themselves on profile pages and search results pages (JavaScript API).\nProfile Pages\nThe member profiles will show a map with the member location.\nRemove the map inside:\nProfile Tab -\nOverview Tab Order\n: Location Map \"\nDo Not Display\n\"\nSearch Results Pages\nThis applies when the site has the\nGoogle Map Search Results Add-On\n.\nFirst disable the maps.\nGo to\nContent » Edit Post Settings » Member Listings » Search Results tab » Additional Settings:\nScroll all the way down to find: \"\nDisplay Google Map Option on Search Results Page\ns\n\" set it to\nNO\nGrid or List View\nNow inside the Design Settings » Search Results Pages select either\nList\nor\nGrid\nview for the results:\nThe Map button no longer appears:\nInside the Design Settings, selecting\nMap\nview once this has been disabled, it will need to be enabled again:\nDetect Visitor Locations\nIf the Detect Visitor Locations Add-On, disabling this would reduce usage as well.\nAdditional Information:\n»\nDetect Visitor Locations Add-On\nForm Maps\nMaps on the Forms can be disabled.\nThis will apply to the Contact Details and the Feature Forms - the setting to disable the map will be inside:\nContent » Edit Post Setting » \"Post Type\" Edit » General Settings » Additional Settings\nFirst select the post type that this change will apply to. In this example, using the Classifieds:\n**\nSelecting \"\nNo\n\" will hide the map on the Contact Details form in the Member Dashboard when a member enters their location information.\nThis will not impact the member's ability to save a location for their profile\n.\nThe member can still enter their location inside the form:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091651823/original/kTTdElMiVm_EnBbHF2O7NqrA4t3VWIcyVw.png?1619027350",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091652119/original/diY-Rk1FkZ6ec1WOyDfluBlJmID2ZrpYbg.png?1619027711",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091652239/original/HstIlDhkfX5aXQlqpmoMX-b7x_uj2Q5DyA.png?1619027910",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091652711/original/fkL0NuvZFXuObamPJYyotqBxqKPSlFZECA.png?1619028618",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091653006/original/ytpRdkOO4Ad63V4ABpxdKEtuL1rVZ-EGbg.png?1619029207",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091654057/original/2TfEljd7M4IAwppwYGVyx0b32hyfXk3VMg.png?1619031242",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091655252/original/tBkR_y7sjlTVjXRxKWzjcuUIXV51LqM7ng.png?1619033616",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091655437/original/VE5aRP9yquvXTP3qb5vwI6wcrt6-2oD4Uw.png?1619033935",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091655461/original/804-z6Jgde_hn8MhLRxqW3sACPWU97spSw.png?1619033974",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091655678/original/Src67PjhJy4HwksfRVuh2DInglTW9OCwlQ.png?1619034332",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091655901/original/Ddiyc2HylYCrnkE6_oWAFvbWAuWpuKBlSg.png?1619034858",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091655905/original/Igt9tICUeztr50tg8LMyLi7fIUUX1rXlVg.png?1619034863",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091655957/original/-w_jQh8c0lx_lJ5LB7fGfXd5HIzdziDaiA.png?1619034974",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091656068/original/6nktaqzaK0SHbf4-BXlar99sVA1fGVkDfw.png?1619035115",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091656144/original/SJ_GF2lWz9gz8ZiD4l4HvbPA9aRra9DO6w.png?1619035246",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091656647/original/XlSgcFzhi09_-knMCPWnft7LMKY5GlOrxg.png?1619035999",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091660034/original/qtlqh3YRx6fi8Dse_F_2hy2i1vCkbkeYJA.png?1619043113",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091660063/original/1P7TK43EN4nhXEPSfTFFrFW2ws_5SS-_gg.png?1619043190",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091660457/original/SBwRmxuaVBiq16YiL9XxbdFxsg4bTQzIdQ.png?1619044583",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091660477/original/Osjp8PRbEDcuGO1WOHvoIMUurUN93U0YoQ.png?1619044672",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091660479/original/9pVm6Ic_k342ZRv8TK5aOrVmLvggS0BNmA.png?1619044678",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091660650/original/kRNZ5CDIzIh92Ts1cevbHX5syoF0U2Yubw.png?1619045150",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091661858/original/AelPDQgZZQofo1rdoijV4RNZsQk28wQcVQ.png?1619049151",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091661907/original/94AxTfOPN-8FCxL0Q6QebC1JBHJfg8ZjOQ.png?1619049291",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091661906/original/4yeCWnxo_Y3BbOlvTraHSkSkcczPXVff2A.png?1619049278",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091661923/original/t2hjSVYZ_cOY5dOQ8W-imH3Xd2mHu6nggw.png?1619049308",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12078034305/original/yTSKzJxZL0mwkvo5XJxTHwRuw4FBRBFkyw.png?1591112201",
+      "alt": ""
+    }
+  ],
+  "content_hash": "1c31175bc93069b412aab02e268666a1e9424033287a85dc128c91694a043601",
+  "fetched_at": "2026-10-19T01:37:38.964630+00:00"
+}

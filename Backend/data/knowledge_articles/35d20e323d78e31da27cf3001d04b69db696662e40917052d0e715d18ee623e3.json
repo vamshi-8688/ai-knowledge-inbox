@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000048091-how-to-add-confidence-boosters-to-checkout-sign-up-pages",
+  "title": "How to Add Confidence Boosters to Checkout Sign Up Pages",
+  "text": "How to Add Confidence Boosters to Checkout Sign Up Pages\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000048091\nConfidence boosters help users feel more confident about their purchase in the last few seconds when they might just regret adding their card.\nEnsuring the potential client that the website uses secure payment methods to collect from their card and reminding them about features they will get as soon as they join will help prevent the bounce rate at the checkout page and make sure more people complete the cycle of becoming a customer.\nIn this article, we provide the code and instructions in order to implement a confidence booster in the checkout pages to increase conversions.\nConfidence Booster:\nStep 1 - Add the Images\nDownload the images provided at the end of the article and add them to the image manager.\nAdditional Information:\n»\nContent » Media Manager\nStep\n2 - Create a Custom Widget\nCreate a custom widget and copy and paste the following code into it:\n<div class=\"module\" style=\"background:white;\">\n<center><img src=\"/images/secure-checkout.jpg\"></center>\n</div>\n<div class=\"module\">\n<h4>A COMMUNITY YOU CAN TRUST</h4>\n<ul style=\"list-style:none;\" class=\"nopad font-lg line-height-xl\">\n<li><i class=\"fa fa-check fa-fw text-primary\"></i>Join Thousands of Happy Users</li>\n<li><i class=\"fa fa-check fa-fw text-primary\"></i>Helpful Videos &amp; Documentation</li>\n<li><i class=\"fa fa-check fa-fw text-primary\"></i>Hassle-Free – Quick &amp; Easy Setup</li>\n<li><i class=\"fa fa-check fa-fw text-primary\"></i>Nothing to Install or Download</li>\n<li><i class=\"fa fa-check fa-fw text-primary\"></i>Top-Rated Help &amp; Support </li>\n<li><i class=\"fa fa-check fa-fw text-primary\"></i>And So Much More...</li>\n</ul>\n</div>\n<div class=\"module\">\n<h4 class=\"nomargin\">EXCEEDING EXPECTATIONS</h4>\n<div class=\"tmargin line-height-xl\">\n<img src=\"/images/testimonial.jpg\" class=\"pull-right img-thumbnail lmargin\">\n<span>\n\"Brilliant Directories far exceeded our initial expectations with so many additional tools, features and ways to generate revenue. We truly couldn't manage our business without them!\n</span>\n<p>\n</p><p>\nAllison P. - Sydney, Australia\n</p>\n</div>\n<div class=\"clearfix\"></div>\n</div>\nAdditional Information:\n»\nToolbox » Widget Manager\n- Read the section of the article titled: \"\nCreating a New Widget\n\"\nStep 3 - Add the Widget to a Sidebar\nCreate a custom sidebar and add the custom widget to the sidebar.\nAdditional Information:\n»\nToolbox » Sidebar Manager\nStep 4 - Add Sidebar to the Checkout Page\nAdd the newly created sidebar to the checkout page of the membership plan, to do this go to Finance >> Membership Plans, find the membership plan, and click edit:\nFind Sign Up Page Sidebar setting and select the new sidebar created:\nAdditional Information:\n»\nHow To Edit Checkout Pages",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12079649668/original/Hmkv5fGujtp9Scesd0FRPvLRsy5V28KKtA.png?1594131538",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12088606012/original/-JYBIgRNrGW1nAcJZC7EPgR4c4JzxZqvjw.png?1612907376",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12088606039/original/4ahtnOKSz7EjVaZBIj1fwnhdZDUuW2iPqA.png?1612907436",
+      "alt": ""
+    }
+  ],
+  "content_hash": "51fb1120ea05671b91e959d95398b210995e8f06b3a5aa0103483b55ec427207",
+  "fetched_at": "2026-10-19T01:29:45.889760+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000107265-account-dashboard-notification-settings",
+  "title": "Account Dashboard » Notification Settings",
+  "text": "Account Dashboard » Notification Settings\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000107265\nThe\nNotification Settings\npage in the Account Dashboard controls how the admin is notified about activity on the account's websites, such as new member signups, payments and leads. Notifications can be delivered through three channels: the Account Dashboard notification bell, desktop browser pop-ups, and the ManageMyDirectory.com mobile app. Each channel is turned on separately and has its own list of activity that triggers it.\nBefore Starting\nSign in to the\nAccount Dashboard\n.\nDesktop notifications\nneed the browser's permission to show notifications on that computer.\nMobile app (in-app)\nnotifications need the ManageMyDirectory.com app installed and signed in. See\nAccount Dashboard » Login Settings\n.\nHow to Open Notification Settings\nIn the Account Dashboard, click the admin name at the top right.\nSelect\nNotification Settings\n.\nNotification Settings\nWebsite notifications\n– Shows alerts in the Account Dashboard notification bell. Use the switch on the right of the channel to turn it on or off, and the arrow to expand or collapse its options. The label next to the channel name shows its current state.\nAll my websites\n– Covers every website on the account, including any website added later.\nNotify me about\n– Turns each type of activity on or off for this channel:\nNew member signups\n,\nNew payments\n,\nPlan changes\n,\nNew leads\n,\nNew reviews\n,\nForm inquiries\n,\nSupport messages\nand\nMember logins\n.\nSend a test notification\n– Sends a sample notification through the channel to confirm it works.\nDesktop notifications\n– Browser pop-ups on this computer, even when the dashboard is closed. Click\nEnable desktop notifications\nand allow notifications when the browser asks. The channel then has its own website and activity options.\nMobile app (in-app)\n– Push notifications on the ManageMyDirectory.com mobile app. It shows\nNot set up\nuntil the app is signed in on a phone; its options appear here after that.\nHow often\n– How often notifications are sent:\nReal-time (as it happens)\n,\nEvery 5 minutes\n,\nEvery 15 minutes\n,\nEvery 30 minutes\nor\nEvery hour\n.\nSave changes\n– Saves every channel. The message\nNotification settings saved.\nconfirms the change.\nNotes on the channels.\nWhen\nAll my websites\nis cleared,\nChoose websites\nopens a list of the account's websites. That selection is saved with the channel, but delivery does not yet limit notifications to the chosen websites.\nDesktop delivery of live website activity is still being finished. The desktop test notification already works.\nSaving from a browser that cannot use a channel (for example, desktop notifications not allowed in that browser, or no signed-in mobile app) leaves that channel's saved settings unchanged.\nActivity Panel\nThe bell icon at the top of the Account Dashboard opens the\nActivity\npanel, which lists recent activity from the account's websites for any channel set to\nWebsite notifications\n. The panel can be filtered by activity type and by website.\nActivity Type\nSelect which activity type to show.\nAll Activity\nSign Ups\nPlan Changes\nPayments\nLogins\nLeads\nReviews\nForms\nSupport\nSelect Website\nSelect the websites activity to be shown.\nRelated Articles\nAccount Dashboard » Update Profile\nAccount Dashboard » Login Settings",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12185979020/original/QY8SS66mgVx3pRGSKhiEpkqQZWcrGrjTCg.png?1790709153",
+      "alt": "Account Dashboard admin menu with Notification Settings highlighted"
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12185979025/original/Aa-bFFwQnH2Frmv335ltVjNDDa-1t_oU1Q.png?1790709161",
+      "alt": "Notification Settings page with each setting numbered"
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175445818/original/ZSuUybgfaacBPS8tsahNlzenpwwOQ1ZWIA.png?1772554956",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175445819/original/UoarhxLj7HGLbpOuBbTjI3RhfciTQvgPJw.png?1772554965",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175445851/original/BGcpGTtovOqh55IWXB_Q2AZCWG3SZKd8Ag.png?1772555007",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175445868/original/hEnr2_C694cvgxvwDBbwpn8XfYjvGDpxSA.png?1772555012",
+      "alt": ""
+    }
+  ],
+  "content_hash": "66cc6adbfb05311bdefc1363d510f786dd0108bbe8a8be34c055518328e69421",
+  "fetched_at": "2026-10-19T02:24:29.680789+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000054624-hiding-banner-ads-on-a-specific-static-page",
+  "title": "Hiding Banner Ads On a Specific Static Page",
+  "text": "Hiding Banner Ads On a Specific Static Page\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000054624\nIf ads have been set up on the website but need to be hidden on a specific static page for members, follow the steps below.\nNavigate to\nMy Content > Web Page Builder\n. Select the page where the ads should be hidden and click\n\"Edit\"\n:\nClick\nPage Options\nand select\nHide Banner Ad Modules\n.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12172533754/original/DivPVw-xW8tiDIQae20qKLSnoNedIoCzag.png?1767033671",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12172536483/original/p9ECU3OJsbYg3kDEg1ef0bP3xR6hm_medw.png?1767036841",
+      "alt": ""
+    }
+  ],
+  "content_hash": "b9626d7e1b4e77404d2b057da5ad0ba6386563f6dbc2b24a4cd014f9c2dc2264",
+  "fetched_at": "2026-10-19T01:32:30.938246+00:00"
+}

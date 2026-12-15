@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000099142-import-members-active-variable",
+  "title": "Import Members: \"active\" Variable",
+  "text": "Import Members: \"active\" Variable\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000099142\nIn an import file for Brilliant Directories, the variable \"\nactive\n\" decides the\nActive\nstatus of members. This controls whether the profile will not be visible on the front-end of the website and the search results.\nHere's a quick breakdown of the \"\nactive\n\" status values:\n1\n=\nInactive\n(as in they signed up for a free account but have not verified their email address)\n2\n=\nActive\n3\n=\nCancelled\n/\nAccount Closed\n4\n=\nOn Hold\n(usually the status an Admin would assign to temporarily suspend an account)\n5\n=\nPast Due\nRemember, you can always change a member's active status later from the admin dashboard.",
+  "images": [],
+  "content_hash": "d72d3f5a38a8a66c0f8477ab07aaf68f277e82a06a20e004ae068ae8364e21e2",
+  "fetched_at": "2026-10-19T02:20:36.128586+00:00"
+}

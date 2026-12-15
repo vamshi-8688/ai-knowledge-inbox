@@ -1,0 +1,41 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000056774-filter-by-star-rating",
+  "title": "Filter by Star Rating",
+  "text": "Filter by Star Rating\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000056774\nOverview\nThe Filter by Search Results add-on will allow the website visitors to perform a search of the members who have only a specific overall star rating.\nWhen a visitor performs a member search on the website, they can use this additional filter to only display members with an overall rating of, for example, 4 or more stars.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nFilter By Star Rating Add-On\nEnabling the Add-On\nIn Settings - Design Settings, click on\nGeneral\nand expand \"\nSearch\nResults\nPages\":\nEnable\nthe\nDisplay Star Rating Filter\noption:\nStar Rating Filter\nIn the search results, there’s a dropdown filter that lets users select a star rating to filter members based on their reviews rating:\nStar Filter Text Labels\nThe text for the filter can be edited through text labels:\nStar Rating\n(Best)\nStar Rating (Best)\nStar Rating (Worst)",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091953517/original/dkFHiOLXiLG78HUZMuUCpXAtqafTbciv4Q.png?1619650512",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091953553/original/bGtziBe1s-TWqPs5n2d2Wh7FwA8SWOyOiA.png?1619650622",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12157207420/original/ldUfBJPthMCZ-kuzGPh5h3oV6EKIC0hy3g.png?1739985939",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12157207505/original/7kyzkHZ9d6iGSfpFDAi5-BKGAFMIxPdzag.png?1739986013",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12157209514/original/skwSs61nJFtUZitiyim9vnvFrAK3QabGNw.png?1739988113",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12157209516/original/1eWlXTcoMlPZy3E2JIs9q2IpBhk2dtZyeQ.png?1739988124",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12157209520/original/mqhorFwcA115uKVB4c7rezV_3tTxqKbjeA.png?1739988134",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12157209523/original/OeXbuVtBUKPxFAvUMlZRN3ihxz4doOgqWQ.png?1739988139",
+      "alt": ""
+    }
+  ],
+  "content_hash": "2e5efdf5733744553dd1347d0b27ec39b653a8d8551dd95901c1977532e2939d",
+  "fetched_at": "2026-10-19T01:33:15.379323+00:00"
+}

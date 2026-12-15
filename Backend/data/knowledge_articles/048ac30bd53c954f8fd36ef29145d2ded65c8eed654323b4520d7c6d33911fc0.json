@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682653-how-to-edit-the-seo-settings-of-dynamic-search-results-pages",
+  "title": "How To Edit The SEO Settings Of  Dynamic (Search Results) Pages",
+  "text": "How To Edit The SEO Settings Of  Dynamic (Search Results) Pages\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000682653\nOverview\nDefault on-page SEO is pre-configured for all pages of the site. Advanced configuration is available for the SEO settings of dynamic pages, primarily search results pages and member profile pages, for administrators who wish to customize them further.\nCAUTION:\nThese are\ndynamic pages\n. A change made to one SEO template is reflected across every page that uses that template. For example, editing the SEO template for a top-level category affects the search results pages for all locations and combinations tied to that category, not a single page.\nIdentifying an SEO Template\nThe Admin Toolbar can be used to identify which SEO template controls a given page:\nClick\nVisit Website\nfrom the Admin Area to enable the Admin Bar.\nNavigate to the search results page in question and open the Admin Bar dropdown menu. The SEO template name and number are displayed there.\nAccessing SEO Template Settings\nThere are two ways to reach the SEO template settings.\nBack End\nNavigate to\nMy Content\n>\nSEO Templates\n.\nLocate the relevant template and click\nCustomize\nor\nEdit\n.\nFront End\nFrom the Admin Toolbar on the front end, click\nEdit SEO Template #\n.\nThe system redirects to the corresponding Admin Section. Click\nCustomize\nor\nEdit\n.\nOnce the template loads, the\nSEO Settings\ntab contains the editable fields.\nEditing SEO Meta Tags\nUpdate the\nPage Meta Title\n,\nMeta Description\n, and\nMeta Keywords\nfields as needed.\nClick\nSave SEO Template\nto apply the changes.\nNOTE:\nDefault pages already include optimized SEO information, including default SEO variables. Existing values should be reviewed before being overwritten.\nDynamic Page Types\nDynamic SEO templates correspond to different combinations of category and location. Commonly edited templates include:\nTemplate\nPath pattern\nProfile page\n%filename%\nTop-level category search results\n%profession%\nSub-level category search results\n%service_name%\n,\n%sub_category_name%\n,\n%sub_sub_category_name%\nCountry search results\n/%country_name%\nCity search results\n/%country_name%/%city_name%\nCombinations of these are also available as separate templates, for example:\nTop-level category search results in a specific country —\n/%country_name%/%profession%\nTop-level category search results in a specific city —\n/%country_name%/%city_name%/%profession%\nExample: Profile Page Title\nFor a profile page belonging to a Dentist named James Smith, with a company called Smith Dentistry, located in Pasadena, California, the default Page Title template reads:\n%City% %Profession% – %full_name% – %Company% – %Profession%\nOn the live page, this renders as:\nPasadena Dentist – James Smith – Smith Dentistry – Dentist\nEach\n%variable%\npulls data specific to the page being displayed and can be replaced with different variables or static text.\nCommon SEO Variables\nVariable\nDescription\n%country_name%\nThe name of the country associated with the page\n%city%\n/\n%city_name%\nThe name of the city associated with the page\n%profession%\nThe name of the top-level category associated with the page\n%service_name%\nThe name of the sub-level category associated with the page\n%sub_category_name%\nAlternate variable for the sub-level category; functionally equivalent to\n%service_name%\n%sub_sub_category_name%\nThe name of the sub-sub-level category associated with the page\n%full_name%\nThe full name of the member associated with the page\n%company%\nThe name of the member's company associated with the page\n%location%\nThe city and state associated with the listing\n%trade%\nThe Trade variable entered under\nWebsite\n>\nWebsite Settings\n>\nVariables\n%industry%\nThe Industry variable entered under\nWebsite\n>\nWebsite Settings\n>\nVariables\nFormatting Variables\nPluralizing:\nSurround the variable with double percent signs —\n%%profession%%\ndisplays \"Dentists\" instead of \"Dentist.\"\nCapitalizing:\nCapitalize the first letter of the variable name —\n%Profession%\ndisplays \"Dentist\" instead of \"dentist.\"\nRelated Reading\nAdditional detail on available variables is covered in the \"\nUnderstanding SEO Variables\n\" article.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184628414/original/Cy9w0lJQzT7e0Ds7us86RkUzUwytNHmzog.jpeg?1788422143",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184628458/original/dx4c-1teH_qVMIpZkdfYNEnm4tzbDlW-Yw.jpeg?1788422208",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184628462/original/EcFKnIjLxn1Uglvs-HtvQAbf51cEwSXYjg.jpeg?1788422221",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184628473/original/1UVcThk8fSpOBmDuwsENd4rxqzaigCVJ8w.jpeg?1788422238",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184628501/original/6x6E_iKJmip8rhoGC59Ltb0_PQFvMnI6yw.png?1788422289",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184628515/original/nj4eXUcpoQLj0-XAv4mgNzKUEHHyMF6pAw.jpeg?1788422328",
+      "alt": ""
+    }
+  ],
+  "content_hash": "38781a9c84fa67d1e048b663449bbb07871ddda8f86b805600c8ce3ab1cde30a",
+  "fetched_at": "2026-10-19T01:18:58.361924+00:00"
+}

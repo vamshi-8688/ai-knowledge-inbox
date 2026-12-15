@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000067987-lead-price-by-category",
+  "title": "Lead Price by Category",
+  "text": "Lead Price by Category\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000067987\nOverview\nThe Lead Price by Category add-on allows further customization to the lead pricing scheme by specifying lead prices based on member categories in addition to membership level. Keep in mind that assigning a lead price per category will override the lead price in the Membership Plans.\nHaving the ability to set the optimal lead price for the members based on the category they are in will allow for an increase in the website’s total revenue potential.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nLead Price By Category Add-On\nEnabling the Add-On\n1. Go to Members - Member Categories.\n2. Search for the categories that the admin wish to set a price to and add the amount:\n3. Click Save Changes.\nFor more information about how a member would purchase a lead, please refer to this article:\nPurchasing Leads",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12092057340/original/g2QtMXVATm-XjyQ7vb0VExXP7k4h1HHosQ.png?1619839088",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12092057349/original/JhXr4QaY3tzUVtw-KvgoSIQS9xumi90mtQ.png?1619839118",
+      "alt": ""
+    }
+  ],
+  "content_hash": "b3e4678f3f7f3801a9efd322c864f9f8a6fffca40e2b988d0e9aeb43f6067cae",
+  "fetched_at": "2026-10-19T01:36:40.667239+00:00"
+}

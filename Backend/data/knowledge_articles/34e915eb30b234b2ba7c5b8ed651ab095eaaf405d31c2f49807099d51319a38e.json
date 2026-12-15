@@ -1,0 +1,37 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000059947-how-to-search-for-verified-members-in-the-database",
+  "title": "How To Search For Verified Members In The Database",
+  "text": "How To Search For Verified Members In The Database\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000059947\nVerified members can be identified directly within the website's database using the\nis_verified\nfield.\nViewing the Verification Status\nTo see whether members have been verified, open\nQuick Edit\nfor any Member:\nSearching for Verified Members\nTo search for verified members directly in the database, go to:\nDeveloper Hub → MySQL Database\nClick on the database that ends with wording \"\ndirectory\n\":\nOpen the\nusers\ntable.\nClick on\nSQL\n:\nPaste the specified SQL code and click\nGo\n:\nThis is the SQL code needed to run:\nSELECT * FROM `users_data` WHERE verified > 0;\nWhich will display members that are verified on your site:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181111269/original/XBZfYeKuBbFrusExh0HIS4zEXANHtq_Jjg.png?1782514245",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181111275/original/iLYZScgTjkc6WgrBWuCOX5Lw906TJl8oiA.png?1782514290",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12054483633/original/Qo-tp4PE72tVAqJVKA0caSFGscMCyujUwA.png?1564496078",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12054483678/original/bMdCWNPY-q-jtwXsVG6l12ERKc0zjVWQTg.png?1564496102",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12054483707/original/ZRD4t_G-fPAE22aQh27adsQ1T9nW6ZhBxQ.png?1564496123",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12054483719/original/86eTBlUjivvZmCfsRAH1tRQHZgwFkEtRuQ.png?1564496142",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12054483778/original/NdEMDeHq3h-WF4ps7SF5qstTrp5AluTLBA.png?1564496199",
+      "alt": ""
+    }
+  ],
+  "content_hash": "622669b5eee3bd1ca0d28bdfb6dcef083a27f1fea8c17b6a04ed057ff044a0ec",
+  "fetched_at": "2026-10-19T01:34:34.969241+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000013013",
+  "title": "MYSQL Database | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nSection: Developer Hub\nMYSQL Database\nIMPORTANT NOTE: Developer documentation is provided as a guide for advanced developers wanting to customize their BD website beyond the available default settings. Please keep in mind, although the Brilliant Directories support team is trained to assist with general questions related to default settings, if you need assistance with advanced developer coding, please contact a professional web developer. Here is a link to find knowledgeable developers: https://marketplace.brilliantdirectories.com/search_results\nHow the users_meta Table Works\nThe users_meta table stores custom data associated with other database tables. It allows Brilliant Directories to save custom form fields, stored variables,...\nMember Tables and Relations\nThe Brilliant Directories database stores member information across multiple related tables. Each table is responsible for a specific type of data, allowing...\nDatabase Administration\nThe MySQL Database Manager allows direct access to the website database for querying, updating, and deleting records.   Important  Changes made directly to ...\nAssigning Specific Sub-Level Categories To All Members Via An SQL Command\nThis article demonstrates how to assign a specific sub-level category to every member in the database using a SQL query. This approach is useful when multip...\nUnderstanding Member Category Relationships in MySQL\nBrilliant Directories stores member categories and subcategories across multiple database tables. Understanding how these tables relate to one another is he...\nHow to Access MySQL Database\nHow to Access the MySQL Database  This article explains how to access the MySQL database through the Developer Hub and identifies the primary table used to ...\nDescription of each data table under _directory database\nIn this article, we will be sharing a short description of each of the data tables under _directory database.     301_redirects     301 Redirects found on t...",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "fffb84e5fc49c375dd9f3d8ec6086a7518aa27a9e12330699be44df3defed86c",
+  "fetched_at": "2026-10-19T01:14:24.121178+00:00"
+}

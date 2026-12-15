@@ -1,0 +1,25 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000059296-how-to-embed-a-form-on-a-web-page",
+  "title": "How To Embed a Form on a Web Page",
+  "text": "How To Embed a Form on a Web Page\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000059296\nTo embed any form on a web page, copy and paste the form's shortcode.\nThe shortcode uses the form's system name to call it, in this format:\n[form=System Name]\nFor example, the\nWebsite - Contact Us\nform has the system name\ncontact_form\n, so its shortcode is:\n[form=contact_form]\nA form's system name can be found in the Form Manager (and identified on the front end using the Admin Bar). The screenshot below shows where the system name appears:\nWith the shortcode copied, follow these steps:\n1.\nNavigate to\nMy\nContent >>\nWeb Page Builder\n, as used in related articles and click \"\nNew Web Page\n\", or click \"\nEdit\n\" on an existing page:\n2.\nPaste the copied shortcode into the text editor, add a unique URL, and save the changes:\nThe form will start displaying right away:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180458082/original/Z-fIyxbORAzEBvPKuggbTsrEMbyMe6eqjw.png?1781546754",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180458319/original/Bm4NFVnoMwY9C1LdtIsW7fOGq4cnRxxHKw.png?1781546976",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180458504/original/HDALS0Tse2c0cAXNGsnp90f0abeEbQg-9w.png?1781547039",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180458605/original/AibIE2BIl-WLKJjq5vSgQZL-pZRHhU18_g.png?1781547082",
+      "alt": ""
+    }
+  ],
+  "content_hash": "9443ed3fed25c249029b7edbb71702ade1db54559f48c9bc7ad3f5c47581f5f5",
+  "fetched_at": "2026-10-19T01:34:19.818658+00:00"
+}

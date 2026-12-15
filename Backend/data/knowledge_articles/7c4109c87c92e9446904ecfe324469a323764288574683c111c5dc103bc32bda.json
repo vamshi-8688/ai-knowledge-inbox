@@ -1,0 +1,25 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000068966-common-mistakes-with-google-and-facebook-login",
+  "title": "Common Mistakes with Google and Facebook Login",
+  "text": "Common Mistakes with Google and Facebook Login\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000068966\nGoogle and Facebook Login can create a new membership or sign in to an existing member profile. Each provider must be linked to that profile before it can be used to sign in. A matching email address alone does not link a Google or Facebook account.\nBefore Troubleshooting\nThe relevant social login add-on must be activated and enabled for the membership plan. See\nUsing Google Login\nand\nUsing Facebook Login\nfor setup and member dashboard instructions.\nSignup and Login Have Different Purposes\nSignup:\nCreates a new membership with the selected social account.\nLogin:\nOpens the member profile already linked to the selected social account.\nSync:\nLinks a social account from an existing member dashboard after the member has signed in.\nAn existing member should sign in or recover access to the existing membership before syncing another provider. Repeating signup is not a password recovery method.\nGoogle Signup Followed by Facebook Login, or the Reverse\nSigning up with Google does not automatically link Facebook. Signing up with Facebook does not automatically link Google. This remains true when the same email address is used with both providers.\nSign in with the provider already linked to the membership, or use the membership email address and password.\nOpen the member dashboard.\nSync the other social account.\nAfter syncing, either linked provider can be used to access the same member profile.\nAccount No Longer Linked\nIf the selected social account is not linked to a member profile, the login message provides a password recovery link. Google displays\nGoogle Account No Longer Linked\n; Facebook displays\nFacebook account no longer linked\n. The message does not by itself confirm whether a membership exists for the email address.\nOpen the password recovery link in the message.\nEnter or confirm the email address used for the existing membership.\nSubmit the password reset request.\nFor an existing account, use the instructions in the reset email to set a password.\nSign in with the membership email address and password.\nSync the desired Google or Facebook account from the member dashboard.\nThe linked social account can then be used to sign in again. If the member cannot access the membership email address, contact the directory administrator for assistance.\nSet a Password First\nBefore removing a Google or Facebook connection, the member account must have a password. If it does not, selecting Unsync displays\nSet a Password First\nand keeps the social account linked.\nOpen the password link in the message. The member is logged out and taken to password recovery with the member email address filled in.\nSubmit the password reset request.\nSet a password using the emailed link.\nSign in with the membership email address and new password.\nReturn to the member dashboard and select Unsync for the desired provider.\nThe member can continue signing in with the membership email address and password after the social connection is removed.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12185238317/original/RNTyalRlHv-BUVVrs4v9ArSPAzs1f2N68Q.png?1789496482",
+      "alt": "Google account not linked message with password recovery link"
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12185238333/original/SwtRWa2sGgRncNQe41i9iRdo3MJ0Ag3zNA.png?1789496509",
+      "alt": "Facebook account not linked message with password recovery link"
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12185238332/original/oDIsGA5A0ft6r78qX3WvigncBkW3EjhHTA.png?1789496509",
+      "alt": "Google message requiring a password before unsyncing"
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12185238334/original/h_NkL0PJAaZImIDmSD2g24C6QtW_My57gA.png?1789496510",
+      "alt": "Facebook message requiring a password before unsyncing"
+    }
+  ],
+  "content_hash": "17c16c7a195e43646822f5a542be4493226701adf261be1ac488be4eeed52361",
+  "fetched_at": "2026-10-19T01:36:58.598555+00:00"
+}

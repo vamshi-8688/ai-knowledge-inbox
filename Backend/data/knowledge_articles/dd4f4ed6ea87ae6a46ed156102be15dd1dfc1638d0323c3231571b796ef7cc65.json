@@ -1,0 +1,25 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000108535-alternate-header-logo-url",
+  "title": "Alternate Header Logo URL",
+  "text": "Alternate Header Logo URL\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000108535\nThe\nAlternate Header Logo URL\nsetting allows the header logo to link to a custom destination instead of the default homepage URL (\n/home\n).\nBy default, clicking the website logo redirects visitors to the website homepage. This setting can be used to replace that behavior by entering a full URL (for example,\nhttps://example.com\n), allowing the logo to redirect to a different internal page or an external website.\nThis option can be useful when a website requires visitors to be redirected to a page other than the homepage after clicking the main logo.\nFor example, the logo can be configured to open a landing page, a directory search page, a promotional page, or even an external website.\nThis provides additional flexibility in controlling website navigation and directing visitors to the most relevant destination.\nHow to Access It\nTo access this setting, navigate to\nSettings > Design Settings\nand search for\nAlternate Header Logo URL:\nHow to Configure It\nEnter a full URL (for example,\nhttps://example.com\n) in the\nAlternate Header Logo URL\nfield to define the destination that opens when visitors click the website logo.\nFor example, to redirect visitors to the search results page when clicking the website logo, enter:\nhttps://yoursite\n.com\n/search_results\nTo keep the default behavior and continue redirecting visitors to the homepage (\n/home\n), leave the field blank:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181797607/original/cTEdvCKMR7S0QQ4jVPiurS3Tz58xHUJnag.png?1783638801",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12179205848/original/y6Dx1idnxnzDHaaOyfvT5SP0JWFhXbVvzg.png?1779369504",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12179206287/original/kEMT5kTIse_9F_j68QxCmwRYI-ko14PTZA.png?1779369845",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12179205927/original/fdSGyvFgYy_Mz3IoOAooYohd7HVDjIpS9Q.png?1779369560",
+      "alt": ""
+    }
+  ],
+  "content_hash": "13f2278abe0a329545d6a45b2666bdecb726c5528c32c52f9f8d9369f09574de",
+  "fetched_at": "2026-10-19T02:26:40.704959+00:00"
+}

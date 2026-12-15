@@ -1,0 +1,57 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000003210-unsubscribing-from-the-newsletter",
+  "title": "Unsubscribing from the Newsletter",
+  "text": "Unsubscribing from the Newsletter\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000003210\nEvery email sent through the Brilliant Directories platform must include a link that allows recipients to opt out of the website's mailing list. When this link is clicked, the email recipient will be directed to the website with the \"/unsubscribe\" extension appended to the URL.\nFor instance, find this link at\nhttp://www.demobootstrap.com/unsubscribe\n.\nThe email recipient will be automatically placed in the \"unsubscribed\" list to cease receiving emails from the website.\nImportant Note\nA parameter is added to the hashed version of the email address it was sent to. When the user clicks on the link\nand enters the email address into the unsubscribe form, it will only process the request if the parameter is in the URL of the page it is submitted from and matches the email address submitted in the unsubscribe form.\nUnsubscribe List\nEach email that is added to the unsubscribe list will show in the View Contacts:\nGo to\nEmails\nClick on\nView Contacts\nSelect\nView Unsubscribed List\nfrom the \"\nContact List Actions\n\" dropdown\nSort Order Filters\nIt is possible to sort unsubscribes by using the Sort Order Filter, the options are:\nOrder by Newest First\nOrder by Oldest First\nExport Unsubscribe Contacts\nTo export Unsubscribe contacts, hover over the Unsubscribe Actions and select \"Export Unsubscribers.\"\nImportant Note\nThis functionality is part of the Export Member Data add-on:\nExport Member Data\nManually Unsubscribe Emails\nTo manually add an email address to the Unsubscribe List, select\nAdd to Unsubscribe List +\nInsert the email address into the\nValid Email Address\nfield, then proceed by clicking on the \"\nAdd Email Addresses\n\" button.\nPlease note:\nThis will not remove the email from the mailing list. If someone that is tagged as a silver member, they will still show on the silver member email list. By being added to the unsubscribe list, the newly unsubscribed member will be skipped at the time the email campaign gets sent out.\nResubscribe Members\nIf a user has previously unsubscribed but later wants to start receiving website updates again, follow these steps:\nGo to\nEmails\nClick on\nView Contacts\nSelect\nView Unsubscribed List\nfrom the \"\nContact List Actions\n\" dropdown\nThen\nDelete\nthe email\nThis will remove them from the unsubscribe list, allowing them to receive emails again if they're included in any active mailing lists.\nEdit the Unsubscribed Webpage\nTo make changes to the Unsubscribed Webpage,\nto My Content >> Webpage Builder >> Unsubscribed Page:\n>>\nEverything About Froala WYSIWYG Text Editor\nIf the page is not available, navigate to the\nDashboard\nand look for the\nINSTALL NEW UPDATES\nmodule.\nClick on \"\nCheck For Updates\n\" and locate the\nEmail Unsubscribe Page Installer\nand click the \"\nInstall\n\" button:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180355575/original/6cgpZc1sXFxZGdd1BXWqTn4L4KQMhqbeUQ.png?1781304196",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180355785/original/urXbnRfMLKX1F8nV6iGqejw5L6jtfmnO3w.png?1781304846",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180357038/original/vEob3WzN7E6DmfRWWgEh5vBlVW1t0EAEng.png?1781308730",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180357051/original/0nYOAGeMYYIvcsGapa57lw38R7n9BdBnSA.png?1781308767",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12131496231/original/_6VXYDELT3dE0g7HgygDZkV2Z3D70stILg.png?1695073747",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12130674711/original/Tmt9CqLPGxsO09xjNOC81xt_JiVksmV7FQ.png?1693499656",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12130674735/original/scIPtIFs6oRZsYP3Bcs1LnrCcCoidz-QOQ.png?1693499681",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093128687/original/ZUuPbE6nCkLYWVUNMPjRln_71o-Iqwn_RQ.png?1621959819",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180357257/original/hNjm0WfEWfwXXkErjTbX0h7k9uuBraT7dg.png?1781309300",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12164341570/original/QRpwL3FjY-azgqn2m9qq0MWBjfn03gh7Bw.png?1752597001",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132073727/original/RSWMKbIKe0usOWyAVyTAC9ApMcTSIXea6Q.png?1696036892",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132163151/original/JxDAZvmjMMO1ixjIpmVD4kIMjuxJ_-5hhg.png?1696282425",
+      "alt": ""
+    }
+  ],
+  "content_hash": "acccd961846ea6aa9a7074d819dd5de0ae9ce03a2de522867c01ea2df3ce64f7",
+  "fetched_at": "2026-10-19T01:20:25.820220+00:00"
+}

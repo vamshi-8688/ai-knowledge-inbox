@@ -1,0 +1,121 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000050864-how-to-post-images-on-wysiwyg-editors",
+  "title": "How to Post Images On WYSIWYG Editors",
+  "text": "How to Post Images On WYSIWYG Editors\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000050864\nWhat is WYSIWYG Editor?\nWYSIWYG is an acronym for \"what you see is what you get\". The WYSIWYG Editor enables rich text editing capabilities for post types, about me sections, creating emails and even landing pages.\nFor more information regarding WYSIWYG Editors, please visit the master article shared down below.\nEverything About WYSIWYG Editors\nBefore starting, first add images to the Media Manager by following one of the two methods below:\nMethod 1: Upload Images\nNavigate to My Content →\nMedia Manager\n→ Click on “\nUpload Image\n”\nIn this section, there are two options to upload an image.\nClick to Upload / Drag the Files to Upload\nMethod 2: Download Photos by Pexels\nNavigate to My Content →\nMedia Manager\n→ Click on “\nPhotos by Pexels\n”\nSearch by\nKeyword\nusing the designated field:\nSelect the preferred orientation and image size here, then click \"Search Photos\":\nSelect the size for download and click the download button:\nClick on\nBack\nto return to the\nMedia Manager\nagain, right-click on the preferred image, and click “\nCopy Image URL\n”\nThe images\nFULL URL path\nshould look like this:\nhttp://YOURDOMAIN/images/background-pricing1-(1).jpg\nThe URL path that will be used to post on WYSIWYG Editor looks like this:\n/images/background-pricing1-(1).jpg\nNow that the images have been uploaded and the URL path has been copied it's possible to insert these images on preferred WYSIWYG Editors.\nFor this instance, an example Blog Article will be presented.\nAdding Images on WYSIWYG Editors\n1) Adding Images on Blog Articles\nLogin as preferred member who is also allowed to post “\nBlog Articles\n”\nOn the Member's Dashboard, navigate to\nBlog Articles\n→\nAdd Blog Articles\nOn the “\nArticle Content\n” section, click on “\nCode View\n”\nOn a new line, paste the code specified down below:\n<img src=\"\nPASTE YOUR URL PATH\n\" >\nThe image will be rendered on the fly.\nIMPORTANT NOTE #1\n: In this example, the URL path is “/images/test.jpg”\nIMPORTANT NOTE #2:\nIn this example, the full code with the URL path is:\n<img src=\"/images/test.jpg\" >\n2) Adding Images on Static Pages\nNavigate to\nMy\nContent\n-->\nWeb Page Builder\n--> Click on \"\nNew Web Page\n\"\nOn WYSIWYG Editor, click on \"Insert Image\".\nThere are 4 available options:\n1. Drag and Drop the image:\n2. Paste the\nFULL URL path\nand click \"\nInsert\n\"\n3. Click \"\nBrowse\n\" to choose the image manually from the Media Manager\n4. Click \"\nPexels\n\" to open up the following Image Search Menu:\nAdditional Image Options\nAlignment\nAlign Image \"left\", \"Centered\" or \"right\":\nImage Caption\nAdd a description or caption to the image:\nInsert Link\nTurn the image into a clickable link.\nAdd Alternative Text\nAdd Alt Text for SEO purposes:\nChange Image Size\nSpecify the height and width of the image:\nStyle\nChoose different styles, including the ability to hide the image on mobile:\nThis is an example of how a\n\"Circle\"\nstyled image looks like:\nRemove\nClick to delete the image:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133318784/original/lsg3MddkOe3_ARXdKg8RT_Xkx-TZ2yV6GA.png?1698279511",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134440960/original/bttukTtMVZ8Xa0jtKRrb-c4zKvdMRlbldw.png?1699994926",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133318817/original/rQA0H8VY31-Rf2zw1IOd_BNtcX_Nq_TmCg.png?1698279696",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133318809/original/ahUT90N3RwPAEBK6i6C9v118OR5n57IA9w.png?1698279657",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133318847/original/8mngo9qsDE8jDqHzhTh1ashAv3HGsk4B3g.png?1698279820",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133318883/original/5bA80mKEJjGDS1-7132Th3vuYu96SiTQug.jpg?1698279929",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134441047/original/SFlDmu7y9NrbRPB2xDcuW4b2JqAbQQT9iw.png?1699995050",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089661722/original/K88vFj301xXwXl-rUOQY9OhXqZ7t-Gqupg.png?1615050725",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089661758/original/ua4HIM_dbM3C_3QOReO1-CrIDpZT-r0LSA.png?1615050828",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089661798/original/BAn8jgyuNVVG17MFVCfHVwaxyWnQIOpLHg.png?1615050936",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134441082/original/52z2Wnz18_ZjMMJzhrPKZGb5DfGxplDQ7A.png?1699995115",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133555944/original/Yg82jKKGs-W5DFDHqdqWQkXH0cizsYUfOg.png?1698759539",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133556045/original/PCeGBidZBA4i-6q0P-39oYS5XmBUvU-iUQ.png?1698759634",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133556506/original/NwTh3n7tDAuFzeihh2yLaToHtbsItO5Now.jpg?1698760031",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133556529/original/ZQKTCSa0XyqHZLy3AhgD3JztwPIdiWu-Pw.jpg?1698760055",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133556575/original/h1kx0hfksM_cKbYEQoSC9QwtkM6dWW6SFw.jpg?1698760093",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089662000/original/4fTUP-fI8h07iSg9ZUgZzXXUzzPrHcwTjg.png?1615051921",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133556177/original/rsKVXvZP66ePgWFwuYxs_LwOqv_ke7XZ7A.png?1698759777",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133556371/original/ih09dvoHb7MbNLJ1lwOr2syFuiqAXVrAzA.jpg?1698759946",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089662046/original/NGPz0mc_iOJ3FO-lFmwdi0qGCdCtPQdGPA.png?1615052217",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089662057/original/JO-IlYvCgfafrCJnjP7YsBJ9xeLY-g78DQ.png?1615052324",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089662063/original/8SpMSV26C2-Ooa8bMPWhOLe_vBZJtxSa9A.png?1615052390",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089662083/original/gz43ul5tVpXfyhHhbOGEIo0h7mDOLaxzug.png?1615052465",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089662103/original/yFNs6XvCu8pgLS3mgKsJH-9I_VXYIarUug.png?1615052554",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089662106/original/yAt2ibR_QqAfL0lzsI5bn_gOXIzlacnYvQ.png?1615052574",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090670821/original/vHmv0IvRFRyDEry1t6kmQB2KLhdvdMJRQQ.png?1617110833",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089662118/original/irv4ziHyJfRJjZM5iggaxDslf2dQ8-i5ow.png?1615052667",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090670666/original/jjNKpPwmwEcxETbMpAILcpFuS5TIbjnVaw.png?1617110714",
+      "alt": ""
+    }
+  ],
+  "content_hash": "98680648e9405feb738660547da88aca94d399bbe0099fe21725b15923db3a82",
+  "fetched_at": "2026-10-19T01:31:07.755872+00:00"
+}

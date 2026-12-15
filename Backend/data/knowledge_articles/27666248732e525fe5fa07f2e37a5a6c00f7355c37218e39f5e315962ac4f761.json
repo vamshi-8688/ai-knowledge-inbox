@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000030685-06-02-17-software-updates",
+  "title": "06/02/17 - Software Updates",
+  "text": "06/02/17 - Software Updates\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000030685\nWe made updates to several Default Widgets this week. If you have customized any of these widgets and would like to update your customized widget, you can find the latest code in the corresponding Default Widget. Please remember that if you have a custom version of any of these widgets, our latest updates have not been pushed to your website.\nUpdates:\nWe improved the functions and widgets that involved the Upload Files functionality, this update will impact the follwing section of the Software:\nProfile and Logo Photo Section.\nPost Feature and Photo Album feature photo upload.\nCurriculum Vitae / Brochure upload.\nFroala Image Upload.\nWidgets Involved:\nBootstrap Theme - Account - Photo Albums Upload Form\nBootstrap Theme - Account - Profile Image Upload\nBootstrap Theme - Form - Froala Editor Actions",
+  "images": [],
+  "content_hash": "d7522cb7339897222aff6fc977acffe1f4739ed400043705a955cb289a091eab",
+  "fetched_at": "2026-10-19T01:23:56.050943+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000010258-setting-up-verifone-as-your-payment-gateway",
+  "title": "Setting Up Verifone As Your Payment Gateway",
+  "text": "Setting Up Verifone As Your Payment Gateway\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000010258\nFor the best results Stripe is the\nrecommended payment gateway\n.\nHowever, for those who would like to setup 2checkout as their payment gateway, follow the steps below after\nentering payment gateway credentials\n.\nSetup The Instant Notification Settings\nAfter logging in to the account, click on the 'Instant Notification' Setting icon on the top navigation:\nIn the Global Settings field, enter the following URL, replacing \"\nwww.domain.com\n\" with the domain of the website:\nhttp://\nwww.domain.com\n/checkout/notifications/2checkout\nFor example, if the domain of the website is\nwww.marys-website.com\nthen the following URL must be entered into this field:\nhttp://\nwww.marys-website.com\n/checkout/notifications/2checkout\nClick on  \"Apply\"  and  \"Save Settings\" button:\nSetup The Checkout Options\nClick  the \"Account\" button in the top navigation area and then the \"Site Management\" button below:\nFill out all of the options on this page with the information relevant to the website.\nIn the \"Direct Return\" section of the options, select \"Header Redirect\":\nClick on the \"Save Changes\" button in the bottom-right portion of the screen to save these settings.\nAfter completing this, the 2Checkout account should be all setup to accept payments through Brilliant Directories websites.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12009083297/original/blob1472668766587.png?1472668766",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12005754973/original/blob1464723533146.png?1464723529",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12005754941/original/blob1464723501964.png?1464723498",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12009083334/original/blob1472668839706.png?1472668840",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12005761090/original/blob1464736750676.png?1464736747",
+      "alt": ""
+    }
+  ],
+  "content_hash": "fbf62691784cba2e912d4c1a25a739294c2e432f1452b6c01ad560541fade027",
+  "fetched_at": "2026-10-19T01:21:38.899465+00:00"
+}

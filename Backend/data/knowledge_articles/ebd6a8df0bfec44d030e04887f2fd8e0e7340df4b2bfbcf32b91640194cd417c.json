@@ -1,0 +1,49 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000036422-how-to-select-categories-as-a-member",
+  "title": "How To Select Categories as a Member",
+  "text": "How To Select Categories as a Member\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000036422\nIn this article, we will cover how to select categories as a member and how to enable sub category selection for the members inside the admin.\nThe form category sort order is based on the selection in the \"Default Category Sort Order\" setting:\nDefault Category Sort Order\nImportant\nThe Top Category is selected in the Contact Details form.\nThe Sub Categories and Sub-Sub Categories are selected in the Listing Details (Additional Details) form.\nA different approach can be found here:\nHow To Select Categories As A Member In One Member Form\n.\nLogin as a Member\nLog in using the member credentials or log in as a member in the Admin Dashboard:\nLogin As Member\nOnce logged in as a member, click on the Contact Details Form:\nThere is going to be a form field called\nTop Category,\nor\nBest Describes You.\nNow\n,\nselect the one that suits the member's business:\nScroll down the form and click on\nSave & Continue.\nThis will redirect to the Profile Photo tab automatically\n.\nFrom there, click on the\nListing Details (Additional Details)\ntab\n:\nMembers can select multiple sub-categories that they Specializes in:\nMembers can \"Search by Keyword\" if there are a lot of categories on this form.\nOnce the Sub or Sub-sub category has been selected, it will appear as a tag below the \"\nYou Are Listed..\n\" message:\nClicking on the \"X\" on these tags will also deselect the category from the selected options:\nScroll down and click on\nSave & Continue.\nThe specialties will appear inside their own tab on the profile page:\nNote: The Specialties tab must be enabled for the specific Membership Plan to appear on live profiles.\nThis setting is located under\nFinance » Membership Plans » Edit » Profile Page » Show \"Specialties\" Tab\n.\nThe \"\nSpecialty/Specialties\n\" wording is a text label that can be changed:\nEnabling Category Selection for Members\nTo enable sub-category selection, navigate to\nFinance » Membership Plans » Edit\nand configure the settings within the following distinct tabs:\nSearch Visibility Tab:\nLocate\nMax.\nSub-Level Categories Member Can Select\nto define selection limits (enter 'all' or 'unlimited' if preferred).\nValue Option '\nall\n': Automatically assigns the member to every single available sub-category on the website without requiring manual selection.\nValue Option '\nunlimited\n': Empowers the member to manually select an unrestricted number of sub-categories from their dashboard.\nPost Publishing Tab:\nLocate the\nMember Specialties\ncheckbox and toggle to\nACTIVATE\nto allow category selections inside the member dashboard.\nChoose Which Categories Display on Member Profiles\nBy default sub and sub-sub categories will display on member's profiles, once these have been selected by the member in the Additional Details form. There is a setting that can narrow down which subs and sub-sub categories appear on the profile.\n»\nChoose Which Types of Sub & Sub-Sub Categories Display on Member Profiles",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12171253050/original/G9up415cVwBLsPhX0WGdaIkFUAuuQWo4wA.png?1764553766",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12160404977/original/UAiIDITvClbvSUmg7O_jVJsjTaaY8fACIg.png?1745547991",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12160404984/original/FWJQ648dLaeX36X8hXxsB3-fsIBV5n_CZw.png?1745548027",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12160404989/original/Bp52F4UCqletRkDpSnryymO8QSNEy_FM-Q.png?1745548062",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12082973733/original/M7570KxPjOICLSBhQa5xoa6X3r1eaSL-ZA.png?1601345017",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12160421304/original/h5ZfNUEk4QL32622fllAeerJOy9szroR9Q.png?1745583881",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180115861/original/Z2zbJpvs-HBr8LaUKpQubtFCZN15ZtL8Ig.png?1781006384",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12143522312/original/A_tlXpFtcIYvgMvBsAGz2-ZaZrYkjTjCMQ.png?1716212272",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12143553012/original/BTLNe0MIIM04scG16z04k-qB3OZVn_SX9w.png?1716238487",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12143553026/original/nQDdfYmkjhdT_Ogw-kkAoA6jnSNwCf4cGA.png?1716238497",
+      "alt": ""
+    }
+  ],
+  "content_hash": "220216c2c3e183d065698f1a77d2db57c5d49c5c96eaf83515f243b8b698cad4",
+  "fetched_at": "2026-10-19T01:25:48.373655+00:00"
+}

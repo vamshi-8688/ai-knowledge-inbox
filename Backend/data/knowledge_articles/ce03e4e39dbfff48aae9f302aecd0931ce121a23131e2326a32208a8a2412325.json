@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000058393-how-to-activate-sales-representative-tracking",
+  "title": "How to Activate Sales Representative Tracking",
+  "text": "How to Activate Sales Representative Tracking\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000058393\nWithin the BD platform, it is possible to activate Sales Representative Tracking for members.\nTo activate this feature, navigate to Settings >> Advanced Settings and search for:\nEnable Sales Rep Field In Edit Members Form\nSystem Variable:\nenable_sales_rep_field\nWhen activated, a new search field called\nChoose\nSales Rep Name\nwill be available under\nMy\nMembers >\n>\nSearch Members:\nAlso, a new filter will be added in the\nFinance >> Transaction History\nsection:\nAssign a Sales Rep for each member by clicking on the\nQuick Edit\noption:\nAnd assign a Sales Rep directly under the\nSales Representative\nfield:\nThis system name for the sales rep value is\nref_code\nNow this information added will display as a dropdown option:\nImportant Note:\nThis field will be available as a column when\nExporting Member Results\nas well.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12164647160/original/eDR6uyUSFpkmA9V6kGzD7JBX2DWzqWdovw.png?1753160933",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094777744/original/jBBv010n6JK7ovNTIkgKsTyDDzkIyy6tVA.png?1624973520",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124676126/original/_fUrtJuffFElZC0elMVZz_P7chkYcLwDBA.png?1682614478",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094777816/original/Ly_Gm7ScBnOsuNCeM_Q5n51RbxbQx5obDA.png?1624973573",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094777874/original/u9X7TLVmsS-fur35LWPJxOxYkJIUX0_aDg.png?1624973625",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094777979/original/gGwXOnpQbAl6ppMUoWgU9zFm380D3rrCBg.png?1624973698",
+      "alt": ""
+    }
+  ],
+  "content_hash": "6c3f4aa7acfc1fbdcaa7d9c46e8bc382a37e05c385b1935c603a685ab8f95e3b",
+  "fetched_at": "2026-10-19T01:33:57.798241+00:00"
+}

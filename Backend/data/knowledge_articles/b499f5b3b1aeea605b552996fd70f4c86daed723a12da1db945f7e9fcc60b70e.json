@@ -1,0 +1,25 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000091597-showing-related-members-by-category-and-location",
+  "title": "Showing Related Members by Category and Location",
+  "text": "Showing Related Members by Category and Location\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000091597\nOverview\nThe\nBootstrap Theme - Module - Member Related Searches\nwidget displays related\nmember results in the sidebar of Member\nProfile Pages. It surfaces other\nmembers who share the same category or\nlocation as the profile being viewed,\ngiving site visitors a built-in way to\ndiscover additional listings.\n⚠ REQUIRED SETUP — Geocoding Required:\nThis widget will not function correctly unless all members have been geocoded. Members without geocoded coordinates will not appear in the widget's location-based results.\nReference:\nHow To Geocode Members — Sync Members with Google Maps\nHow to Add the Widget\nTo add the widget to the Member Profile Page sidebar:\nNavigate to\nToolbox » Sidebar Manager\nin the admin dashboard.\nSelect the\nMember Profile Page\nsidebar.\nLocate the\nBootstrap Theme - Module - Member Related Searches\nwidget in the available widgets list.\nDrag and drop the widget into the desired position in the sidebar order.\nSave the sidebar configuration.\nReference:\nToolbox » Sidebar Manager\nHow Related Members Are Determined\nThe widget determines which members to display based on the following logic:\nBoth the\ncategory\nand\nlocation\nof the profile being viewed are checked simultaneously.\nMembers who match either the category or the location of the current profile are returned as related results.\nLinks to the corresponding category and location search result pages are generated automatically alongside each result.\nAll categories assigned to the member are used — there is no limit on the number of categories checked.\nA maximum of\n10 related member results\nare displayed. Visitors can scroll within the widget to view all results.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12119750916/original/mpDybEcgjASZou0U632yDy5lzfWAwxVU6g.png?1673501752",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12119750431/original/1XGpnU0ckVvilgG31FynX2wOSRC6mUUjIw.png?1673500864",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12119750480/original/ALjlHAaCtRmBE5-NS60HZy5bFtLilq0XGA.png?1673500965",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12119750875/original/eL0nMiMKZt2bQyKtmDzFYqoJ_67bFDSCNQ.png?1673501670",
+      "alt": ""
+    }
+  ],
+  "content_hash": "5dbc0501b58619dc25537301019f95efb78c60e25e28af9fcc873dfc704c6053",
+  "fetched_at": "2026-10-19T02:06:17.182185+00:00"
+}

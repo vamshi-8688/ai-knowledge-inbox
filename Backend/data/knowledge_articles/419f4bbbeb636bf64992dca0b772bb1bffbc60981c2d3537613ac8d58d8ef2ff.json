@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000105752-quick-create-wizard",
+  "title": "Quick Create Wizard",
+  "text": "Quick Create Wizard\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000105752\nThe Quick Create Wizard allows admins to create new members, newsletters, invoices, posts, web pages and coupon codes directly from the admin header, on any admin page.\nThe blue\nQuick Create\nbutton sits in the top right of the admin header, to the left of\nVisit Website\n.\nClicking\nQuick Create\nopens a menu of the available options. Each option opens its own step-by-step wizard. Only the options the admin's role has permission to use are shown.\nThe numbers in the screenshot match the list below. Each link has the full walkthrough for that option:\nAdd New Member\n: set up a new member account.\nCreate Newsletter\n: send bulk email to members.\nCreate Invoice\n: bill a member for payment.\nCreate Post\n: publish a new article or blog post.\nCreate Web Page\n: build a page with SEO content.\nCreate Coupon Code\n: set up a discount code.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186415487/original/W0xobl-pd9D3R_DP8A3QBRjJwUd_ZvGZMQ.png?1791392529",
+      "alt": "The Quick Create button in the admin header"
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186415488/original/-UpoC1sMo68exIiUC5lLA3RyIqAINN4Hgw.png?1791392530",
+      "alt": "The Quick Create menu open, with its six options numbered 1 to 6"
+    }
+  ],
+  "content_hash": "5913a5551fc9b7ca874921e68727e65dac2f6238554dee8734d338af7da2f773",
+  "fetched_at": "2026-10-19T02:23:42.240372+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000000520-how-to-upload-a-social-media-sharing-image-to-the-site-",
+  "title": "How to upload a Social Media Sharing Image to the site",
+  "text": "How to upload a Social Media Sharing Image to the site\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000000520\n1. Navigate to: Content » Edit Web Pages » Select Homepage (\n/home\nurl)\n2. Open the\nSEO Settings\ntab and upload an image:\n3. The image can be uploaded directly from the computer or from an existing image in the Media Manager.\nRECOMMENDATIONS\nDo not use image names with spaces or special characters, this will prevent them from not working on any social site since this goes against the Web Standards. For example, an image named\nHello World.jpg\nwill not work. It should be named\nHelloWorld.jpg\n(Without spaces).\nImages should be PNG, JPG or GIF. To have the best quality, use PNG. For compression, use JPG, and for an image to be animated, use GIF.\nWhen testing which image to use for sharing on a social site, such as Facebook, navigate to\nFacebook Debug Tool\nto make sure that the image is being fetched properly. Click on the\nFetch new scrape information\nbutton to grab the latest changes from the site (Instead of the cache version Facebook uses from the site).",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094922683/original/cAo8hthoq297KG2EI-BlKbOZrJchz394YQ.png?1625180561",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094922717/original/iQ8Sa3M_TzC-6UdLmNINlGhPj-g6BT9c5g.png?1625180672",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094922628/original/aCW_FRoSsbyDrn9FTLD6Rf1xB2vTTN2ulg.png?1625180393",
+      "alt": ""
+    }
+  ],
+  "content_hash": "62d7c0a612ace206905bd46fd14af5df9174f8e019471b03faeff727d74cbb5e",
+  "fetched_at": "2026-10-19T01:19:39.107528+00:00"
+}

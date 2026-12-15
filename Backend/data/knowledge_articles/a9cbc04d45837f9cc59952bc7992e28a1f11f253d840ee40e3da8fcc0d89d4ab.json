@@ -1,0 +1,29 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000048447-emails-view-contacts",
+  "title": "Emails » View Contacts",
+  "text": "Emails » View Contacts\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000048447\nIn this section the contacts that have been added to the site through various forms are stored:\nSearch and filter through these contacts by:\n1. Name\n2. Email Address\n3. Form Submitted\nWithin \"\nActions\n\" there is a set of actions:\n1. Edit\n2. Email\n3. Delete\nWhen editing there are 6 different sections to add or edit various information:\nClick on\nSave Changes\n, to have all of the contact information saved properly in the system.\nExport Contacts\nThe Contacts can be exported by hovering over the Contact List Actions - Export Results:\nImportant note\n:\nthis functionality is part of the Export Member Data addon:\nExport Member Data",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12145529535/original/djrcVYEWGNBuD1of3MEyUSJUcNE7e34tSA.png?1719523950",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180358452/original/EDhSJl6yngLAnamKWaIc_LoiTPyq-oAZ_Q.png?1781313728",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180358454/original/CK-UyWI55ivyiFle04w3hycINlgEMajPzw.png?1781313758",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180358557/original/NSUqy6W9P1vT-p-f6T8kJ7P4OHLB3zFMdA.png?1781313991",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12145529601/original/ZjAdi1v-w3_Gq-7qHP-YbEj8bDBoA3ytmg.png?1719523999",
+      "alt": ""
+    }
+  ],
+  "content_hash": "18b94810d95de72f4fdb1fdd992cd35453483145be446f7dc9ad11e82128a91a",
+  "fetched_at": "2026-10-19T01:29:54.434937+00:00"
+}

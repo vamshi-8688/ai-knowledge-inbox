@@ -1,0 +1,25 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000077982-edit-checkout-pages-how-to-display-a-sidebar",
+  "title": "Edit Checkout Pages: How To Display a Sidebar",
+  "text": "Edit Checkout Pages: How To Display a Sidebar\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000077982\nOverview\nAdding sidebars to checkout pages helps visitors learn more about the website and learn why they should join.\nThere are some pre-made sidebars, but they are not recommended for checkout pages because they contain links that direct visitors away from the checkout page. The goal is for visitors to complete the sign-up process and become free or paid members while they are on the checkout page.\nBelow is a sidebar example we recommend. It includes text and images.\nSidebar example:\nHow To Add Confidence Boosters To Checkout Sign Up Pages\nAfter the sidebar is added to the Sidebar Manager, it can be selected by going to Finance » Membership Plans » Edit » Sign Ups & Upgrades » Sign Up Page Sidebar:\nNow, this new sidebar will be displayed on the checkout page of that specific membership plan.\nThe system allows adding one sidebar per product (Free, Premium, Featured, etc).\nImportant Note:\nIf the\nUse Default Setting\noption is selected for the\nSign Up Page Sidebar Position:\nThen the position specified under the Checkout Pages Sidebar Alignment setting:\nMore About Editing Sign Up Pages:\nOverview Article\nHow to Edit Titles, Text & Language On Sign Up Pages\nHow to Add, Edit, and Remove Input Fields on Sign Up Pages",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089144197/original/In_QIQpnVPj5GuaLnpu74MPQeTLJEk2ZYA.png?1614036907",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105383433/original/olmmXou2Y8HwSyjHPlWESzP9ubBdUl0I3A.png?1645474742",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12116491546/original/ffhpoFvkaVV9qvADNwX5LJmHEEUARF9CBg.png?1666883702",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12116491603/original/vtwRIF5fqe6TBT8M5kI_sh1ZCswhM5iYBw.png?1666883772",
+      "alt": ""
+    }
+  ],
+  "content_hash": "50ef81e83bcbc18823b7a8dde8580cb71067e38006f8f26424b37ac939a40ead",
+  "fetched_at": "2026-10-19T01:41:17.762117+00:00"
+}

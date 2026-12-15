@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000078292-how-to-clone-a-form",
+  "title": "How To Clone a Form",
+  "text": "How To Clone a Form\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000078292\nThis article explains how to clone an existing form from the Form Manager.\nCloning a form creates a copy of an existing customized form. This is useful when a similar version of a form is needed, but the original form should remain unchanged.\nBefore Cloning a Form\nBefore a form can be cloned, the default version of the form must be customized first. Once the form has been customized, the\nClone\noption will appear in the form’s\nActions\ndropdown.\nFor instructions on customizing a default form, see the following article:\nHow To Customize a Form\nHow to Clone a Form\nGo to\nToolbox >> Form Manager\n.\nFind the customized form that should be cloned.\nClick the\nActions\ndropdown for the form.\nSelect\nClone Form\n.\nA popup will open with settings for the cloned form.\nUpdate the Cloned Form Settings\nAfter selecting\nClone\n, the cloned form settings popup will open. From this popup, the\nForm Name\ncan be updated.\nThe\nForm System Name\ncan also be updated from the\nDeveloper Settings\ntab.\nAdditional settings may be available in the other tabs of the popup, depending on the form being cloned.\nEdit Form Settings » Email Notifications\nEdit Form Settings » Submission Settings\nDefault Clone Naming\nWhen a form is cloned, the system automatically adds default copy labels to keep the cloned form unique.\nForm Name:\nThe system adds\nCopy of\nbefore the original form name.\nForm System Name:\nThe system adds\ncopy_of_\nbefore the original system name.\nThese values can be edited before saving the cloned form.\nImportant:\nThe Form System Name must be unique. Avoid using the same system name as another form.\nEdit the Cloned Form\nOnce the cloned form opens, the form fields can be edited as needed.\nCommon edits include:\nAdding new fields\nRemoving fields that are not needed\nRenaming fields\nReordering fields\nChanging whether fields are required or optional\nUpdating field instructions or placeholder text\nSave the form after making changes.\nWhen to Clone a Form\nCloning a form is useful when a second version of an existing form is needed.\nExamples:\nCreate a shorter version of a signup form.\nCreate a plan-specific checkout form.\nCreate different inquiry forms for different website pages.\nCreate a test version of a form before changing the live version.\nCreate a custom version of a default form while keeping the original customized form available.\nImportant Notes\nA default form must be customized before it can be cloned.\nThe\nClone\noption only appears for customized forms.\nThe cloned form should have a unique\nForm Name\n.\nThe cloned form must have a unique\nForm System Name\n.\nAfter cloning, review the form fields and settings before using the form on the website.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182514833/original/qWky2jLlpO7d2mxZhE_aeEkI2tGqdrnurg.png?1784819892",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182514926/original/dzIVu2OaWLMiCnPykeniy7ltc4yorHAPng.png?1784820009",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182515719/original/ASdHcCjIhNBPlQQ4OT1YO54Fsb6SZ4g0KQ.png?1784820503",
+      "alt": ""
+    }
+  ],
+  "content_hash": "bf7dfbd721ee5b8cd6804efe5edbc8efa1c065e50cb424a331feca003d0f78d4",
+  "fetched_at": "2026-10-19T01:41:35.688914+00:00"
+}

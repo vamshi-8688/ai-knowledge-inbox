@@ -1,0 +1,29 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000005307-how-to-add-a-sidebar-to-homepage",
+  "title": "How To Add A Sidebar To Homepage",
+  "text": "How To Add A Sidebar To Homepage\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000005307\nBrilliant Directories offers a homepage sidebar that displays under the homepage image and divider:\nFollow these instructions to add the homepage sidebar along with the recent articles widget:\n1.\nNavigate to\nSettings » Design Settings » Homepage Layout » Homepage Section Order\n.\n2.\nFrom the drop-down, select \"\nShow Recent Member Articles with Sidebar\n\" or \"\nShow Recent Blog Articles with Sidebar\n\":\n3.\nClick \"\nSave Changes\n\".\n4.\nClick \"\nEdit Settings\n\" for this section and select the desired sidebar from the available options:\nNOTE:\nIf there are no published articles, the section will appear empty.\nAdditional Information:\n»\nToolbox » Sidebar Manager\n»\nHow to Create a Sidebar",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180359119/original/U07WOnCV8R-lTx0xUinlCDK0kmtwdPYyBA.png?1781316480",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12095916955/original/s-ne8eVDs4KhpVKPPtEzXOvICMAeK3YldQ.png?1627064145",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180359267/original/Rm38wOuJqvQ4OqvKyNFgkrGjc9QseXI4wA.png?1781316916",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12095916998/original/zZ2vqPSwzWSqWislzTQpB0XKMb2BuYKh6w.png?1627064258",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12095917013/original/sQ7qa3SlcoylczBUT-C0AGQpH4elpUSTUA.png?1627064287",
+      "alt": ""
+    }
+  ],
+  "content_hash": "7112334df63b98b64a8c647ca73421e717d2b94e581ba49a1b114fb60f6563e2",
+  "fetched_at": "2026-10-19T01:20:43.524382+00:00"
+}

@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000101088-08-09-2024-software-update",
+  "title": "08/09/2024 - Software Update",
+  "text": "08/09/2024 - Software Update\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000101088\nWe made updates to several Default Widgets this week. If you have customized any of these widgets and would like to update your customized widget, you can find the latest code in the corresponding Default Widget. Please remember that if you have a custom version of any of these widgets, our latest updates have not been pushed to your website.\nWe fixed an issue which was affecting the ability to create pre-styled buttons using the Froala WYSIWYG in some cases.\nWe fixed an issue which was causing the counter that displays next to the Manage Posts sidebar menu item in the Admin to incorrectly calculate the number of posts that were pending approval in some cases.\nWe implemented a security update to the Bookmark My Favorites and Community Comments Add-Ons.\nWidgets Involved:\nBootstrap Theme - Function - Add to Favorites Button\nBootstrap Theme - Function - Comment Handling\nWe fixed an issue which was preventing the Google Maps Location logic from being triggered after performing a frontend location search on mobile devices in some cases.\nWidget Involved:\nBootstrap Theme - Function - Google Location Suggest\nBootstrap Theme - Search Results Map",
+  "images": [],
+  "content_hash": "1bcb8fd506b4722fe49e2a80049663674b5ee1bf3bbe4b030df24d69ce037396",
+  "fetched_at": "2026-10-19T02:21:42.719910+00:00"
+}

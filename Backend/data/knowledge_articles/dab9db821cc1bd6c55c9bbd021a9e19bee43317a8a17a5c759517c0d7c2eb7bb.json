@@ -1,0 +1,37 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000078614-how-to-add-members-manually-via-the-admin",
+  "title": "How To Add Members Manually Via The Admin",
+  "text": "How To Add Members Manually Via The Admin\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000078614\nThe Add New\nMember form allows administrators to\nmanually create a member account\ndirectly from within the admin\ndashboard without requiring the member\nto self-register through the front end\nof the site.\nStep 1 — Access the Add New Member Form\nNavigate to\nMy Members » Search Members\nin the admin dashboard.\nClick the\n\"Add New Member\"\nbutton located in the Search Members toolbar.\nThe Add New Member form will open.\nStep 2 — Complete the Add New Member Form\nThe Add New Member form contains fields for core account setup and optional profile information. Not all fields are required to create the account.\nRequired Fields\nThe following four fields are the minimum required to create a member account. The form cannot be submitted until all four are populated:\n#\nField\nNotes\n1\nAccount Status\nDetermines whether the account is immediately active or held. See status definitions in the\nQuick Edit Module reference\n.\n2\nMembership Plan\nAssigns the member to a configured plan under\nFinance » Membership Plans\n.\n3\nEmail Address\nAlso serves as the member's login username. Must be unique in the system.\n4\nCreate Login Password\nSets the initial password for the member account.\n⚠ CRITICAL CAUTION — Email Is the Login Username:\nThe email address entered in this field is the credential the member will use to log in to the site. If this email address is changed after account creation, the member's login credentials will change accordingly. The affected member should be informed of any post-creation email address updates.\n⚠ CRITICAL CAUTION — Billing Is Not Created by This Form:\nCreating a member account manually via this form does NOT create a billing subscription for that member. If the member requires a paid subscription, it must be created separately after the account is saved. The account will exist in the system without any associated payment record until a subscription is added.\nOptional Fields\nAll fields in the form beyond the four required fields are optional. Submitting the form with only the required fields will create a valid member account, but the resulting profile will display minimal public information.\n⚠ NOTE — Minimal Profile Appearance:\nA member account created with only the four required fields will produce a sparse public-facing profile. No name, address, phone, or profile image will be displayed. It is recommended to populate as many additional fields as possible at the time of creation, or to prompt the member to complete their profile via the member dashboard after account creation.\nStep 3 — Submit the Form and Select a Next Action\nAfter the form is submitted successfully, the system displays a confirmation message and presents two action options.\nOption A — Login As Member\nSelecting\nLogin As Member\nredirects the administrator session to the member's front-end dashboard, logged in as the newly created member. This allows the administrator to verify the member dashboard view or complete additional profile setup on behalf of the member.\nOption B — Close Window\nSelecting\nClose Window\ndismisses the confirmation modal and returns the administrator to the Search Members section of the admin dashboard. The newly created member record will be visible in the member list.\nPost-Creation Requirements\nTwo important tasks cannot be completed within the Add New Member form itself and must be handled after the account is created:\n1-  Location Data and Geocoding\nLocation data cannot be assigned to a member account from within the Add New Member form. Member location must be added through one of the following methods after the account is created:\nThe member can enter their own location information via the member dashboard on the front end of the site.\nThe administrator can assign and geocode the member's location via\nMy Members » Search Members\nusing the geocode tools.\n⚠ CRITICAL CAUTION — Members Without Location Data Are Not Searchable by Location:\nA manually created member account that has not been geocoded will not appear in location-based search results on the site. Location data must be added and geocoded for the member to be discoverable through location filters.\nReference:\nHow To Geocode Members\n2 - Subscription / Billing Setup\nAs noted above, the manual account creation form does not generate a subscription or billing record. If the member is on a paid plan, a subscription must be created independently after the account is saved.\nReference:\nHow To Manually Bill A Member / Create A Subscription For A Member",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181026653/original/qQVrRefp2ZojE3A-qI1yizW7gff62bdRcQ.png?1782399277",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090380823/original/oeJzRxNWnhCtWO6bhjEboaDPKeXXGZCn3A.png?1616517560",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090380850/original/qGYQMiYAg3DVIJ75DLOMNIr-KQug6mvqng.png?1616517622",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12143239345/original/6_E0ySQlzieokZslXdpCMvaKLyFaSVhiTg.png?1715699648",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090381028/original/7Z11ypz3LWS-a24NzGLTK4A1_JGyvT_OSQ.png?1616517829",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090381339/original/88g7NmllVUgtsWjLilydHm4Z-kyUdSC3Yw.png?1616517918",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12164973719/original/mPSg6eUvKgd6Duta8dCOJ8KW5JFFXSpGvQ.png?1753712353",
+      "alt": ""
+    }
+  ],
+  "content_hash": "db9ee49c2b9691896f8b9f1a570f5bc8a18711d2f80182194095b8c98040fad7",
+  "fetched_at": "2026-10-19T01:42:04.556382+00:00"
+}

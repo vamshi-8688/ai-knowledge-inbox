@@ -1,0 +1,57 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000021796-how-to-edit-member-dashboard-forms-add-custom-fields",
+  "title": "How To Edit Member Dashboard Forms & Add Custom Fields",
+  "text": "How To Edit Member Dashboard Forms & Add Custom Fields\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000021796\nThis article explains how to identify and edit the forms members fill out inside their member dashboard.\nThese forms can be customized by editing existing fields, deleting fields, or adding new custom fields where supported.\nIdentify the Form Being Used\nBefore editing a form, first confirm which form is assigned to the membership plan.\nGo to:\nFinance\nMembership Plans\nSelect the membership plan to edit\nOpen the\nMember Dashboard\ntab.\nThis section shows the member dashboard forms enabled for that membership plan.\nClick\nEdit Form\nfor the form that needs to be updated. From there, form fields can be added, removed, or edited.\nImportant Notes\nNew custom fields can be added to the\nContact Details\nand\nListing Details\nforms.\nExisting form fields can be edited or deleted.\nNew fields can technically be added to the\nAbout\nform, but saved information from those fields will not display on the member profile.\nIt is best to finalize form fields before launching the website and before members begin saving profile information.\nEdit an Existing Form Field\nIn this example, an existing field is edited in the\nListing - Contact Details - Member Form\n.\nGo to:\nToolbox\nForm Manager\nClick\nCustomize\nfor the form, or\nEdit\nif the form has already been customized\nFind the field that needs to be updated, make the changes, and click\nSave Changes\n.\nIn this example, the\nCompany Name\nfield was changed to\nBusiness Name\n.\nAfter the member saves the updated field in the dashboard, the updated label will display on the member profile.\nDelete an Existing Form Field\nTo delete a field, open the form in the Form Manager and find the field that needs to be removed.\nClick\nDelete Field\nfrom the\nActions\ndropdown.\nImportant:\nIf a member already saved information in a deleted field, that saved data may still appear on the member profile because it remains stored in the database.\nFor this reason, it is best to finalize form fields before launching the website or before members begin adding profile information.\nAdd a New Form Field\nIn this example, a new field is added to the\nListing - Additional Details - Member Form\n.\nGo to:\nToolbox\nForm Manager\nClick\nCustomize\nfor the form, or\nEdit\nif the form has already been customized\nClick\nAdd Field\n. Enter the field details, including the\nField Label\nand\nDatabase Variable\n.\nSelect the field type and enable\nDisplay View\nif the field should display on the member profile.\nOnce saved, the new field will display in the member dashboard form.\nAfter the member saves information in the new field, the field will display on the member profile if\nDisplay View\nis enabled.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091285359/original/pGw8IMBNpwDdx9vmYGj1ZEB_W_BHa3zvBA.png?1618331242",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127606905/original/jMQbVt3j9IOZ7OkuS3PEiIv8KbBBkvPegg.png?1687981563",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127606988/original/elQ-LMuoUhe4RD4G4qgAXf6FHIE0U0erzw.png?1687981642",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127607051/original/EO1RdCHLk8_ucDQTmsUrjNLJ5JIkyF7ipQ.png?1687981743",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127607265/original/bYgtOQdbmv7NxI_V2PjHu7U3GkFMxcsyJw.png?1687981960",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091286143/original/Z4DPY5SlEqYflYvjUgRDrAId2aOJgQyaxw.png?1618332401",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091286189/original/8SRKEYCGiFuN7ajlEHO2QmagSoHt_NKMkg.png?1618332483",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127607300/original/467tpwEWHTUXOHmdZFpQ1AzAzYgcddWgHg.png?1687982015",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127607349/original/y6uKxKeJkPmOxE5KVSL7923xyXUoNnWtdQ.png?1687982084",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107066179/original/OQ2YM8LUjdvcsDNb8jf676xGkAcQDD3uvg.png?1648745406",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091286831/original/NbdsqVXeOVQOSeYLwZi6SvGKCCAXR4eWVA.png?1618333367",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091286863/original/Jm2Kppj3MVRhXZiYgP6bOzqbNO9hsaLyDQ.png?1618333443",
+      "alt": ""
+    }
+  ],
+  "content_hash": "b6fccad1dc5eadaca5e359e4ff49f42dad2f23378e5ab2dffcd65e3b5dcd3bbd",
+  "fetched_at": "2026-10-19T01:22:45.696669+00:00"
+}

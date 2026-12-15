@@ -1,0 +1,53 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000055030-adding-custom-content-to-the-homepage-hero-section",
+  "title": "Adding Custom Content to the Homepage Hero Section",
+  "text": "Adding Custom Content to the Homepage Hero Section\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000055030\nTo learn how to call a custom search module widget on a homepage as Custom Homepage Content, follow these steps:\n1. Remove the search module or select the option to add a Hero Message with button Links:\n- To remove the search module navigate to the\nSettings >>\nDesign Settings >>\nHomepage Tab\n>>\nSearch Box / Call to Action\n:\nOn Homepage Search Box Call to Action, select the Call to Action as \"\nHide Search Module / Call to Action\n\":\n- To learn how to add the Hero Message with links, refer to this article\nHero Message with Links - Up to Three Buttons on Homepage\nThis example shows what a homepage looks like when using the Display Buttons Links option:\n2. Call the preferred search filter widget on the homepage.\n- Search the preferred widget by navigating to Toolbox - Widget Manager and copy its short code for future usage:\n- Navigate to\nMy\nContent >>\nWeb Page Builder\n>>\nClick \"Edit\" on Homepage\n:\n- Paste the shortcode copied earlier to the Page Content and Save:\n3. Add the custom search module to the Homepage:\n-Navigate to\nSettings >>\nDesign Settings\n>>\nHomepage Tab >>\nEnable Additional Sections >>\nSelect Content to Display\n- In Select Content to Display, select\nCustom Homepage Content\non a preferred Section:\nThis is an example of what the homepage looks like with the custom search widget and the links:\nHow to Add Custom Content Above or Below the Hero Section:\nWe created these two empty widgets into the homepage hero code:\nBootstrap Theme - Homepage Search - Extra Content Above\nBootstrap Theme - Homepage Search - Extra Content Below\nThese widgets allow users to easily add content directly above and below homepage search modules without customizing other important widgets:\nOnce the custom content is saved into the widget:\nThe content will display in the corresponding placements in the hero section:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124819877/original/1-2jES9_HHjnga6DPtNHtQsFG6RmDKuMug.jpeg?1682975758",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124819884/original/O65LgfK4kg49wPS2ieJ_BeKCPjUYEfciew.jpeg?1682975768",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12125211199/original/N-7Cmf5IjQgA_JKvC9MsmpmxtteSm72YIw.png?1683658185",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124819917/original/omijT2vaGUjYYd4jFtsI2xX-f6MU-hUnvQ.jpeg?1682975794",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124819938/original/xdwVOUDRIg9MByzAKHtUS_8qkSuQBrZFqA.png?1682975811",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124819941/original/GrWET7iR8lI4RPwUHK0P4eXsX6nMO2pIDA.jpeg?1682975824",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12125211320/original/1yrvToSUeWHOUZbEEdzrwMJm68rdeifu9A.png?1683658254",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12125211439/original/FNaTyNcxFI2cYSXsp8q40JABSye5uXBW6A.png?1683658317",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12125990105/original/ruOceqRgxZVUZ3-HqocH7sgw5TMDUszngQ.png?1685033806",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12125990312/original/IqDenuwuMZUa_X73SHQBP_yi1BcPfcJyoQ.png?1685033982",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12125990467/original/UzfMFIgLkWnBmAF-Q1tXV9YTNi5RHFXkwg.png?1685034154",
+      "alt": ""
+    }
+  ],
+  "content_hash": "a6f32222ad8ab0d936efbf77d1e634ed0b30af7ad6c01d45ace06c945bfd169c",
+  "fetched_at": "2026-10-19T01:32:39.976047+00:00"
+}

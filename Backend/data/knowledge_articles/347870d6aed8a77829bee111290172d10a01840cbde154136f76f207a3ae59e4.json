@@ -1,0 +1,157 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000035550-content-manage-posts",
+  "title": "Content » Manage Posts",
+  "text": "Content » Manage Posts\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000035550\nThis section of the software is a shortcut for the admin to be able to monitor all the post content being published on the website as well as to create posts and fetch unassigned posts. In here, the posts are divided by post type which makes it easier to find a certain post.\nTo access posts created by the admin or members of the directory navigate to\nContent » Manage Post\n. The post type with the most posts will show up first. If post types have the same number of posts or all are 0 the first post type displayed will be based on alphabetical order.\nList Actions\nHover over the \"List Actions\" will display these available options:\nImport Posts Via CSV File\nIt's possible to import posts via CSV File. To learn more about this refer to this article:\nHow To Import Posts Via CSV File\n.\nExport List of Current Results\nThis option will only show if the\nExport Member Data\nAdd-On is enabled and will allow the posts to get exported in a CSV file.\nSync Posts with Google Maps\nSelect this option to begin the Geocoding process of the posts. This will open up the Batch Geocoder Tool:\nThe post's location information will be put through the Google Maps search engine which will perform a search, cross-referencing the location information with their location database. Based on the search, Google Maps will assign the latitude and longitude of the listing based on what Google Maps has on its location database.\nPlease note:\nthe Geocoding tool uses the information available in the CSV import file. The better quality and the more specific the location data is, the better results this Geocoding tool will render when assigning the Longitude and Latitude to each listing.\nDepending on the number of posts imported, as well as the Geocoding option selected, this process could take up to several minutes to complete.\nGeocode Errors\nIf the location data on a specific posts is incomplete, misspelled, or \"not official location name\".  The Geo-coder tool will display these as errors. This means the location information will need to be manually added.\nA list of posts with these errors is conveniently displayed on the right side of the Geocoding module as seen below:\nClick on \"Manually Geocode\" will display this pop-up:\nEnter the location information in the search bar to auto-populate the location fields:\nClick on \"Update User Location Information\" to update the post's location.\nCheck for Unassigned Posts\nThis tool allows the admin to look for unassigned posts, meaning, posts that are not connected to valid post types or existing members. This will only appear when there are unassigned posts, under the List Action dropdown.\nIf unassigned posts are found, a message will display indicating the post type and amount of unassigned posts. Click on the link to display them:\nOnce the posts have been fetched, it is possible to use the bulk functionality to either Publish, Unpublish, Change Ownership, Delete them or Change the Post Type only for\nunassigned posts\n:\nTo assign these posts to another post type keep in mind it has to be assigned to a post type of the same group (multi image or single image). To do it, hoover over the actions button of the unassigned post and click on\nAssign to Another Post Type\n:\nThen, select the post type accordingly:\nPublish New Post +\nTo easily create a new post, click on the\n\"Publish New Post +\"\nbutton and follow the steps explained below\nSelect The Post Type:\nChoose between the different post types available to publish.\nWhich Member Will Be The Author:\nType the name and search for the member that will appear as the author of the post. Keep in mind that only members that have the correct post publishing privileges will be able to create a post. Click\nHERE\nto learn more about post publishing.\nLogin To Create Post:\nOnce the Post type and author have been selected, click on the button to access the member's account and create the post.\nHow to Search for a Post?\nThe admin can search for the post they are looking to edit by selecting the\nPost Type\n:\nFilter By Status\nOnce the Post Type has been selected the results can be filtered by:\nPublished\n- this option will allow the admin to see all posts that have been published.\nNot Published\n- this option shows the admin all the posts that haven't been published.\nPending Approval\n- this option shows the admin all the posts that are waiting to be approved so they can become public.\nFeatured Post\n- this option shows the admin all the posts that have been selected in \"Set As Featured Post\".\n5.\nExpired\n- this option shows the admin all the posts that have expired.\nSort By\nSelect one of the drop down options to sort the results in different alternatives.\nKeyword\nEnter a keyword in the search field to filter the results, displaying only posts that contain the keyword.\nHow to Edit a Post?\nIt's possible to edit member posts, the system will log an admin into the member profile and redirect to the post form.\nFind Post Using Search Filters\nUse the search filters to find posts to edit.\nClick \"Edit Post\" Link\nAfter the post has been found if the admin wishes to edit it, just needs to click on\nEdit Post\n.\nStart Editing the Post\nThe page will then be redirected to the post itself. There, the content can be edited as desired:\nBulk Actions\nThere are 5 available bulk options to modify posts.\nPublish\n- This option will make non-published posts public so the visitors and other members can see the content created.\nUnpublish\n- This option will make posts hidden for the visitors and other members. This is really useful if there is content that should not be on the website.\nAssign New Author\n- With this option the posts ownership can be changed from one member to another:\nChange Category\n: This action will bulk update the category for the selected posts.\nDelete\n- This will delete the posts that were created. Once deleted they cannot be recovered.\nClicking on the checkbox below\nBulk Actions\nwill provide the option to select all posts, use this functionality to apply bulk actions to all of the posts of the desired Post Type:\nIndividual Actions Per Post\nTo access these options hover over\nActions\nand select accordingly:\nView Post\n: By clicking on the live page option a new tab will be open displaying the post.\nSet to Publish/Unpublished\n: This option allows the admin of the site to moderate the posts that have been created.\nAssign New Author:\nThis option allows to change the ownership of an individual post.\nEdit Image Data\n: Edit the image's Alt Tag and File Name. If this is a\nmulti-image\npost, the arrows will be enabled to cycle through the different post's images:\nCustomize URL\n: Choose to use a custom URL for a specific post. Click on the following article for more information:\nHow to Manually Edit the URL / Filename of Posts\nDelete\n: Selecting this option option will permanently delete the select post.\nAuthor's Membership Plan\nClick here to be redirected to the Membership Plan Post Publishing tab to edit the post-publishing permissions of that specific plan\nMember Information\nHovering over the member's name will display 5 clickable links in the Manage Posts section. These will help as a shortcut to edit different member and membership plan information.\nView Account\nBy clicking on the name of the member the admin will be easily redirected to the member's account information.\nQuick Edit\nThis option will allow the admin to Edit different settings for the member. For more information, refer to this article\nMembers » Search Members » Quick Edit Section\nEmail Member\nBy selecting this option, a pop up modal will show to compose and send an email to that specific member.\nLive Profile\nClick on the link to be redirected to the member's public profile:\nLogin as Member\nThe admin will be redirected to the member's personal account:\nSet Post as Featured\nIf the\nPin Featured Posts add-on\nis active on the site, the option will become available.\nClick on this link for more information\nPin Featured Posts\nShow number of Views, Likes and Comments\nIn order for these details to show, the following add-ons need to be enabled:\nMember Profile Analytics\nBookmark My Favorites Add-On\nBookmark Counter Add-on\nCommunity Comments\nFAQ\nHow do I Specify a Canonical Url for a Single Website Post?\n- Typically the way to do this isn't with a canonical tag, but by simply posting a link in the content of the post that cites the original source. Editing the canonical URL or changing robots meta tag of a single post would require customization.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133103901/original/qIbZ81VB2hYjWVTGBZ0v25Mk7JW8hzVwLg.jpg?1697844712",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161246862/original/dFZml0eD8cvKCbT0OF46U7GvNuSIihgh9Q.png?1747144228",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161252348/original/9rp574zxq2pctGw9rIAnZ7m6lHS0-h_6Yw.png?1747147450",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161252749/original/FviK32WmQTcd8Iy9cAxP7Gw_tOgu4Fr9Ag.png?1747147729",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161252897/original/766Lfama5U5kMvHpBv2CRuvVaF3oF7zO5A.png?1747147860",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161253132/original/XhHVna2xwhPjKa1o43xADGnx2B8Jf7DWEw.png?1747148038",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133103907/original/bNWGKubF-rHjFGsQCdfR9-i83XcbLz0Zfg.jpg?1697844779",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133103961/original/XABxx-hlfReGt_9EN2f53EAbuGSxogNQfQ.jpg?1697844863",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133103967/original/zfriczzMSecR31dnrU3iqlK9g8ZgPvV-1A.jpg?1697844936",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104000/original/GKjfZopXv_GZ_4BnK4g9jRfAwK17kuiDyQ.jpg?1697844975",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104003/original/8_0TxFvvbBc2MzLygmyHI9lJPHTzNhw4pQ.jpg?1697845003",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104012/original/Nt3PBfNOXXteN4SROSueK0B4cHQvFjViMA.jpg?1697845073",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104018/original/DJ2W4F9lmsf4ZEicrLg7nA-VaU9b1TF3ag.jpg?1697845124",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12125505473/original/3KFh6U_rEA2T-I7qwxb0jrJJQA47gXHosg.png?1684210052",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12177469665/original/APauPTtYpjQ1mcwjJBImDiR0bOj-ElKpBg.png?1776184137",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104050/original/RGa1euWS-oYRKHuHbkqkm5sVFD4FS9ivqg.jpg?1697845235",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104061/original/Inzh6u3FCOPf_tRxSr7Q3_faR1SDNP4huA.jpg?1697845279",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104073/original/ic84tKwgIBhrWNJVbaAg69zDwUzAqgcD7g.jpg?1697845343",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12179763246/original/QelsSGJCVwiOzLNmxLq_xHhh1zuUhGBAeA.png?1780413471",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104099/original/_tKKtjD8Ng1NtCKv9_CK-nIFjvr-lksl5A.jpg?1697845432",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12179763476/original/Omzny3_m3XyX96gxIUVuW_dqTJGIAj_umw.png?1780413626",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12113460218/original/Gf-w1X05hUxLUslOVARq7pWFB_LIqL6m9g.gif?1661270281",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104232/original/ws33ue-WSL36CAmTOMEPw5Asvbe82eLOaw.jpg?1697845788",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104239/original/JEq35y9wXRfrLc1nYDHuLaXmK7KOLYD-5g.jpg?1697845817",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104256/original/sajsYEX0UJF2bcUFAsnU0pfDFCayOCMzYA.png?1697845924",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133316401/original/M_aW5On3atwuj7rLMHBRlusAsNqdGDKuUQ.png?1698273206",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104245/original/12Qybtf5zce7AqigYHD5IUEtPE-Q3sA6kQ.jpg?1697845858",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104303/original/-dzGkJHwceHRarvfAnSNEdrQZt6ODu4QJw.jpg?1697845968",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104313/original/N-P0xRyWGJ2jxGS97r-qZUNDumWBWc9n7Q.jpg?1697846017",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104358/original/tBKegFY7JMfCjUa1ldtjxryKIEjjE9A_kQ.jpg?1697846133",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104431/original/5z6APz_1W02e4MKGQfYJ3NGgXTG8SFDNJA.jpg?1697846181",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104437/original/ip1LOGhtFwbdzT9EvVG1dlD9RYTqPp8Gkg.jpg?1697846209",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104438/original/cLQsXwXdJ4REKPUn5OWjc3X4dg8Lc7A-bA.jpg?1697846241",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104441/original/hRCZDSoP9P2ZiYMtbJe3Nv8zn-XqEvSZhQ.jpg?1697846273",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104473/original/YBT1dBC2YoCeXBqpU55tgViqhGNKVinIFw.jpg?1697846305",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133104494/original/98Xed5uLcwlIkwpPho_KVeTXL8Uy3yTv-A.jpg?1697846404",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161348003/original/71WKfyyKIyhSZvD6LUqiD5VwVFn_D_r-kQ.png?1747272311",
+      "alt": ""
+    }
+  ],
+  "content_hash": "312b752449c44fb76ec303a32af9947a898dbea008dcdb740bfe10c5de010851",
+  "fetched_at": "2026-10-19T01:25:31.015226+00:00"
+}

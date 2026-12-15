@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000039736-front-end-live-design-tool",
+  "title": "Front End Live Design Tool",
+  "text": "Front End Live Design Tool\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000039736\nThis tool allows to make colors changes on the front-end of the site, based on some of the color settings available in the Design Settings. ! With this new tool make design changes and see them right away! This will prevent from going back and forth between the admin page and the front end of the website.\nTo use this tool please go to\nSettings >> Design Settings >> General >> Live Design Tool +\nClicking on this will open the homepage right away with this new sidebar tool!\nDo know that this tool does not have all the options that are available in the Design Settings, please be sure to still use the admin tool to make additional changes that aren't on this tool.\nFor more details on these settings check out this article:\nDesign Settings",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12111332328/original/9W0wL312zpqAlytuErVgtT3vEdxWDjJ6-w.png?1657168109",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12111332337/original/kJhLL4vGCiO8BrAwh7zUQkLF7NuvTJqwdQ.png?1657168153",
+      "alt": ""
+    }
+  ],
+  "content_hash": "839e032cad877e8140926919479d54db84d036faca7943c42a016f7c00085f99",
+  "fetched_at": "2026-10-19T01:26:31.487152+00:00"
+}

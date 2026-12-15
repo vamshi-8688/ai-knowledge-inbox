@@ -1,0 +1,41 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000049688-bookmark-my-favorites-add-on",
+  "title": "Bookmark My Favorites Add-On",
+  "text": "Bookmark My Favorites Add-On\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000049688\nOverview\nThe Bookmark My Favorites add-on allows the users to identify their favorite members, articles and more on the website and bookmark that content in their account for easy access later.\nTo bookmark posts, visitors need to sign up on the site – which increases the total registered users. This add-on will keep users coming back to manage their favorite content on the site.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nBookmark My Favorites Add-On\nEnabling the Add-On\nEnable or disable the Favorites or Likes button in\nFinance\n>>\nMembership Plans >>\nclick\nEdit\non any of the membership plans on the admin area:\nIn the next page, go to\nPost Publishing\nto activate or deactivate  the\nBookmark Favorites\n:\nThis option can essentially add or remove the \"like\" button to prevent users from bookmarking content. Check the box to turn ON the likes/favorites button and uncheck the box to turn OFF the likes/favorites button. This is how you disable or enable the bookmarks/favorites/like option.\nMake sure to\nSave\nthe Changes.\nBookmark Favorites Button Settings\nIn the Design Settings there are settings to control the following:\nFavorite Icon\nFavorite Icon Active Color\nFavorite Icon Disabled Color\nLiking Content\nThe button will appear in the content module of the search results:\nMember Dashboard\nWhen the member likes or bookmarks a post they will be able to see all of their liked content within their dashboard under the \"\nAdd to Favorites\n\" section :\nWhen a member likes or bookmarks a listing, it will be saved under the \"\nMy Saved Members\n\" section:\nBookmark Counter\nThere is an additional add-on that has the option to turn on a counter to see how many times it has been saved. To turn this counter on follow these steps:\nBookmark Counter\nTo select a new icon and color please see:\nSearch Results Design\nMembers will have the option to see how many times their post has been \"saved\" or \"liked by other members of the website:\nSearch Members Sorting Options\nHaving this add-on active will show additional sorting options in the Search Members section in the admin dashboard.\nMembers can be sorted by Most and Least likes:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089844522/original/7QmPTTP71DmCjDaLDMEAWRF24rM2y14SfA.png?1615413497",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089844938/original/tgG68Iuj378WgK3v_id4HjkV-6sssM5TJg.png?1615414341",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149098473/original/yYVPGTdskkQ0_X2G9tCk5S3ObBfzUf0ZAQ.png?1725683733",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149098441/original/35Qzn8QTvxecgsQG3Vn8KrSZBGn-ZnXhUg.png?1725683285",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12141952579/original/xlhqmPjdKSAGb6yqr44LNeoc7IP_niI5Pw.png?1713458060",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12178448898/original/Bcm_8dB9BWip5rCqst1aFD7mmNw_wAe43A.png?1777923413",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089845507/original/KnsPV_4pmC7Mlg0QFqFA8rZ7ckA88Wwvpw.png?1615415496",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12155078147/original/AIQjb_i28P3ursvpxq3lCP8fe4vhwUNLlw.png?1736360601",
+      "alt": ""
+    }
+  ],
+  "content_hash": "0d760e6c3dcfd6ec9d840843d95848c6d4b7416824c52ebd00fbe6a69f481724",
+  "fetched_at": "2026-10-19T01:30:43.546608+00:00"
+}

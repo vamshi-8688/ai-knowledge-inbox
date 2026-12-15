@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000005687",
+  "title": "Import Members | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nSection: My Members\nImport Members\nHow To Import Members Via CSV File\nOverview  Importing members can be a bit of a tricky process due to the fact that all of the data entered must be simple, clean text (no formatting, line ...\nMandatory Fields For Member Imports\nIf there are any issues during the import process, it may be caused by one of the following mandatory fields missing.     Name or Company (name, company)  F...\nMember Images: Importing Members with Profile Photos, Logos & Cover Photos\nImporting members requires clean, unformatted text data (no line breaks or styling) mapping to the proper columns to ensure a successful upload.     How To ...\nWhat Country Code Format is Used When Importing Members\nWhen importing members, the country code must be based on the ISO 3166 standard. This is a two-letter code representing a specific country. So for example: ...\nImporting Tricks - Importing CSV Files With Special Characters\nThe database of all Brilliant Directories sites is collated in UTF-8 format (utf8-general-ci). This is the most universal format available today and allows ...",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "6e1db340fe1f70b421111e6f4c3574c9c7646881c7ee7dd39563820e4c357658",
+  "fetched_at": "2026-10-19T01:13:18.169865+00:00"
+}

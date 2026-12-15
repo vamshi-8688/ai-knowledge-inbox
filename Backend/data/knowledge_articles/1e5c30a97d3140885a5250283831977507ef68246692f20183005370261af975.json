@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000058925-unblock-email-address-tool",
+  "title": "Unblock Email Address Tool",
+  "text": "Unblock Email Address Tool\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000058925\nUnblock Email Tool\nWhen our email system sends emails to an address several times and they bounce back, that email address gets blocked automatically from having emails sent there in the future.\nThis is the primary reason people express that they are not receiving notification emails to the Admin email address.\nThis is why in the\nGeneral Settings Tab\nwe added a button to test the Website Default Email address. Check if an Email account is working properly with this tool and if it is blocked by our Email platform unblock it.\nClick on the Send\nTest Email to Ensure Email is Working\nbutton and the system will start to verify that this email address is working correctly.\nOnce this process is completed it will display the following message:\nIf this message appears the email account should now be unblocked and working normally.\nIf the following message appears:\nThis means that the tool still could not unblock this email address and we will have to proceed with further troubleshooting.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133632892/original/PibEJ1FBENy8yMbVDYfHOkr7CPmLAJ8amg.png?1698866263",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104989494/original/Rgn_PeyGgSemSuxIfrGfABOEmZ30ZLocjA.png?1644788592",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12052968847/original/z5dCqQKeg_7y7-5Ozfwayy4F9Lrh23KGew.png?1562102638",
+      "alt": ""
+    }
+  ],
+  "content_hash": "7ba0d640517c179b7dd8b7c089b7c9707b9df42ef0b5d0230e9b496677ea4746",
+  "fetched_at": "2026-10-19T01:34:10.948777+00:00"
+}

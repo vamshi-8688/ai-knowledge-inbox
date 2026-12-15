@@ -1,0 +1,41 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000089556-how-to-make-a-link-with-a-member-s-ref-id-in-the-url",
+  "title": "How to Make a Link with a Member’s ref_id in the URL",
+  "text": "How to Make a Link with a Member’s ref_id in the URL\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000089556\nWith the\nMember Credits System\nadd-on, it is possible to assign referral credits to members who refer to new sign-ups.\nWhen the \"\nAssign Referral Credits to Members Who Refer New Sign Ups\n\" setting is enabled under Membership Plan Settings:\nAn additional field on the checkout page of the membership plan will display, with the default wording \"\nDid Someone Refer You? Enter Referral ID Below\n\":\nWhen the ID number of the member is specified here, the member will receive the credit amount specified under the \"\nC\nredits Assigned to Referring Member\n\" membership plan setting:\nIt is possible to auto-populate the member ID# on this checkout form, using a dynamic link that would display as\nCustom Dashboard Content\n.\nTo accomplish this, first, create a new widget under Widget Manager:\nUsing the following snippet of code:\n<a href=\"/<?php echo $w['default_checkout_url']?>/<?php echo $subscription['custom_checkout_url']; ?>?referral_id=<?php echo $user_data['user_id'];?>\">Referral Link</a><br><br>\nVery important note:\nThe code above contains a dynamic URL. This means the system will recognize automatically the membership plan URL and there is no need to create one widget per membership plan.\nThe same widget can be placed on all of them.\nNow that the widget is created using the code specified above, it can be called on the preferred membership plans using the Custom Dashboard Content:\nWhich would display on the member dashboard as shown below:\nThis link will auto-populate the Referral ID field on the checkout form as shown below:\nNOTE: If the member that's logged in tried to use this link a message will appear letting them know they're already logged in. This link is meant to be copied and then shared with others that don't have an account yet, and take them to the checkout page and automatically load the member referral link.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12113503584/original/QJ_9dxv-5CF-LwESIAi03_W3phzPC6T7QQ.png?1661341034",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12113503634/original/IMAEGXYVXXesUWvzYDo_Sq4DFXt-WTpOyA.png?1661341112",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12113503687/original/W4CU0hC5Cr4IP2-khzo4pqZqCvcSpEdqZg.png?1661341216",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12113504228/original/p8oDOBsLDR01JdtfPvDGpXhalgy-j0tvzg.png?1661341862",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12113505051/original/Cbb1fG3bd9yni7cVnNMw7ZaQnnYbMmfPIw.png?1661342780",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12113774286/original/FrFuVX7aEjZHMWueL-4b_8Ul4Bfr3B1Jxw.png?1661876228",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12113774318/original/EAMnd1J5ngCgJef5jBKCYj1Qnk15Myppsg.png?1661876260",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12113505243/original/uM1sv6PTgwB3u9g48pgH1lljRgWvxbvjng.png?1661342978",
+      "alt": ""
+    }
+  ],
+  "content_hash": "34cf0bd8d269d43ed4d5c7e9d702656dc81adecea705fdd0f484eeae056a1fe8",
+  "fetched_at": "2026-10-19T01:47:24.359362+00:00"
+}

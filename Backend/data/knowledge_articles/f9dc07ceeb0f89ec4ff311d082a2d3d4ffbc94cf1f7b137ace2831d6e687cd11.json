@@ -1,0 +1,65 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000040224-how-to-send-sms-notifications-to-members-when-they-receive-a-lead",
+  "title": "How To Send SMS Notifications To Members When They Receive a Lead",
+  "text": "How To Send SMS Notifications To Members When They Receive a Lead\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000040224\nOverview\nBy default, members receive an email notification when they are matched with a lead. For directories that require faster response times, SMS notifications can also be sent to members using a third-party Email-to-SMS service.\nTo Get Started\nBefore configuring SMS notifications, make sure you have:\nThe Automatic Lead Matching Add-On enabled on your website.\nAn active account with an Email-to-SMS provider such as TextMagic.\nWe recommend\nTextMagic.com\nand will use this platform as an example in this tutorial.\nEmail-To-SMS Settings\nAllowed Email\nAdd the Website's\nDefault Website Email\nof the Brilliant Directories website is listed as an \"\nAllowed Email\n\" in Text Magic.  This authorizes your website to send messages through the Email-to-SMS\nRegister the email address on this page and start texting by sending emails to countrycodemobilenumber@textmagic.com (e.g. 18123123456@textmagic.com for +18123123456).\nTextMagic Support\n:\nhttps://support.textmagic.com/\nEmail Address Format\nNext, note the Email to SMS phone number format used for the Email-To-SMS platform.  Email-to-SMS providers use a special email address format that determines which phone number will receive the text message.\nThe\nemail address format for Text Magic\nis:\ncountrycodemobilenumber@textmagic.com\nFor example, if I wanted to send the message \"This is a test\" to the phone number 1-333-555-7777, then I would send an email to 1333555777@textmagic.com with \"This is a test\" as the body of the email (the subject of the email generally doesn't matter).\nBefore continuing, send a test email to your own mobile number to verify that the Email-to-SMS service is correctly converting emails into SMS messages.\nBrilliant Directories Lead Settings\nGo to the Lead Settings:\nLeads » Lead Settings » Additional Notifications Settings\nEach Lead Action that should send SMS notifications must be configured individually. Repeat the following steps for every Lead Action that requires SMS delivery.\nClick on the Action that will receive SMS notifications:\nNavigate to Additional Notifications » Third Party / SMS:\nScroll down to the\n\"3rd Party Lead Matched Notifications (SMS)\"\nsection and choose the following settings:\n3rd Party Lead Matched Notifications\nSet to\nYes\nto enable SMS notification emails.\n3rd Party Lead Matched Template\nSelect the email template that will be converted into an SMS message. The recommended template is: \"member-lead-sms-notifications\"\n3rd Party Email Addresses\nEnter a comma-separated list of email addresses the email template should be sent to. For the purposes of this tutorial, we only want an email sent to the Email-To-SMS platform email address, including the member's phone number that the SMS should be sent to. Following our example, the correct format for this is:\n%%%sms_member_phone%%%@textmagic.com\nThe %%%sms_member_phone%%% variable used here will insert the member's phone number, stripped of all non-numeric characters (parenthesis, dashes, etc). So if the phone number of the member who receives the lead is 1-333-777-9999, entering the above email address will result in an email being sent to:\n13335557777@textmagic.com\nCopy Admin On This Email\nGenerally, it is not very useful for the Admin to receive a copy of this email as it is just for SMS notification purposes, so we recommend leaving this set to \"No\".\nOnce all of the settings have been chosen, click on \"\nSave\n\" to save the changes.  Repeat the steps above for any other Actions that should send SMS notifications as well.\nSetting Up a Unique Mobile Number to Receive SMS Messages\nIn some cases, members may have a Phone Number they want displayed on their profile or treated as their main contact number, but have a separate mobile number they would like to receive SMS notifications to.\nIn this case, edit the\n\"\nListing - Contact Details - Member\"\nor\n\"\nListing - Additional Details - Member\"\nforms (the forms filled out by members when they login to their account) to include a separate field for this purpose.\n» How To Customize a Form\nAdd a new field with the Variable Name\nsms_member_phone\nand this number will be used to send SMS messages rather than the number entered into the default\nphone_number\nfield found in the Contact Details form.\nHere's an example of the field being added below the phone_number field in the\nListing - Contact Details - Member\nform:\nDisable Lead Matched Notifications (SMS) Fallback\nThis setting controls whether the system should send an SMS to the main phone number if an SMS-specific phone number is not provided. So, if the SMS phone number is missing, the system will use the main phone number as a backup to ensure the notification is still delivered.\nIt can be found under Settings >> Advanced Settings >> Disable Lead Matched Notifications (SMS) Fallback:\nWhen the setting is\nOFF\n(default), the system will use the main phone number as a fallback if the member does not have an SMS phone number saved.\nWhen the setting is\nON\n, notifications will only be sent to the SMS phone number and will not fall back to the main phone number.\nHow to Verify if it was Set Up Properly?\nFirst, make sure to follow the Text Magic Tutorial:\nMake sure the allowed email was correctly added inside TextMagic, it should match the\nDefault Website Email\n:\nDouble-check that\n\"Yes\"\nwas selected for the\n3rd Party Email Addresses\nsetting.\nThe email variable \"\n%%%sms_member_phone%%%@textmagic.com\n\" was added the field,\n3rd Party Lead Matched Notifications:\n** Select the email template:\nmember-lead-sms-notification\n**\nMake sure that you are adding the proper input and settings here:\nOn the member Contact Details form, check that\nCountry Code + Area Code (\nif applicable\n) +\nPhone Number\nare being added:\nSend a message to test this functionality:\nFinally, access\nText Magic History Tab\n:\nhttps://my.textmagic.com/online/messages/sent\nIf the Lead Message appears under \"\nMessage\n\" it is because the system sent the SMS notification properly:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089976944/original/qeWIwEkiW2DcK3_7BkdZPZa_PcJpPrQwDg.png?1615732289",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127284412/original/9FcMq_LPsdgZijxU4DFOytsnJhZjTr56qA.jpeg?1687410542",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12092439242/original/Ugs0ZcV33p78h6v7hSqmpXqEPnpTSoyezw.png?1620669020",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12092439225/original/1P65umecX8b2TOr8KxdEZ4oPBqFz5Ach8g.png?1620668993",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089977408/original/WEt2kxoNk6KdxsslGM-bNvrk0rsfnaFniw.png?1615734067",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180225815/original/DFx557UVdwkWlB32elJyrUISWG3JClB-cg.png?1781124278",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12152408686/original/gUS34ZOaQBnpFdj2-AAbyX99kOaqRIU93Q.png?1731429801",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089977297/original/mtTsPWfmkw7U8b5kR0YPpcldXBzE76sNng.png?1615733621",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12092439256/original/Q_ZIFYryfS7ZIaQ5wlKsZv96MlXAafWOPw.png?1620669044",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089977826/original/DIn2gpzCA2pkW-N8rftvGGSVlSO_AeKWFQ.png?1615736009",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180225913/original/3wtxq9fnL6u7LRxM3h-bdjowiKGtb4bSOA.png?1781124487",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089977931/original/Y0DlKt5xSeIJbbIefIFw9ZDCw85cB1niYA.png?1615736471",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089977944/original/RAAQFatz7JbqDvU6VaYZVWlvRaxoR_sSfg.png?1615736549",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089978159/original/1wZ9ro8Rh1S7XFyCRpgammDskgK9i5Wfdg.png?1615737685",
+      "alt": ""
+    }
+  ],
+  "content_hash": "9762681ff061b7a24146982956264d771eb8e24017644230b9352b460116b9ee",
+  "fetched_at": "2026-10-19T01:26:39.809751+00:00"
+}

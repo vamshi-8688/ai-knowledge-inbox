@@ -1,0 +1,53 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000020258-verification-for-a-g-suite-account-gmail-for-email",
+  "title": "Verification For A G Suite Account (Gmail) For Email",
+  "text": "Verification For A G Suite Account (Gmail) For Email\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000020258\nG Suite is our recommended solution for 3rd party email platforms.\nNote that Google changes their workflow and design often, so the steps below may not be 100% accurate at the time of reading.  For the most up to date documentation from Google on this topic, reference their documentation here:\nhttps://support.google.com/a/answer/172171?hl=en&ref_topic=2705493\nTo verify a G Suite Accountfollow these instructions -\nGo to\nhttps://gsuite.google.com/products/gmail/\nand click on \"Get Started\":\nGoogle also provides a free service to have them help with the setup:\nSet up G Suite for your organization\n.\nVerification Process:\nNow it is time to add one of the ways provided by Google for the \"Verification Step\" -\n1. CNAME:\n2. TXT Record:\nLogin to the admin of a website and go to Developer Hub » cPanel Dashboard » \"\nZone Editor\n\":\n**Important Note:\nThe cPanel dashboard layout is continuously being updated, however, all the instructions presented in this article apply in the same way.\nWe recommend using the keyword search tool to find specific sections:\nInside the DNS Zone Editor click on \"\nManage\n\":\nAdd the records for the site:\nCNAME\n:\nTXT\n:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12075742390/original/-LpXY_LojjJOY7-MDzUwj2RbBA-uN-9E7Q.png?1585612229",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12075742585/original/7w71qu7EuENSurPeM684K9I7dhyECC1GuQ.png?1585612815",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12075742600/original/__hUCheTvHs74Tq4cPpVck3uDW8Of2UWhw.png?1585612868",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094923324/original/CehrXm86rDQOA0hH9gmCO1Bqn0UmtPbgTw.png?1625182100",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124667198/original/Cc6UdNTUXD9pxZFR03-_eSclogkQI7RgPA.png?1682605797",
+      "alt": "image"
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12075742697/original/Q3JvlXYp28R1BP-6axAdtG-JAbjk2EBnoA.png?1585613055",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12075742746/original/IcVfxU_xA7Zrm_B41IpI1F61E39COWHJUA.png?1585613189",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12075744487/original/6-XetKVm5aDXkSY3r7PIuXm50baUTw4J8g.png?1585619311",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12075744491/original/Qv03GWR40PgDcG3lrB3vIBZbyy1GoHFZoQ.png?1585619327",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12075744511/original/EkXsXvfjy7SU3JNZgBQf_bfSc1tJzQFIyQ.png?1585619353",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12075744512/original/V_Z4WnFRRLbPnuJa3DVxeWrGWSQObenSRw.png?1585619357",
+      "alt": ""
+    }
+  ],
+  "content_hash": "0c76b517eee7ffe8faa4d9ebe05c4d863e7a3fc145798cf50596b22f882560b4",
+  "fetched_at": "2026-10-19T01:22:33.242055+00:00"
+}

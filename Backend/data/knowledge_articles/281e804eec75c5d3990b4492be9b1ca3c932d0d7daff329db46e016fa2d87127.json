@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000034924-how-to-setup-member-logo-as-backup",
+  "title": "How To Setup Member Logo as Backup",
+  "text": "How To Setup Member Logo as Backup\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000034924\nIf a member does not have a profile photo, with this setting enabled the system will use the member's logo as a profile photo - and vice versa.\nNavigate to Settings >> Advanced Settings and search for:\nMember Logo As Backup\nDatabase Variable:\noverride_profile_photo",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12164647107/original/At0tUbMhxKOsQnwnIhhLnJkP8hKp_LDrPw.png?1753160794",
+      "alt": ""
+    }
+  ],
+  "content_hash": "aed1db9913244acbb27f7c0287486abcdf5b802bfdaf47f71c0ea3f42b9e20bd",
+  "fetched_at": "2026-10-19T01:25:20.205153+00:00"
+}

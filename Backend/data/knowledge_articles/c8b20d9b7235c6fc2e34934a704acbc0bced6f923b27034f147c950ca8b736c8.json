@@ -1,0 +1,69 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000100266-member-tags-tag-groups",
+  "title": "Member Tags & Tag Groups",
+  "text": "Member Tags & Tag Groups\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000100266\nMember Tags are designed to give the website owner more control over member management. With Member Tags, it is possible to add specific tags to members, making it easier than ever to organize and categorize them according to unique criteria.\nKey Features\nCustomizable Tags: Create and assign tags to members based on attributes, behaviors, interests, or any custom parameters.\nSmartlists Creation: Group members with similar tags to form dynamic smartlists, allowing for targeted communication and streamlined management.\nEnhanced Control: Easily filter, search, and manage members by tags, ensuring quick access to update member information as needed.\nImproved Engagement: Tailor interactions and marketing efforts by targeting specific groups, improving engagement and satisfaction.\nHow to Add Member Tags & Tag Groups\nGo to\nMy Members\nClick on\nSmart Lists & Tags\nMove to the\nMember Tags\ntab\nClick on the\n\"New Member Tag +\"\nbutton\nA pop up will show to enter the\nTag name\nand select a\nTag Group.\nEnter a Tag name\nSelect a Tag Group\nClick on \"Yes, Continue\" to add the tag\nActions\nOnce the Tag has been created, it can be deleted or edited. Hover over the\nActions\nbutton to delete the tag:\nEdit\nClick on Edit to change the name or reassign to a different Tag Group:\nFinding the Member Tag ID\nTo locate the\nMember Tag ID\n, navigate to the\nMember Tags\nsection in the admin panel. Each tag will be listed along with its corresponding ID number, which can be used for filtering and automation.\nTag Groups\nBy default, all websites include a default tag group named\nCustom Tags\n. This core group cannot be edited or deleted.\n.\nHowever, additional\nTag Groups\ncan be added for more granular control.\nTo add a Tag Group, follow these steps:\nGo to\nMy Members\n.\nClick on\nSmart Lists & Member Tags\nMove to the\nTag Groups tab\nand click on\n\"New Tag Group +\"\nActions\nTo delete a Tag Group hover over the \"Actions\" button and click on \"Delete\":\nA pop up will show when deleting a tag group to delete all associated tags or reassign them to a new tag group:\nEdit Tag Group\nIt is also possible to edit the tag group and change the name:\nHow to Add/Remove Tags\nMember tags can be removed or added individually or through bulk actions.\nBulk Assign/Remove Member tags\nGo to My Members.\nClick on Search Members.\nUse any of the available options to filter the results:\nMy Members » Search Members Overview\nChoose the\nAdd/Remove Tags\noption from the\nBulk Actions For Search Members Section\nAdd or remove a tag:\nSelect one or more tags to add/remove:\nAssign/Remove Tags to Individual Members\nGo to My Members.\nClick on Search Members.\nUse the\nQuick Edit Module For Members\noption and select the tag(s) to be added or removed\nAssign Tags to Member Imports\nIt is possible to assign a spepreventsag to each member import; this helps segmenting lists, prevent duplicates and allows the admin to organize each import into specific groups.\nSteps to assign tags during data ingestion can be found in the\nHow To Import Members Via CSV File\nguide.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169878025/original/N2taEO4AZ7hP9lv7f6v4ZNiI3arppSbkOw.png?1761971827",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169878103/original/U56xjKfHJFfFZHai_pGhN4Hh9pjBdJp7Dw.png?1761973023",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169878106/original/YsSJxWdxLSwnSPE29Mxezb7m5venx3S45g.png?1761973065",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169878116/original/MrJnbJUiZLu0_pLVkJ9BUxOq3L_vBH9uUA.png?1761973176",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169878117/original/QJsispL1iNGbYZFlP6utjfFrhxTzFeSr9A.png?1761973187",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169878145/original/xyqSnmnHSxcLlRqj9XeLVlC9DpdrUa2mag.png?1761973257",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169878168/original/pkAL8163TSY9LGz8cZ8bHHiL3nFrNGqpCg.png?1761973425",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169878176/original/v8YtVfikYvIrPcovHo0NtMbfHVosf2p4yg.png?1761973455",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169878183/original/ndbd_pF7bPIb04xUMgbAKXFBlmtGYzjVeQ.png?1761973497",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169878192/original/RAdUh6QrEgQP0UjGq8e1N0BoFpWggiqueQ.png?1761973530",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169878194/original/nnrJfgLWm25rHMUVER2Lz1vfyQV_eU9wrQ.png?1761973573",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12144651932/original/-SHa1BGVylB0gRzESNXgf8d0-7cjPIybzw.png?1718117908",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12144652369/original/f21-sXFwHCeaU5PhRfzWMMB5XwDBFul4KQ.png?1718118182",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12144652587/original/Bo_XZuoKPE3GpjSeFRMg1mt8xJt0cwdmjg.png?1718118296",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12144652762/original/fpmYrZRUSE9apr5gZf5QiDoD8jE3s8TjSw.png?1718118417",
+      "alt": ""
+    }
+  ],
+  "content_hash": "d67b069a5274d4fb58c472c34faa0eeec34e4c43d2df1127bd323405fe76e242",
+  "fetched_at": "2026-10-19T02:21:17.208867+00:00"
+}

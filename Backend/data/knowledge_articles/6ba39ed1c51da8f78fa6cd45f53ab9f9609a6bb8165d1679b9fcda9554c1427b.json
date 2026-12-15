@@ -1,0 +1,37 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000013793-connect-an-email-account-to-microsoft-outlook",
+  "title": "Connect An Email Account to Microsoft Outlook",
+  "text": "Connect An Email Account to Microsoft Outlook\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000013793\nThe instructions below provide a general outline of how to connect an email account created in your cPanel account to Microsoft Outlook 2016 (desktop application).  Connecting an account to other versions of Microsoft Outlook may look slightly different, but the general settings should remain the same.\nClick on File >> Add Account:\nSelect Manual setup or additional server types and click on \"Next\":\nSelect \"POP or IMAP\" and click on \"Next\":\nThe information for this step can be obtained from cPanel as shown in\nthis article\n.\nEnter the the following information:\nYour Name:\n(the name you want to display the email is from when sending emails)\nEmail Address:\n(the email address you created in cPanel)\nAccount Type:\nPOP3\nIncoming mail server:\n(the \"Incoming Server\" recommended for this email account in cPanel)\nOutgoing mail server:\n(the \"Outgoing Server\" recommended for this email account in cPanel)\nUser Name:\n(the full email address)\nPassword:\n(the password you used when creating the email account)\nClick on \"More Settings\":\nClick on the \"Outgoing Server\" tab and check the \"My outgoing server (SMTP) requires authentication\" checkbox, select \"Use same settings as my incoming mail server\" and click on \"OK\":\nClick on \"Next\":\nOutlook will run a test to make sure email can be received and sent using those credentials.  If it is successful, it should look like it does below.  Click on \"Close\":\nYou should then see a success message.  Click on \"Finish\" to complete the setup.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12008002886/original/blob1470076468785.png?1470076469",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12008002921/original/blob1470076516545.png?1470076517",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12008003129/original/blob1470076920040.png?1470076920",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12008003695/original/blob1470078147530.png?1470078148",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12008003206/original/blob1470077086072.png?1470077086",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12008003709/original/blob1470078166883.png?1470078167",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12008003264/original/blob1470077186912.png?1470077187",
+      "alt": ""
+    }
+  ],
+  "content_hash": "d4359a8744d32d283bd5aa51bea7ef7f3fbb0f45d36c6d870261a5c38970a94f",
+  "fetched_at": "2026-10-19T01:21:50.092543+00:00"
+}

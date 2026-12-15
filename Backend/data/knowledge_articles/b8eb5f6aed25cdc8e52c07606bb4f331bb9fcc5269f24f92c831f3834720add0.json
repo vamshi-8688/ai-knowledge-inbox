@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000049682-how-to-remove-the-leads-send-message-links-from-the-website",
+  "title": "How to Remove the Leads/Send Message Links from the Website",
+  "text": "How to Remove the Leads/Send Message Links from the Website\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000049682\nThis guide explains how to disable member-to-member messaging and remove lead generation forms from your website.\nDisable the \"Send Message\" Feature:\nThe first step is to prevent members from receiving messages and leads through their profile pages.\nNavigate to Membership Plans:\nGo to\nFinance → Membership Plans\n.\nLocate the membership plan you want to edit.\nClick\nEdit\n.\nDisable the Send Message Form:\nOpen the\nProfile\ntab.\nLocate the setting\nShow \"Send Message\" Buttons & Forms\n.\nSet this option to\nNo\n.\nDo the same on all of the Membership Plans.\nThen go to the Profile tab, find\n\"Make a Connection\" / \"Claim Listing\" Banner Position\n. Select \"\nHide - Do Not Display\n\" to hide the send message link.\nDo the same on all of the Membership Plans.\nAfter updating these settings, the messaging forms and buttons will no longer appear on member profile pages.\nImportant:\nRepeat this step for every membership plan that should not allow messaging.\nRemove the \"Get Matched\" Page\nLastly, it is also important to remove the Getmatched Page.\nGo to My Content >> Web Page Builder >> Locate the \"\nGet Matched\n\" page and click on\nDelete\n.\nOnce deleted, visitors will no longer be able to access the Get Matched page on the website.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180056221/original/WGyNQL36ZuohqG-72ZnSp36XtaIjOfzg0g.png?1780930646",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180056338/original/ZgbbQzdoknKp6uwP1aIIp7Cl57r2QNsO0A.png?1780930689",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180056482/original/QErxvULcrbSbHJBdLKUE-YNJn_ZudVC5hQ.png?1780930845",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180056661/original/emtcJkLUzw8tuQVkW7Jpy2YV932nQbfM5g.png?1780930944",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180056765/original/qbx_UFSqPNqEOQTIPWOOKnxG1h0wT5vlNg.png?1780931004",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180056942/original/aiLfolTOTya_a5Wc76fAA75DHAa8VX2GjQ.png?1780931121",
+      "alt": ""
+    }
+  ],
+  "content_hash": "950550adf62d97917f995812ed4e8128602b4187d0a361317b850c82c4db71ca",
+  "fetched_at": "2026-10-19T01:30:39.076710+00:00"
+}

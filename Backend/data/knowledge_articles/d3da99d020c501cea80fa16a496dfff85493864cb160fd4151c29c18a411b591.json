@@ -1,0 +1,85 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000102225-how-to-delete-a-member-through-the-api-using-zapier",
+  "title": "How to \"DELETE\" a Member through the API using Zapier",
+  "text": "How to \"DELETE\" a Member through the API using Zapier\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000102225\nThis article shows an example of how a Google Spreadsheet can be used to delete member data using the site's API.\nChecklist Before Moving Forward With This Example\n1) Make sure to generate a unique API Key using the documentation down below as a guideline. Please make sure to save the API Key in a safe place as it is not accessible after it has been created:\nHow To Generate an API Key\n2) Make sure to have a Google Spreadsheet ready. This spreadsheet should have at least one row of the member data information shown below:\nPlease note the following\nrequired\nfields in order to delete member data:\nuser_id\ncompany\nor\nfirst_name\n/\nlast_name\nto recognize who is being deleted\nConnecting Google Sheets with Zapier\nLog in to the Zapier\naccount and click on\n+\nCreate\nand click on\nZaps\n:\nor Click on Zaps\nClick on + Create then click on New Zap:\nClick on Trigger and search for Google Sheet:\nThe Trigger event should be set to \"New or Updated Spreadsheet Row.\" After logging into the Google account, clicking on \"Continue\" will proceed.\nSelect the Spreadsheet that has the member information with the respective Worksheet. If necessary, select a Trigger Column or leave as \"any column\" and click on Continue:\nClick on Continue with Selected Record. The Spreadsheet information will display as a preview:\nConnecting the API with Zapier\nA new set of options will appear, select the option for Brilliant Directories:\nThe Action Event should be set to \"Delete User.\" A Brilliant Directories account can be chosen if one has been used before, or a new account can be connected.\nIf this is the first time, click on Connect a new account and a popup will show up.\nAdd the\nwebsite URL\nand the\nAPI Key\n,\nand click\nYes, Continue to Brilliant Directories:\nOnce finished, click Continue.\nConfiguring the User Information\nClick on Continue.\nClick on the vertical dots and select Custom.\nSelect user_id. Hit Continue.\nZapier will display the question, 'Do you also want to delete the member's images?' Click 'Yes' if the images need to be deleted. We recommend selecting 'Yes' to avoid leaving unused images on the site.\nClick on Test Step:\nThe User is now deleted, click on Publish to have the Zap active.\nAdd a name to the Zap to find it easily:\nIf done correctly, the member will be removed from the website.\nClick on Transfer existing data if there is a need to delete the members right away. For automatic deletion, simply waiting a few minutes for the trigger \"New or Updated Spreadsheet Row\" to take action is all that's needed.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12152093443/original/WgjmzNmqqC1Jg44WNoNaMdVgTKVHsevnvA.png?1730859211",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149715372/original/IFqb_2Gl6MSr_sn5mI8HOeluIAr3VGauCw.png?1726762728",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149715300/original/w6uczFGeMLRqpd9dBmGzkuo4FPYSoeS7KA.png?1726762649",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149715295/original/0ksTQIwl9I_Es1ztkoa3hG6U8dG_ezaQDw.png?1726762630",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149196948/original/nZZXjY2yCyB6EscuKzQTJCn7s43jpjdV1g.gif?1725922583",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149715953/original/RMLfdTyU45RSX8GLR1r5vEuiygt6psSKoQ.png?1726763377",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12152093481/original/pT-9KAp833V2fnokCOgyoTCfUrW2JvMj6Q.png?1730859336",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12152093519/original/9qGiDLE-nfJ-4iebDRZNKVO8_8_oUNn8iQ.png?1730859378",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149197936/original/HbY9BUDAxqa5-u31-Gp34W4D-MEdmwtmXg.gif?1725924212",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12152093663/original/q5Psr9HF9o51FX6xvU5Ocli8VtXsfZFRYg.png?1730859766",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12152093696/original/Kxy3zLUqK3rsK-6TZIUscDol8ifjer6jCQ.png?1730859826",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12152093703/original/1J1ddlQXEBdWzfD_Er7cxoLoL-eIKbHTaQ.png?1730859874",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12152093762/original/KOJOrzlMBU_IBNdwg30e5z9c533oZXybQg.png?1730860177",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12152093917/original/11ShpXBveUE1rAJqaOqK5fJfSyh-pGt--w.png?1730860564",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12152093962/original/EihBl7nKS6ef_HpjDfIpPj51f4kzOTh0TQ.png?1730860701",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12152094257/original/EhuPPgPVwzk-Zq61i_7GSmNgEMX-3dc5mg.png?1730861535",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12152094142/original/CQ7u9kMXAjn_H9aXkBqSVT4OFNrFb0FVcA.png?1730861148",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12152095084/original/9judhwlZXjzMX1CIpnlGYKAtngGVfzHI0g.png?1730864393",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149720915/original/g0L337R9nxxuHQJgrXrN-9gqc6-XwghjmQ.png?1726769130",
+      "alt": ""
+    }
+  ],
+  "content_hash": "520923ac913c85b125586c0efffe37cff88c273216887385e494ef83033d6563",
+  "fetched_at": "2026-10-19T02:22:17.802541+00:00"
+}

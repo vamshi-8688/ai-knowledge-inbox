@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000057105-export-contacts",
+  "title": "Export Contacts",
+  "text": "Export Contacts\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000057105\nOnce the users of the site register for the newsletter, the admin can export a list of members that have successfully registered on the site. There are associated reasons for doing this, such as marketing campaigns, promos, etc.\nTo get started navigate to\nEmails >> View Contacts >>\nOnce in the contact list, at the top right corner will be the \"\nExport Contact Results\"\nbutton:\nAfter clicking the Export button, click on\n\"Yes, continue\"\nto confirm the export:\nFinally, a\nCSV file\nwith the member's information will be downloaded to the browser:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180358566/original/cSY0Q46m5Z8FkYxW-zlbu3GNbzU4S8Ng_A.png?1781314099",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180358564/original/LvBXo-klaVZxs_-4TFutvJxQo2P4uNcwmg.png?1781314077",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12145529638/original/lYlcL4_I5vUdr33xRFRNHRfjt66t5M0Yrw.png?1719524088",
+      "alt": ""
+    }
+  ],
+  "content_hash": "18451a6c2987d6c1e834ee9d8e88f5a7ffad333492d437f79e673c5ff11d99a5",
+  "fetched_at": "2026-10-19T01:33:24.501728+00:00"
+}

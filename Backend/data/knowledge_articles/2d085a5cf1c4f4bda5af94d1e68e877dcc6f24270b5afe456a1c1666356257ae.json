@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000055869-how-to-show-or-remove-banner-ads-from-the-member-dashboard",
+  "title": "How To Show or Remove Banner Ads From The Member Dashboard",
+  "text": "How To Show or Remove Banner Ads From The Member Dashboard\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000055869\nIf the\nBanner Ads\nare enabled on the site, the admin can control whether they are displayed or not inside the Member Dashboard for each membership plan by going to:\nFinance » Membership Plans » Edit\nGo to the Member's Dashboard tab:\nThen scroll down to the \"Additional Settings\" section » Show Banner Ads in Dashboard:\nIf the Banner Ads are set to\n\"Yes\"\n, they will appear\non the dashboard:\nIf it is set to\n\"No\",\nthey will be hidden from the dashboard but continue to display everywhere else on the site:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12172830938/original/bnXXMprXkAYtKmieFtv3eo70HNQCjLTesw.png?1767707267",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12172830965/original/qO2zWT0qmBidnXswubNbU3PDt1jr9vhkDw.png?1767707319",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12172831133/original/rV0yitdaT5HIW0gzvfPPWvEAkuMEGFDVIA.png?1767707441",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12092393403/original/G86Q_KjGP3S6X6IGsFKrAe2jbCRdUT2oUg.png?1620609860",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12172831057/original/jIHxK4mbiGpwjZACuD6XNdN35FIURBPnpg.png?1767707406",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12092393413/original/bkICASpUVxcE8jfaCtEW3W6CNyLbh-H2zw.png?1620609924",
+      "alt": ""
+    }
+  ],
+  "content_hash": "b476bb6af4e80c7637e787b322e534cefc0ee411aaaf647b56c9528bb9130f00",
+  "fetched_at": "2026-10-19T01:32:59.999481+00:00"
+}

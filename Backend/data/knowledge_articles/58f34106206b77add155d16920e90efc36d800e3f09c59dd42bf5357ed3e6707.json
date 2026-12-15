@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000033704-how-to-create-a-text-box-to-display-text-in-a-sidebar",
+  "title": "How to Create a Text Box to Display Text in a Sidebar",
+  "text": "How to Create a Text Box to Display Text in a Sidebar\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000033704\nThis article describes the steps required to add a new custom text box to a sidebar.\nTo create the text box, navigate to\nToolbox » Widget Manager\nand click the\nNew Widget\nbutton:\nName the widget, add the custom code in the tab corresponding to the code language, and click\nSave Changes\n:\nThis is a sample HTML code that can be used:\n<div class=\"module\">\n  <h3>\n    Interesting Facts:\n  </h3>\n  <p>\n    Both the short-term and long-term memory store information in chunks, but the former is limited. One of the easiest ways to ensure that learners store information in their long-term memory is to pair concepts with meaningful images. Research has found that this tactic increases recall better than when courses deliver information through aural or textual form. Visuals help people make sense out of the content and direct attention, increasing the possibilities that the learners will remember.\n  </p>\n  <p>\n    According to Dr. Lynell Burmark, education consultant who writes and speaks about visual literacy: \"...unless our words, concepts, ideas are hooked onto an image, they will go in one ear, sail through the brain, and go out the other ear. Words are processed by our short-term memory...\"\n  </p>\n  <p>\n    <a href=\"https://www.brilliantdirectories.com/\">Make the most out of your Site!!</a>\n  </p>\n</div>\nOnce the widget is saved, call it on the preferred sidebar. The end product:\nAdditional Information:\nToolbox » Widget Manager\nToolbox » Sidebar Manager\nHow To Setup Sidebars For Post Types\nHow To Add A Sidebar To A Static Page\nHow To Add A Sidebar To Homepage",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180359453/original/4OW7i9F4adO16q9TiiGmWL1t01D7XFeaRA.png?1781317616",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180359454/original/oFkMffG562msxsvIjw43hSVYNbmMmO8uNA.png?1781317664",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180359494/original/G-jfWCLC8Rv7PE4F-Hz553ztdVeH07zsfA.png?1781317955",
+      "alt": ""
+    }
+  ],
+  "content_hash": "3b7f868f7be7ac3cf9710d66ed961afabec5dea37e5f7edf84a03c61de70482c",
+  "fetched_at": "2026-10-19T01:24:45.608954+00:00"
+}

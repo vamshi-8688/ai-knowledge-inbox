@@ -1,0 +1,37 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000044521-google-website-translator",
+  "title": "Google Website Translator",
+  "text": "Google Website Translator\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000044521\nOverview\nGrowing and managing an international directory or membership website can be challenging… especially if the members and users speak different languages.\nThe Google Website Translator add-on will add a drop-down menu to the website, allowing users to select their language. Once selected, Google Translate will be used to translate the front-end of the website to the user’s selected language.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nGoogle Website Translator Add-On\nEnabling the Add-On\n1. Settings » Design Settings » General » Header Design:\nThis tool will appear in the header:\nTo revert the site back to the original language, use the \"\nShow Original\n\" button that appears at the top of the web page:\n** Google Translate won't show the default website language as an option in the drop-down because technically, there is no need to translate it since that's the main language of the website. **\nAdditional Functionality\nThe admin will be able to change the wording that displays instead of the usual \"Select Language\" by editing the text label\nselect_language_option_google_translate\n:\nBy default it will be blank making the \"Select Language\" appear, once the new text is added it will replace it:\nWith this add-on it is also possible to limit the languages available that can be translated. To do this, follow the steps below.\n1. Go to Settings » Advanced Settings, search for:\n»\ntranslate_languages\nEdit the languages here -\nSee the list of the languages using the link below:\nhttps://cloud.google.com/translate/docs/languages",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094237130/original/EwOHRdMc86WOblc0-P7rnGcaDKG-N2VyCg.png?1623969392",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12083729739/original/uJcLBWS5TvlMZ1zYtmjrplolwHaFVlywcw.png?1602852686",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12083729762/original/Xg0pOmLwotNYt_P8WjNVJ_mZj2N4e-2nUA.png?1602852710",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12083729823/original/mJIxGMqAun99mUXdoA5zWsk3Z2_4M9YcJQ.png?1602852778",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12095063049/original/v9Gia3zfaSWVFdzQOfO8OFAINI9BP2Evhw.png?1625513490",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12095063208/original/4vxxP4UxQFTGYFpW1ivHshYn1QNm_VIwVA.png?1625513967",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12095130784/original/5RnuOV9xtKTfuZTqPk-HkaVmkFxtEdiWYA.png?1625622206",
+      "alt": ""
+    }
+  ],
+  "content_hash": "56686abff5094c4ca807613023b0284aecb3ebee68e1ab81ff28ccf7289df80f",
+  "fetched_at": "2026-10-19T01:27:44.570539+00:00"
+}

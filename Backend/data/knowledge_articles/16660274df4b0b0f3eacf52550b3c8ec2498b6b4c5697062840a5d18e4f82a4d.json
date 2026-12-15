@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682663-how-to-add-3rd-party-commenting-tools",
+  "title": "How to Add 3rd-Party Commenting Tools",
+  "text": "How to Add 3rd-Party Commenting Tools\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000682663\nMembers of the site will undoubtedly post high-quality content that demands to be commented on.  Luckily it is effortless to add the ability for users of the site to publish comments on any kind of member post on the site - events, classifieds, photo albums, coupons, job postings, videos, articles, etc.\nBD Native Commenting System\nAdd native comment functionality to the membership website. Logged-in members will be able to leave comments on the website’s content and reply to other members’ comments. This website add-on eliminates the need to use a third-party solution, such as Disqus, and provides a seamless user experience.\nThere is a free add-on available, enabled on all websites.\nAll websites automatically have this add-on available:\nCommunity Comments Add-On\n3rd Party Commenting Tool\nTo add comments to a specific member post, first sign up for a commenting platform.\nDisqus\nis a popular option and used in this article.\nOnce an account has been created, a code will be provided to paste on the site wherever the admin would like the option to comment to appear.\nSee the\nDisqus Knowledge Base\nfor more information about this code.\nAdd Disqus\nOnce the code has been copied to the clipboard, log in to the Admin area of the site, and follow these steps:\nNavigate to My Content - Edit Post Settings\nLocate the post type to add comments to in the \"Edit Post Settings\" section and click on the \"Edit\" button for this feature\nOn the Detail Page Design tab, find the \"Comments Code\" area and paste the code from the commenting solution here:\nNow when navigating to a single post in a Membership Post (a single Video, single Article, single Photo Album, etc), the comments section will become visible and appear at the bottom of the page where users can now post comments.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127610478/original/tK0fsP3YZa_F8sat4q0cuwbay7LRhUKH8A.png?1687985671",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094088085/original/jFt7zE69OyO3rKvgVYtbrXqHDw8pcR_Hvw.png?1623756557",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167889072/original/gdG83HTnYOpPqa_DZQ8m843Adn1a1d8Pcw.png?1758593092",
+      "alt": ""
+    }
+  ],
+  "content_hash": "c8b5f850d373ca4908db3ca253fdd2c523a92d27bd58064437e6e4edff191c7f",
+  "fetched_at": "2026-10-19T01:19:16.377192+00:00"
+}

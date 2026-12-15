@@ -1,0 +1,45 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000056398-report-this-page",
+  "title": "Report This Page",
+  "text": "Report This Page\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000056398\nThe Report This Page add-on makes it easy to place a “Report This Page” button in any sidebar on the website. Website visitors can then report the page they are on to the website owner.\nBecause the “Report This Page” button can be added to any sidebar, all pages using that sidebar will have the button. This is especially useful for placing on member listings and posts.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nReport This Page Add-On\nEnabling the Add-On\nAfter activation of this add-on, its widget will appear on the Default Widgets list:\nThis means that this widget can be utilized anywhere the admin sees fit. In this example, we will be calling this widget on a\nPost Single Page\nsidebar.\nThis is how my feature details page looks like before any edits:\nTo utilize this add-on on a specific sidebar, I navigated to\nToolbox\n-->\nSidebar Manager\n--> Clicked \"\nEdit\n\" on Post Single Page:\nThen I conducted a search for the widgets name, dragged and dropped it to the list of active widgets and clicked\nSave Changes\n:\nOur new widget is now active!\nHow Does The Tool Works?\nWhen clicked on\nReport This Page\nbutton, a pop-up module will appear:\nWhen filled and submitted, a confirmation message will appear:\nWebsite owner can access these messages via\nEmails\n-->\nForm Inquries\n:\nThe admin will be able to differentiate Form Inquiries by checking its\nOrigin Form\nfield.  Inquiries that comes via Report This Page add-on will have the\nreport_post_form\nvariable name on it (as it is highlighted on the image above).\nThe admin will also able to know which page that this is reported on via\nOrigin URL\nfield (also highlighted on the image above).\nClicking on View Inquiry will display the full details of the message received:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12049168268/original/ADb3Gqx18_7V9WK_3b1SbxOqfBfRm7zteA.png?1554989999",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12049168459/original/JA_Y8akB_F6ccOKx2uY7n0oHROIK9X0bHw.png?1554990164",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12049168557/original/nRq4dg1jxY1yCQxDbJUNlrqOQgk7e_fKAA.png?1554990245",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12049168803/original/ZOO_SiOm6zfvjNIGQ18WArj6eqJ5ClZD_w.gif?1554990484",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12049168955/original/MZFmN3qrlj2e_ISJD0MI-P-B1Tn7RYfuAQ.png?1554990604",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12049169205/original/FgBlza1yNMDAxGCz_HD_f3zWqSQAKs6BWw.png?1554990792",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12049169335/original/FyR_2vcvNtJ9dt_R4q4mFzRO0Kya9r6-KA.png?1554990867",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12049170040/original/lQXt7g8e-lw7pHH4sqMEB-OPbROM55lljw.png?1554991426",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12049170116/original/FWD7ELsAoKl9mwR_Ff1BRIbO229A5OIDUg.png?1554991497",
+      "alt": ""
+    }
+  ],
+  "content_hash": "15d43ad74150ea821ea359aea1fd1c1805725f1658247e3c677c43f0a7b9f52c",
+  "fetched_at": "2026-10-19T01:33:06.660534+00:00"
+}

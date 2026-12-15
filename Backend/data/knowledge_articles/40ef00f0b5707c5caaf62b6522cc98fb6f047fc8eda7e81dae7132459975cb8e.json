@@ -1,0 +1,37 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000105772-quick-create-wizard-create-coupon-code",
+  "title": "Quick Create Wizard - Create Coupon Code",
+  "text": "Quick Create Wizard - Create Coupon Code\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000105772\nThis will trigger a 4 step wizard to create coupon codes if the\nEasy Coupon Codes\nadd-on is active\nCreate coupon code\nThe admin will need to enter the basic information for the new promotional code. The discount type can be Percentage, fixed amount or price Override.\nUsage Settings\nThe admin will be able to set timing, limits, and choose where this coupon can be used.\nSpecific Usage Types\nWhen selecting the Specific Usage type additional options will show to set the coupon code\nWhen selecting Enabled - specific cases these options will show to complete the setup\nFor more information about the coupon add-on:\nEasy Coupon add-on\nReview and Create Coupon\nFinal step before creating the coupon, the admin will be able review the details before creating the coupon code.\nFinally a success message will display once the coupon is created.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180021321/original/BZ2x3Lu1obTR6NnvvNKttUEP2pceg4fHow.png?1780873264",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167279799/original/GGxoJijQbULGaZYFWN0RdsGRuU27HzJe1A.png?1757536097",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167279832/original/SDq8CAjgim3Nq513SwxupHTdvzHIp7vkSg.png?1757536164",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167279900/original/73lA45fgxIurmurA7jdeKmrI_2J-zG0eLA.png?1757536279",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167279977/original/cTrXEIwKQ4_zuMZxZrpAP6nC8m9AwzOmiw.png?1757536364",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167280046/original/eU8JYcIdJ9MXEsGwxZ1XaXh_6Wye_Dl9Hg.png?1757536473",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167280093/original/ktmuS61FTPsQ5cudnLhGhHQPGK8OV44i0A.png?1757536511",
+      "alt": ""
+    }
+  ],
+  "content_hash": "13438fea1d00dff7da14eac61871483e22d6e3842e39459bca5ec4e3548a8b06",
+  "fetched_at": "2026-10-19T02:23:47.864291+00:00"
+}

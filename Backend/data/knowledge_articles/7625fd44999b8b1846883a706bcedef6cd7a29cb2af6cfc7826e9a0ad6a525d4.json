@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000047896-developer-hub-htaccess-file",
+  "title": "Developer Hub » HTACCESS File",
+  "text": "Developer Hub » HTACCESS File\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000047896\nAn .htaccess (hypertext access) file is a directory-level configuration file supported by several web servers, used for configuration of site-access issues, such as URL redirection, URL shortening, access security control (for different web pages and files), and more.\nBecause of the sensitivity of this file, edits should only be made by someone familiar with server-side configuration.\nIncorrect changes can cause the website to stop loading\n.\nBefore Editing the HTACCESS File\nThe .htaccess file is powerful but easy to break. Even a small typo\ncan make the entire website inaccessible\n. For that reason:\nAlways save a copy of the current .htaccess content before making any changes.\nOnly make changes when absolutely necessary.\nIf unsure about a directive or configuration rule, please consult a qualified developer.\nAccessing the HTACCESS File\nGo to\nDeveloper Hub\nClick on \"\nHTACCESS File\"\nFrom this screen, the current file contents can be viewed and edited if needed.\nRestoring the Default File\nIf issues arise or a reset is required, the Restore Default button can be used to revert the file to its original version.\nBefore restoring, it is strongly recommended to copy and save the current content into a .txt file for reference.\n.htaccess file\ncode area.\n\"Save Changes\"\nbutton.\n\"Restore Default\"\n.htaccess file button.\nWhen This Tool Should Be Used\nMost website owners will not need to edit the .htaccess file. Edits should be considered only when:\nA server-level configuration change is specifically required.\nThe impact of the modification is fully understood.\nA backup of the current file has been created.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180160067/original/qKGvK0_9j0MSXCzR1Xn2QrOABSWrIzYCTw.png?1781041510",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180160225/original/86Gs0AJ_4f_KX6ki2R6ajloNacDDmq4uhw.png?1781041674",
+      "alt": ""
+    }
+  ],
+  "content_hash": "762e6578a22ccb6e97d68c5aeb2163dbd869cf052ee7850ce38ae8f95c6e0930",
+  "fetched_at": "2026-10-19T01:29:39.286225+00:00"
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000686290-adding-a-video-above-the-fold-of-the-homepage",
+  "title": "Adding A Video Above The Fold Of The Homepage",
+  "text": "Adding A Video Above The Fold Of The Homepage\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000686290\nFirst, hide the entire first section by navigating to\nSettings >> Design Settings >>  Search Box / Call to Action >> Hide Entire Section\n:\nAdd the video as Custom Homepage Content. To start this process, navigate to\nContent >> Webpage Builder >>\nEdit\nHomepage\n:\nAdd the Video using the Coding Icon < >\nIn order to make the video larger and match the width of the rest of the elements in the homepage, replace the width and height:\nAlso make sure to remove or add a different Title H1 and Subtitle H2:\nThe last step will be to call this section as custom homepage content. To do this navigate to\nSettings >> Design Settings >> Homepage >> Select Content to Display >>\nSelect:\nCustom Homepage Content\nNow you can Visit the Site, the end result is the video above the fold:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089359575/original/cCSXlUBmHOjXyySLo1Yx0vmbLaqPRD7ifA.png?1614440575",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12086114456/original/m43mTlCWd9YwxOTmMN7c-Oh2ocKIC2dyOw.png?1607562745",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089359716/original/_SqD-pxTclcooURZN6ui5sinJeISpL7jVQ.png?1614441210",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089359719/original/T-UMDwQ-qQFa7WvL08CJxD0cjHPLsx_3Sg.png?1614441219",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089359703/original/25CjKIh7uId3_osf0IYar9QgbY1KlRcCjQ.png?1614441128",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089359755/original/XUJ03z6yHWFnMf4zcPcpfCHCKVybrdbBDA.png?1614441383",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089359816/original/PIzx4nqQAfTedHvGYzxmpkE7w4RPmweJMA.png?1614441550",
+      "alt": ""
+    }
+  ],
+  "content_hash": "079155eead2ef212ed0749a062f3135d9732805b4fea5f7db7e6bfa1f2d746f4",
+  "fetched_at": "2026-10-19T01:19:24.256706+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000069919-how-to-add-tag-arrays-to-post-detail-pages-and-about-section-of-a-member",
+  "title": "How To Add Tag Arrays to Post Detail Pages and About Section of a Member",
+  "text": "How To Add Tag Arrays to Post Detail Pages and About Section of a Member\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000069919\nThis article explains how to add or delete tags without the need of editing the code within the widgets.\nBy default all Brilliant Directories sites include the following tags:\n<img><h1><h2><h3><h4><h5><h6><b><p><span><ul><ol><li><strong><font><em><br><iframe><u><hr><blockquote><tr><th><td><thead><table><div>\nTo modify them please follow these steps:\n1. From the Admin Dashboard navigate to Settings >> Advanced Settings.\n2. In the search field type the word \"tag\".\n3. Edit the allowed tags by adding or deleting tags.\n4. Save Changes.\nNote\n: To include new tags in already published posts and member's about me section restore the\nDetails Page Design\ncode or manually change it. To learn more about this refer to the following article\nReset Member Post Types To Default\n.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090276579/original/GCqJ47sqBiMqzbK5oY2CzWZeuYk0WKbv0A.png?1616331420",
+      "alt": ""
+    }
+  ],
+  "content_hash": "d54d9e7ee0a397116b5052918be0c08afac7c90b5454ecfefb430cbade5b228e",
+  "fetched_at": "2026-10-19T01:37:36.882930+00:00"
+}

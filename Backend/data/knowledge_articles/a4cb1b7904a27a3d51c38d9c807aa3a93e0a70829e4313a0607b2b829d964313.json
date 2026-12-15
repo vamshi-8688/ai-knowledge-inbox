@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000099791-add-a-bot-to-the-robots-txt-file-ahrefs-example-",
+  "title": "Add a Bot to the Robots.txt File (Ahrefs Example)",
+  "text": "Add a Bot to the Robots.txt File (Ahrefs Example)\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000099791\nA Robots.txt file controls which web crawlers are allowed to access a website. This article demonstrates how to allow a third-party crawler using Ahrefs as an example.\nAdding a Web Robot to the site\nTo allow a third-party crawler, add the appropriate directives to the Robots.txt file.\nThe\nROBOTS.TXT\nfile can be accessed through:\nNavigate to Developer Hub.\nSelect Robots File.\nThe following example allows the Ahrefs crawler. Add these directives to the beginning of the Robots.txt file:\nUser-agent: AhrefsSiteAudit\nAllow: /\nUser-agent: AhrefsBot\nAllow: /\nSelect\nSave Changes\nto apply the update. In this example, Ahrefs will be allowed to crawl the website.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12143087681/original/YHig6LDjnMelLMI-YLVtl7TuXxmQUiCxWw.png?1715393863",
+      "alt": ""
+    }
+  ],
+  "content_hash": "21378175a5ea78a695d43b70204a168eba5a1f133dfbc909b70c2270a22533ca",
+  "fetched_at": "2026-10-19T02:20:49.291336+00:00"
+}

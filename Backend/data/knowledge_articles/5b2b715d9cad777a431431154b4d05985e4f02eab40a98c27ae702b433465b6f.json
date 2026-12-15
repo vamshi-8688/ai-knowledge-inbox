@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000073080-side-by-side-pricing-plans-how-to-display-on-web-pages",
+  "title": "Side-by-Side Pricing Plans: How to Display on Web Pages",
+  "text": "Side-by-Side Pricing Plans: How to Display on Web Pages\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000073080\nWebsites powered by Brilliant Directories have a default pricing page that utilizes the basic webpage text editor to display membership plans in a modern, vertical format. This, however, requires users to scroll down the page to compare plans.\nThe Side-by-Side Pricing Plan feature provides an alternative horizontal column layout for the pricing page, making it easier to compare the membership plans.\nWhat It Looks Like By Default:\nWhen using the Side-By-Side Pricing Tables, the information can be updated and edited via the\nPricing Page Menu\nToolbox » Menu Manager » then edit/customize the\n\"Pricing Page Menu\"\n*\nThe Pricing Page menu is\nnot\nautomatically updated according to the Membership Plan settings. Manually edit the text that will be displayed here via the Menu Manager.\nHow To Add This To A Web Page:\n1.\nGo to Toolbox » Menu Manager »  Find the \"Side by Side Pricing Menu\" and h\nover over the ACTIONS button and click on the Copy to Clipboard option. Then paste the copied shortcode for this menu directly into a web page.\n2.\nPaste the copied shortcode and add it to an existing web page or create a new one in the\nContent »  Web Page Builder\nsection of the admin.\nAdditional Information:\n»\nHow To Create A New Static Page\nWhen editing the Pricing Page Menu in the Menu Manager, manually add/edit or remove plans\n:\nHow To Link Membership Plans To The Pricing Tables\n.\nAdditional Information:\n»\nSimple Style Guide For Pricing Table Elements\n»\nHow To Control The Width And Size Of Each Pricing Table",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12087520494/original/c6opO5c5taLQC5cGuSWXWPSRH1bRe1WfbA.png?1610747409",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180541620/original/HctVOcZtMgkvWRY1taTvRRHSAvVBq5fRBw.png?1781642054",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180541634/original/lMSeW_w-MNtV63OzN66BEOk6_7zsYWrrig.png?1781642114",
+      "alt": ""
+    }
+  ],
+  "content_hash": "7897fe868d22b54dc84468d087fb1ea11357c00915f2f770e059a9f7c14a1b79",
+  "fetched_at": "2026-10-19T01:38:43.462399+00:00"
+}

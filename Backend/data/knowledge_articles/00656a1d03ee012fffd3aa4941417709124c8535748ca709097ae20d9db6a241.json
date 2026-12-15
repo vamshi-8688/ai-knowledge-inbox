@@ -1,0 +1,69 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682638-members-only-content",
+  "title": "Members-Only Content",
+  "text": "Members-Only Content\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000682638\nDistributing information online has never been easier. But with technology comes new challenges, such as protecting the premium content or confidential information.\nThis add-on provides full control over who can access the website’s content by requiring designated “members” to log in before being able to view the premium and protected content.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nMembers-Only Content Add-On\nEnabling the Add-On\nSome websites find it beneficial to only show the content of the directory to other members of the directory.  We have a very simple way available in order to make this sort of functionality active.\nThere are 2 main areas the admin can protect and set as MEMBERS ONLY:\nWeb Pages\n/\nDisplay Options / Members-Only Page\nMember Posts\n/ Always Show Content\nFind out below how to activate these settings for different needs.\nWeb Pages\n/ Display Options / Members-Only Page\nA\nlogin will be required to view the page selected.\nGo to: My Content - Web Page Builder and Select the page that will only be available to members:\nOn the right sidebar settings, check the \"Protect This Page\" and select the Only Allow Members so non-members can not see this page. Finally, click on \"Save Web Page\". Next is\nthe option to select which members get to see the page:\nNow select which type of members are allowed to see this certain page:\nThe pages that are already members only will have this show up:\nImportant Note:\nIf a page is \"Members Only\" by default the Advanced Option \"Apply NoIndex, NoFollow\" will always be selected, search engines can only crawl publicly available pages.\nMember Posts\n/ Always Show Content\nA\nlogin will be required to view the post selected.\nGo to: CONTENT >> EDIT POST SETTINGS >> Select the member post\nthat will only be available to members:\nOn the first tab \"General Settings\" choose the option that best fits for the website:\nNo Selection\n- This is the default option, it will show the complete content to everyone.\nProtect Search Results\n- This option will not allow members that do not have access to this feature see the results or the details of the post.\nProtect Detail Pages\n- This option will show the search results and on the member's profile but if they wanted to see the details of the post it will not allow them unless signed in.\nImportant:\nThe\nMember Listings\nPost Type only shows one option:\nProtect Search Result Pages.\nTo protect the rest of the pages the Members Only options can be found in the Membership Plans section.\nWhen a post is set to members only, they are easy to identify:\nMember Listings\n/ Profile Page / Contact Page / Review Page\nThe Member Listings Member's Only settings are available per Membership Plan, to find these settings go to:\nFinance > Membership Plans > (select the plan you want to set up) > Edit > Search Visibility > Member's Only Access:\nProtect Profile Page\n-\nThis option will show the search results but it will not allow non signed-in members to see the member's profile page.\nProtect Contact Page\n- This option will make the contact page a members-only page, members will need to be logged in to contact a member within the website.\nProtect Write a Review Page\n- This option will make the submit a review option for a member's profile a members-only page.\nNOTE: If the profile pages are protected, but the search results are available for non-registered users, the phone number will also be hidden from the search results to protect the member information on this page as well.\nThe phone number will also be hidden from search results pages for\nInactive\nor\nPast Due\nmembers\n:\nAlso, if the Contact Page is protected for a member, when a unregistered user tries to contact the member through a post post they will see this message:\nImportant\n: The membership level \"\nCan Unregistered Visitors View These Members?\n\" will override the settings above:\nIf there is a custom widget preventing this setting from working properly, the system will display the name of the custom widget:\nAlso, if a visitor or a restricted member goes to a members-only page they will get this warning which will have a link for them to sign in:\nIf the member is registered, but their status is Not Active, this will be the message that will display:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12097949772/original/vbWMMXp0AcWdFwsMYSthTQg6tBXC5n_sag.png?1631143518",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12097949779/original/dsM2-Up0ZqbnKfYv_6bW7BKkXsHpoPxJHQ.png?1631143539",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12097949261/original/3tX_l7tsSBs6ho-hz2NM9t-BJx34xuh0yg.png?1631142177",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12097949278/original/30LDmCFoQXVLAxgDGo7j9SkLoC3z7oKZHg.png?1631142290",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12102359178/original/Phlx8qLll1F0UXdM60IuNhkCbvHyz6QDsg.png?1639499892",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12097949442/original/ns1OuK0TjmJv-mvrwKrm4URXtKQybpn5BA.png?1631142842",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12097949431/original/_QpitTOLc_5n530zw2VQ73fOHLEnW-xaoQ.png?1631142800",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12097949586/original/ZoDWNOIehzDz8Jhfz2FO8n49tWAN3ku1iA.png?1631143156",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12097948665/original/Dhq0qGZz2dkwv2dnxV8UUpoW7cNHPoSu6g.png?1631140581",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12110618256/original/UN9kiOCAffBci14-Lv1ZosjMN-bnUmcsjw.png?1655821307",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12111061792/original/R4Lt0_uaEF-1q7wavdq3WBtAxyC57IV3vQ.png?1656609568",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12097949477/original/x0mpQef9RlUgjiOPPD_F0skpVldDkPaZXA.png?1631142921",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12098194566/original/KEmP4_0EOR9vKcHX_53MR7dqUP24TsxwUQ.png?1631639616",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12066712375/original/kt6xCClOiROZ1ilUTzxwZiUunhVjHw8xcw.png?1577199370",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12066712391/original/xXQ9ug3SRQS1ivUJ3FyB0xlSlhQZkh0yNw.png?1577199399",
+      "alt": ""
+    }
+  ],
+  "content_hash": "f5f8d316752e4ae24f65c13d5906bac0930dd8f978905b407406948fbe2448f5",
+  "fetched_at": "2026-10-19T01:18:51.360835+00:00"
+}

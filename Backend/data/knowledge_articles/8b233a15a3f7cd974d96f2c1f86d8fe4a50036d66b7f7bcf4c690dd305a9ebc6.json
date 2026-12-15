@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000005701",
+  "title": "Media Manager | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nSection: My Content\nMedia Manager\nMy Content » Media Manager\nThe Media Manager helps keep all of the images and files being used by the Admin neatly stored in one place.    Within the Media Manager, the administrato...\nCreating a Folder in Media Manager\nCreating folders within the Media Manager keeps images organized by page or event. The process takes two steps.      1. Open My Content > Media Manager a...\nHow to Rename Images & Files from the Media Manager\nTo rename an image or file inside the Media Manager, follow these steps:     1. Open My Content > Media Manager.              2. Locate the image or file...\nHow to Delete Images & Files from the Media Manager\nTo delete an image or file that is not being used by the website, follow these steps:  Open My Content > Media Manager.             Locate the image or f...\nMedia Manager Lazy Load\nWhen the Media Manager holds a large number of images, a lazy-load option appears within the manager. Two controls are available:             Load More  Loa...\nUpload Files With A Unique Name To Leverage Browser Caching\nWhat is Browser Caching?     When someone visits a website, one of the biggest factors in how smooth the experience feels is how quickly the pages load. One...\nUsing Stock Images: Photos by Pexels, Pixabay, Stock Icons and Giphy\nSearching for royalty-free images is available through the Media Manager's stock library.      Open My Content > Media Manager and click Stock Libra...",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "abec548ef1a54432d71ab8c1a2992c54338ea996e9c68892327a99b097eec1e8",
+  "fetched_at": "2026-10-19T01:13:34.097803+00:00"
+}

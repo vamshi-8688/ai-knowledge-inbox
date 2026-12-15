@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000040712-02-02-18-software-updates",
+  "title": "02/02/18 - Software Updates",
+  "text": "02/02/18 - Software Updates\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000040712\nWe made updates to several Default Widgets this week. If you have customized any of these widgets and would like to update your customized widget, you can find the latest code in the corresponding Default Widget. Please remember that if you have a custom version of any of these widgets, our latest updates have not been pushed to your website.\nUpdates:\nWe fixed an issue which was affecting the new Live Design Tool.\nWe fixed an issue which was affecting the normal behavior of the Tabs when a site member deletes a photo album feature.\nWidget Involved:\nBootstrap Theme - Account - Feature Header",
+  "images": [],
+  "content_hash": "3539f5b24b34cfdf8968d560324eaf3eb639d5a7df5aad9742d9c3dfd1a8b41a",
+  "fetched_at": "2026-10-19T01:26:44.046912+00:00"
+}

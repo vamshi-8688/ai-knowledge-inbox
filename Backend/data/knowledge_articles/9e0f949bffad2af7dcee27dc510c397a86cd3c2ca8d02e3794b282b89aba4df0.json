@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000108451-how-to-export-a-widget",
+  "title": "How To Export a Widget",
+  "text": "How To Export a Widget\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000108451\nExporting a widget provides direct access to its underlying code, including the HTML, CSS, and JavaScript. This is useful for reusing the widget's code outside of the platform or for development purposes.\nTo export a widget, navigate to\nToolbox\n>>\nWidget Manager\nand click on\nExport\nunder the\nActions\ndropdown:\nThe export button can be also found within the widget's details:\nOnce clicked, the widget code will be exported in the following format:\n<!-- ------------------ HTML --------------------- -->\n{html}\n\n<!-- ------------------ CSS ---------------------- -->\n<style> {css} </style>\n\n<!-- ------------------ JS ----------------------- -->\n<script> {js} </script>\nThe exported code is divided into three clearly labeled sections:\nHTML\n— the structure and content of the widget\nCSS\n— the styles applied to the widget, wrapped in a\n<style>\ntag\nJS\n— the JavaScript logic of the widget, wrapped in a\n<script>\ntag\nEach section can be used independently depending on what part of the widget code is needed.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12178783180/original/KamXUW0i80HUV84bs0QiKeYVos8-nw2CVQ.png?1778590050",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12178783334/original/PfvhiPUoqqMEOsZoe1sH-YqYj20WhNZb5A.png?1778590214",
+      "alt": ""
+    }
+  ],
+  "content_hash": "a54f139e02d0fe3cce52b62d3d10b57984d7349f2dc0f581aae1731cbebe5ded",
+  "fetched_at": "2026-10-19T02:26:38.454377+00:00"
+}

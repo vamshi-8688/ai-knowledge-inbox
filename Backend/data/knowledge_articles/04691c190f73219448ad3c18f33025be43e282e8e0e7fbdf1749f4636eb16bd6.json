@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000081625-account-dashboard-activate-site",
+  "title": "Account Dashboard: Activate Site",
+  "text": "Account Dashboard: Activate Site\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000081625\nWhen logged into the Account Dashboard, all licenses that have been purchased but are not yet activated, will display on the\nReady to Activate\ntab.\nInactive / Archived Sites Section\n– Displays websites that are not currently active and require activation or restoration.\nSite ID Badge\n– Displays the unique Site ID assigned to the website.\nStatus Label\n– Displays the current site status (e.g., Archived) along with the archive date when applicable.\nWebsite Name\n– Displays the internal website name.\nWebsite URL\n– Displays the primary domain associated with the website (if available).\nPlan Label\n– Displays the associated subscription plan (e.g., Lifetime Plan).\nAdd-Ons Indicators\n– Displays active add-ons associated with the website (e.g., VIP Add-Ons Club, Instant Business Records).\nCreation Date\n– Displays the original website creation date when available.\nActivate Site Section\nActivate Site Button\n– Initiates the site activation process for websites eligible for activation (e.g., Lifetime Plan sites).\nActivation Process\n– Re-enables the website and makes it accessible under the associated plan configuration.\nRestore Site Section\nRestore Button (Dropdown)\n– Initiates the restoration process for archived websites.\nRestore Process\n– Reinstates the archived website to active status, preserving previous configuration and associated data where applicable.\nThere are two reasons an account will have\nWebsites to Activate\n. The first reason is it's a brand new, recently purchase license that has not yet been activated.\nThe second reason is a previously-active website has been converted into a credit because it has not been actively used for a long time, or the license owner requested it be converted to a credit.\nActivate Site\nCredits related to a license that has never been used for an active website will not have a backup of a previous website associated with it.  In these cases, the purple button will have a single option: \"Activate Site\":\n*Clicking on this button will launch a new website.\nCredits Related to a Previously Active Website\nWhen a previously active website is converted to a credit, a full backup of the site is made first, and will be available for up to one year from the date it was converted to a credit.\nIf a credit is related to one of these websites, the green button will be a dropdown with the following options:\nRestore Website from Backup\nChoosing this option will re-launch the website exactly as it was before it was converted to a credit.\nLaunch New Site\nChoosing this option will delete the backup of the previous website and launch a brand new website. Select this option if the previous site is no longer needed and a brand new website should be launched instead.\nUpgrade Existing Site\nThis will use any back up saved on file.\nLaunch New Website\nSelect from any of the available themes (optional).\nContact Support\nChoosing this option will allow the site owner to submit a support ticket for additional assistance.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175413416/original/Atos1H1LLVJ17_fWHmGp6k7f_tyTtYHBHg.png?1772508138",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175412896/original/f_MF5SQw92ziSnMjyf9ukFbm-SD1artgBQ.png?1772507147",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175413381/original/WUVeyMAXsjej2gKyxeVdLzrj3PpGbke3IQ.png?1772508110",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175413424/original/LpGaVyll8ZjsHSDl6uqmMI6PmvI7N9ZQ5g.png?1772508219",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175413517/original/iUFJHZFtM12_q_5JkX5BPQieuSU69H4WAQ.png?1772508279",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175413690/original/7o-RYP1cy5NfXPhEZ6Pi9W2oXPj5-aHZvQ.png?1772509016",
+      "alt": ""
+    }
+  ],
+  "content_hash": "eb509940baf7533b4a828f35c77ee0eb50b960db87f7429123ea74197c566267",
+  "fetched_at": "2026-10-19T01:43:58.835023+00:00"
+}

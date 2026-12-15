@@ -1,0 +1,45 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000065187-how-to-add-a-hero-section-on-static-pages",
+  "title": "How to add a Hero Section on Static Pages",
+  "text": "How to add a Hero Section on Static Pages\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000065187\nIt is now possible to add a hero section on a static page like the one showing on the homepage of the site.\nTo learn how to add a new static page first, please follow this article:\nHow to Create a New Static Page\nAfter the static page has been created, the option to add a\nHero Section\ncan be found on the second tab:\n-\nEnable Hero Section\n: This option controls the activation of this section and the mobile view. Select Yes in order to reveal the settings to include the Hero Section on the static page.\nHero Section Settings:\n- Hide \"Below Header Banner Ad\":\nIf banner ads are active on the site, select this option to hide the below header banner ad from the page.\n- Hero Image -\nThis section will provide the option to upload a background image to the Hero Section. The admin can control the overlay color, overlay visibility, padding above and below the section, text width and hero image alignment.\nAdditionally, it shows the option to configure the Background Image Behavior:\n- Text Settings -\nChoose the font size, weight and font color with these available settings. Also, it is possible to add additional content that will render under the H1 and H2 of the Hero Section.\nThe selected options will be reflected on the H1 and H2 added here:\n-\nCall-To-Action (CTA) Button\n: This option allows the admin of the site to include a button that will link to another page from the site or an external link. Check the image and points below for more information.\n1.\nCTA Link URL:\nAdd the link URL where the user will be redirected.\n2. CTA Link Text:\nEnter the text to be displayed in the CTA Link Text.\n3. Button Color\n: Select the color of the CTA button. To learn more, click on this article\nDefault Button Link Colors\n.\n4. Button Size\n: Choose the size of the button to display. Available options are: Normal, Large & Extra Large\n5. Open Link in New Tab:\nClick on the checkbox to open the link in a new tab instead of loading the page on the same one.\nHere  is an example of a static page showing a Hero section with a CTA button and  no overlay color:\nThe Hero Section Option is also available when turning search results pages into a static a page.  To learn more about this, please refer to the following articles:\nAdding SEO Content To A Specific Member Search Results Page - Turn Dynamic Pages Into Static Pages\nHow To Turn Posts And Post Categories Search Results Pages Into Static Pages",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181972617/original/rNQxao9ZjfkTwzB4l91l_2sIdqDybGxS1w.png?1783981093",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181972639/original/EQDIrQVVVNy_u7i4fvVnsF87ViQlPYddiw.png?1783981116",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181972657/original/jDwvzxtvcC4eW_VSE2CZugdGKvyPxsxxeQ.png?1783981150",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124820769/original/UyFT14PsNzzRvlb1LLAzI_XLUaRbJvAX8w.png?1682976739",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124820773/original/sYra-DiZ6k0UQrTpalUSdnG3aKX7ym1nRA.png?1682976753",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124820777/original/bzRisq4lu_FsKXU3E5c6X9W4TCRQ6b9cPA.png?1682976764",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124820873/original/_uhguS-oGwTb-nZw7UB71NP4Cw-fRaBuHg.png?1682976844",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124820892/original/YV1EKjSiQH0tnO-EuVU6avwXuSQO2kAvbQ.png?1682976867",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12125282502/original/HPgv1zw-s6z6ko-kG9uUzp7mbUaKCSAbCw.png?1683751891",
+      "alt": ""
+    }
+  ],
+  "content_hash": "3a19e99b8202c27d85d27237d7d1d85da80de8ef53f825db94bc2e25bcd4293a",
+  "fetched_at": "2026-10-19T01:35:40.013422+00:00"
+}

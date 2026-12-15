@@ -1,0 +1,41 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000686294-adding-custom-rotating-banner-ads",
+  "title": "Adding Custom Rotating Banner Ads",
+  "text": "Adding Custom Rotating Banner Ads\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000686294\nRotating banner ads can be added to different areas of a Brilliant Directories website, including sidebars, headers, footers, homepage sections, and content areas.\nThere are three rotating banner widget sizes available:\nAvailable Banner Types\nBootstrap Theme - Banner - 250_250 Rotating\nRecommended for sidebars.\nBootstrap Theme - Banner - 300_250 Rotating\nRecommended for sidebars, headers, and footers.\nBootstrap Theme - Banner - 970_90 Rotating\nRecommended for headers and footers.\nDisplaying Banner Ads\nBefore adding rotating banners, make sure\nBanner Ads\nare enabled on the website.\nAdding Rotating Banners\nTo add a rotating banner to a sidebar:\nGo to\nToolbox → Sidebar Manager\n.\nSelect the sidebar where the rotating banner should display. The appropriate sidebar depends on the page where the banner will appear.In this example, the rotating banner is added to the\nMember Search Results\nsideba\nIn the\nAvailable Widgets\nsearch box, search for\n\"rotating\"\n.\nDrag and drop the appropriate rotating banner widget into the right-hand column.\nSave the sidebar changes.\nEditing a Rotating Banner\nAfter adding the rotating banner widget to a sidebar, the next step is to configure the images that will rotate and the URLs they will link to.\nGo to\nToolbox → Widget Manager\nand search for the rotating banner widget that was added to the sidebar.\nFor example, if the\nBootstrap Theme - Banner - 250_250 Rotating\nwidget was added, search for that widget and click\nCustomize\n.\nThe rotating banner widget contains three primary elements that can be customized:\nRotation Interval\nControls how often the banner changes images. The default value is\n3000 milliseconds (3 seconds)\n.\nBanner Link\nThe\nhref=\"#\"\nvalue defines the destination when the banner is clicked. Replace\n#\nwith the desired URL.\nExample:\nCopy\nhref=\"https://www.google.com\"\nBanner Image\nThe\nsrc\nattribute specifies the image displayed for that banner slide.\nSelecting Banner Images\nUpload the banner images to the\nMedia Manager\n.\nRight-click the uploaded image and select\nCopy URL\nto copy its file path.\nAdding and Removing Banner Images\nReturn to the rotating banner widget and replace the existing\nsrc\nvalue with the URL of the uploaded image.\nBy default, the widget includes four banner slides.\nAdditional slides can be added as needed, and existing slides can be removed if fewer banners are required.\nThe widget's appearance can also be customized by editing the\nCSS\ntab. This can be used to adjust dimensions, colors, spacing, and other styling options.\nAdding Additional Banner Slides\nTo add another rotating banner, duplicate one of the existing banner items and update its image and link.\nCopy\n<div\nclass\n=\n\"item\"\n>\n<a\nhref\n=\n\"#\"\n><img\nsrc\n=\n\"http://placehold.it/970x90/000000/00fffa?text=Banner+1\"\nalt\n=\n\"Banner 1\"\n></a>\n</div>\nEach additional banner uses the same structure.\nRemoving Banner Slides\nTo remove a banner, delete the entire\n<div class=\"item\">...</div>\nblock associated with that image.\nThe examples below demonstrate how the widget code changes as banner slides are added or removed.\n[Keep the three existing code examples exactly as they are]\nAdding a Rotating Banner to the Footer\nA rotating banner can also be displayed in other widgetized areas of the website, such as the footer.\nTo do this, customize the\nBootstrap Theme - Footer\nwidget and add the following shortcode where the rotating banner should appear:\nCopy\n[widget=Bootstrap Theme - Banner - 250_250 Rotating]\nThis embeds the selected rotating banner widget in the footer.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12131563790/original/OjiZRkRUV7Ld7RaAM_hPsaHYjXL4nPKPDg.png?1695172578",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12122192315/original/1E8jURXQyOXXl00S2MLx7B8I8C_hxW4NCg.png?1678118564",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12122192899/original/KNFM-Z2kmH89-aqUOWU8m5TAVLZRJ6aOMA.png?1678119095",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12122193243/original/CWhZqfEY31qK1awg-eVB7FN1Eog0sRMmeg.png?1678119310",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12122193545/original/OfDKZGd1Qvp5syfgEkhBg5Ls6C69bL1I9A.png?1678119503",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12122194578/original/dPz2Z1l4P_8S4oiFqiCdGXM6pRwb5Hd7xQ.png?1678120469",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12122194576/original/Rp2kdnVKIhixZQJlR5E2TBrEppeZrC1PkA.png?1678120469",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12076994996/original/tbS2PZeqhYCXAExak7TMOMiK19UNYVRHQg.png?1588703334",
+      "alt": ""
+    }
+  ],
+  "content_hash": "c49983e565a32b6984f8418c26e530ab501e76dd50b8bdd74472c6c7275f48ae",
+  "fetched_at": "2026-10-19T01:19:25.908084+00:00"
+}

@@ -1,0 +1,101 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000046630-design-settings-button-colors",
+  "title": "Design Settings » Button Colors",
+  "text": "Design Settings » Button Colors\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000046630\nButton Colors\nThis article reviews the available button colors for the website, the colors set here will affect all the buttons with that specific CSS class, across the entire website. The available CSS classes are:\nPrimary, Success, Info, Warning, Danger, Default\nTo edit these colors navigate to\nSettings\nDesign Settings\nGeneral\nButton Colors\nVisual Guide of the Button Colors\nButton Corner Style\nThe available options are\nRounded\n,\nSquare,\nor\nCircle\ncorners:\nRounded Corners\nSquare Corners\nCircle Corners\nPrimary Button Background & Primary Button Text\nSuccess Button Background & Success Button Text\nInfo Button Background & Info Button Text\nWarning Button Background & Warning Button Text\nDanger Button Background & Danger Button Text\nDefault Button Background & Default Button Text\nBookmark Favorites Button Settings\nThese settings are part of the\nBookmark My Favorites Add-On\n.\nEnable Bookmark Counter\nFavorite Icon\nFavorite Icon Active Color\nFavorite Icon Disabled Color\nHow To Identify What Button is Used in the Front-End\nButtons are used throughout your site for a wide variety of functions, making it difficult to document every instance where a specific button appears. Instead of attempting to list every location, this guide focuses on helping users identify which button is being used by examining its class in the front end. By inspecting a button's class, it can be determined which color scheme or design settings apply to it.\nFor those unfamiliar with the inspect tool, this resource provides a quick overview:\nHow to Use Inspect Tool in Any Browser\nPrimary Button\nThe class\nbtn-primary\nis applied to this button. Below is an example from the front end:\nSuccess Button\nThe class\nbtn-success\nis applied to this button. Below is an example from the front end:\nInfo Button\nThe class\nbtn-info\nis applied to this button. Below is an example from the front end:\nWarning Button\nThe class\nbtn-warning\nis applied to this button. Below is an example from the front end:\nDanger Button\nThe class\nbtn-danger\nis applied to this button. Below is an example from the front end:\nDefault Button\nThe class\nbtn-default\nis applied to this button. Below is an example from the front end:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134516961/original/iS6QaqDqkkqMdnGth-EJlEYncdCDvtWB-A.png?1700102885",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134517130/original/iT1YWH2zGYbubhqZ_C6Kvv4YPccZ2QDmWA.png?1700103612",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134516994/original/tV-9pRn_OqWvxeM2fvc5YOpQJxi31z9p_g.png?1700103081",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134517069/original/8E2K-tFtA5HD-9vXAWKXSIg_R3lYiDKxoQ.png?1700103257",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134517096/original/KKv2g2yN-Icu-vUGp6Ai9y0KyXv-E0apxg.png?1700103340",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134517145/original/l6CW6PZv8E75Ub3-QKIwCwlD-_7Mlin_3Q.png?1700103702",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134517155/original/jqrLJn2JSN6n5eL5vCZOOu2lvgtT7_gOJQ.png?1700103753",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090698749/original/HU5huJBBcEbLWTvT6XcR9l-U-5I22EGJxg.png?1617154220",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090698756/original/OFZZ58Ma4iJgwGYOiRCXXfeBMtdPARJhWQ.png?1617154235",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090698758/original/IeZUtxrBJZtl9h8uDdFLsHkDYtbdZsvudA.png?1617154251",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090698783/original/AB0t5yU0CUrFR-yplHZ4JGx4kQGbSMgO7Q.png?1617154335",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090698791/original/7Q81i41MSSoTVPuoxxvVarGebzbw28a8mA.png?1617154348",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090698794/original/2Yovelm2tFe-giIygywcWCdDbx4IY632nw.png?1617154367",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090698901/original/Zrsm5emqIrOlOvuk0LSRB02FNRfx7uktJQ.png?1617154859",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090698892/original/ijs2b5PEeVSZsN0il9LSfNN29zj8LiC6bQ.png?1617154849",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090698834/original/L8bcJqlZ90GlbQh9bjTov_fGyUEwVX1Xdw.png?1617154564",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090698848/original/M1EmfI8GK79YMVHdRX__7QKlUk45vgFqFg.png?1617154604",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12156022284/original/I7ZbpgCGoFbEmwCDSoOjpmFyrWzcvgtSEg.png?1737993497",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12156022399/original/EY9t6NpiJoQTeb86k84Wt7fTbSsCV3pk9Q.png?1737993593",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12156022458/original/cFMmCdX3OZvTV-9h_HMaUfTDP0O5FGXJ3w.png?1737993624",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12156022627/original/Eg4wM8gNgLyspNcnEAAkEcunjVqxWB2eVQ.png?1737993727",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12156022650/original/dSjHPE93grpgIKK9FpL_1I84vKCHlLf9bA.png?1737993753",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12156022665/original/eCW7vDKLCYPaY_5R7H3jo-RhqM8AzF7Jyg.png?1737993762",
+      "alt": ""
+    }
+  ],
+  "content_hash": "2c2f2802c0adb0b49bf000970205bc748151a80541ebbe1220870b9939f09bae",
+  "fetched_at": "2026-10-19T01:28:53.488146+00:00"
+}

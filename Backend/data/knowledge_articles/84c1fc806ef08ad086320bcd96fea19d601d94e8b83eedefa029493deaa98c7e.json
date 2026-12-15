@@ -1,0 +1,45 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000051938-rss-feed-for-posts",
+  "title": "RSS Feed for Posts",
+  "text": "RSS Feed for Posts\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000051938\nThe RSS Feed for Posts add-on will automatically generate and dynamically update RSS feeds for all post types on the website.\nPosts types (articles, classifieds, events, properties, etc.) will have their own RSS feeds that will always be kept up to date in real-time as content is published to the website. This add-on will also have an all-inclusive RSS feed which aggregates all published posts.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nRSS Feed For Posts Add-On\nUsing the Add-On\nTo see\nALL\nof the website posts in an RSS feed add\n/rss\nto the end of the website URL:\ne.g., yourdomain123.com/rss\nThe RSS feed for a specific post type, is done by adding\n/rss\nat the end of the post type link:\ne.g., yourdomain123.com/articles/rss\nThe admin can grab the URL directly by going to\nMy Content - Edit Post Settings\nand copying the URL from here:\nThe admin can also get as specific as possible with the RSS feed as long as that result is available within the website for that post type. If the admin wanted to show all the articles with the word \"sample\" in the title, add the URL like this:\ne.g., yourdomain123.com/articles/rss?q=Sample\nOr for the articles that belong in a certain category:\ne.g.,\nyourdomain123.com/articles/rss?q=&category[]=Category+1\nThe admin can simply go into the website, do a quick search within the feature and grab the URL that is given, simply copy from the\n?q\nand add it to the end of the /rss to make it more detailed.\nTo learn more about this, please read this great third party article:\nhttps://www.w3schools.com/xml/xml_rss.asp\nBy default, this\nRSS feed will show 10 posts\n, to increase the limit add this parameter at the end of the URL.\ne.g.,\nyourdomain123.com/articles/rss?limit=50\nThe\n?limit=\nwill tell the RSS feed how many posts to show at a time.\nRSS Feed Title\nThe title of the RSS Feed will render the text from the\nRSS Feed Title\ntext label\n:\nRSS Feed Title\nSystem Variable: rss_feed\nHowever, if this label is empty the\nRSS Feed will render the\nWebsite Name\nfrom the\nGeneral Settings\n:\nRSS Images\nThe post images from our default RSS feeds are not included by default because they are not compatible with some readers.\nAs a solution to this, we created an alternate RSS feed URL\n/rss-image\nThe includes the post image in the feed data. This way website owners who rely on the feed to also fetch the post image will have a method to do this.\nThere are 2 feed URLS:\nDefault\n: without post image data\n/rss\ndomain.com/rss\ndomain.com/post/rss\nImages\n: with post image data\n/rss-image\ndomain.com/rss-image\ndomain.com/post/rss-image\nOnce this add-on is installed the Meta Tag for the RSS feed will add this automatically, letting Google know that the site has an RSS.\n<link rel=\"alternate\" type=\"application/rss+xml\" title=\"My New Website RSS Feed\" href=\"http://www.YOURDOMAIN123.com/rss\" />\nThe admin can change the Title of the RSS by editing the text label\nrss_field\nas shown below, by default the title will be 'RSS Feed':\nRSS Excluded Content\nThe RSS Feed will include the same posts that appear in the search results. This means that only the\nPublished\nposts will be added,\nUnpublished\nposts\nwill not\nbe included.\nPosts that are publicly accesible and not restricted by the\nMembers-Only Content\nfunctionality will appear in the RSS Feed. P\nrotected\nposts\nwill not\nbe included.\nXML File Tags\n<\ntitle\n> (post tite-le)\n<\ndescription\n>\nthe\ntag is\nstripped at 250 characters\n(post snippet)\n<\ncontent\n> (full post)\n<\nmedia\n> (repeats the post image URL data)\nPost RSS Notes\nThe RSS feed follows specific rules based on the functionality of different post types. These rules are designed to ensure that each post type displays information as expected when included in the feed.\nEvents\nThe\nstart\ndate/time is included for Event posts.\n[Date in Website's Date format], [Time in website's time format], [UTC Timezone]\n-- [Rest of the post content]\nBlog Post\nWhen the RSS feed is created for blog posts it will use the\npublished\ndate.\nIn the system, that is the form variable:\npost_start_date",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12113857982/original/tbwb-jSB-_s_y6s5R3cL5bJzoeLZIfQQmQ.png?1661994577",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153796700/original/nGT8ulPia96lwMiSnkLF4mD-uJRQ9U_CZg.png?1733849211",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153796704/original/6lzQDBi_4kSYfHKnp9_bjIOngS5XSnL4HA.png?1733849217",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153796848/original/GU7Nqm1VXkDWRS8I7MczX1EysZ6eJFJNJg.png?1733849291",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153796851/original/ewUde60J_dMYwV_Iq3kF2AaNpCjn3qBoKA.png?1733849295",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12113476220/original/J5Pyjya0AjVIsia43T5-8A9Ix15slyFhNQ.png?1661289729",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12125565362/original/PRF50gCAZQYCwA_D7Q0ohzGatDKQEcxpVQ.png?1684290595",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12126541895/original/R2ceg48tW0D_vW-0-t8EGz-cL_ToChRPkg.png?1686104878",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12152904632/original/Gz2Pu4_yFuFmsenKjEpTtjRiBGNAeoK3nQ.png?1732207826",
+      "alt": ""
+    }
+  ],
+  "content_hash": "60180cdc36e04781feb6efc7fa4ada44d071738b4ffd3340d296413c17776e92",
+  "fetched_at": "2026-10-19T01:31:34.108202+00:00"
+}

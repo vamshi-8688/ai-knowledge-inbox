@@ -1,0 +1,69 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000086306-member-credits-system",
+  "title": "Member Credits System",
+  "text": "Member Credits System\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000086306\nIncentivize members to take action by rewarding them with credits and preserve revenue by issuing credits instead of processing refunds.\nManually assign credits to member accounts or give credits to members automatically after signup or an upgrade. Credits take the form of the website’s primary currency and can be used as payment for future purchases on the site.\nEasily add or deduct credits from specific members and quickly identify which member payments were made with credits – all from the website’s admin area.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nMember Credit System Add-On\nHow Credits work\nAvailable credits will\nautomatically\nbe used for the member’s next payment(s)\nCredits work for all purchases (renewals, upgrades, lead & post purchases, etc.)\nUsing the Add-on\nWith the Member Credits System add-on, admins can manually add or deduct credits from individual member accounts as needed.\nCredits can also be automatically added to a member’s account after they sign up or upgrade to a new plan.\nFrom the member’s perspective, credits can be used as a form of site currency to access features or make purchases, depending on how the system is set up.\nImportant\nLocate the setting\nenable_credit_system\nand ensure that it is turned on:\nAdd & Deduct Credits\nGo to\nMy Members » Search Members\n(1) and search for the member (2):\nSearch for the member that will receive or be deducted credits then click on Actions > Payment History:\nOn the member’s\nTransactions\ntab, click\nCredits\n(1), then\nAdd Credit\n(2). A\nDeduct Credit\nbutton also appears there when the member already has a credit balance:\nA pop-up form will open with the following fields:\nCredit Options:\nShows\nAdd Credits\nor\nDeduct Credits\n, depending on which button was clicked.\nCredit Amount\n: Add the numerical value of the credits that will be applied or deducted using the website currency.\nInternal Note\n: Add a note for internal use, for future reference.\nAutomatically Add Credits After Signup Or Upgrade\nGo to Finance > Membership Plans > select the plan > Edit:\nUnder the\nSign Ups & Upgrades\ntab, scroll down to the 5 credit options:\n1.\nDisplay Available Credits Inside Member's Dashboard?\n: If YES, the member will see the credit balance inside their member dashboard on the billing details page.\n2.\nReward Credits to Assign After Sign Up:\nEntering a value greater than $0 will assign credits to this member after successful sign-up. There is a checkbox with the option to only assign credits when referred by another member.\n3.\nReward Credits After Successful Membership Plan Change:\nEntering a value greater than $0 will assign credits that will be added to the member’s account after they change to this plan from inside their member dashboard area.\n4.\nAssign Referral Credits to Members Who Refer New Sign Ups:\nIf enabled, an input field on sign-up pages to enter a referring member's ID number:\n5.\nCredits Assigned to Referring Member:\nEntering a value greater than $0 will add credits to the\nreferring\nmember's account for new member sign-ups who use the referring member ID number.\nImportant Note:\nCredits can't be assigned or awarded for \"completed tasks\" like filling out forms, publishing posts or uploading documents, etc.\nCredits for Digital Products\nIn combination with the\nSell Digital Products & Services add-on\n, the admin will have two additional fields in the Digital Products form:\nCredits to Add After Initial Purchase (1):\nBuyers will receive this credit amount one time after initial purchase. Leave blank if no credits are granted.\nAllow Use of Existing Credits for Purchase? (2):\nSelect 'Yes' to allow buyers to use existing credits towards this purchase, or 'No' to require the use of a payment method.\nSearch For Members with Credits\nTo look for members that have credits available in their profile go to\nMy Members » Search Members\n(1), open\nTransaction Types\n(2), tick\nCredits Available\n(3) and click\nSearch Members\n(4):\nMember credit balances can also be included in a member export: select the\nmember_credit_balance\nfield when exporting from Search Members. See\nExport Member Data\n.\nCredits History\nFor the member to see the available credits, the\noption\nDisplay Available Credits Inside Member's Dashboard?\nneeds to be set to YES (1) in their Membership Plan:\nThese members will be able to see the number of credits available in their Billing Information section (1) and see the historical usage of the credits in the\nCredits History\ntab (2).\nThe\nPayment History\n,\nSubscriptions\nand\nCredits History\ntabs only appear when the advanced setting\nEnable Member Account Billing History\n(\nenable_member_billing_history\n) is turned on.\nLog in as a member >Account > Billing Information\nCredits Usage\nAvailable credits will\nautomatically\nbe used for the member’s next payment(s)\nCredits work for all purchases (renewals, upgrades, leads, digital products, post purchases, etc.)\nThis means that the next purchase that this member tries to process will automatically use the credits available.\nIf the amount of credits cover the full amount of the renewal, upgrade, post or lead purchase it will automatically be deducted.\nExample #1\nA member has 3.00 in credits and wants to publish an article that costs 1.00. The\nReview Order\nwindow shows that 1.00 of the 3.00 available credits will be used (1), so nothing is due (2). The remaining 2.00 in credits stays in the member's account:\nIf on the contrary, the amount is not enough to cover the full amount of the purchase, the system will use the available credits to cover a part of the total cost and the remaining amount will be charged to the credit card on file.\nExample #2\nA member has 0.50 in credits and wants to publish the same 1.00 article. All 0.50 of the available credits will be used (1), and the remaining 0.50 is due now (2) and charged to the credit card on file:\nCredit Transaction Types\nSelect the types of transactions where member credits can be applied. If an item is unchecked, member credits will not be used for those types of transactions.\nMEMBER CREDITS: Select Transaction Types Credits Can Be Applied To\nVideo Walkthrough",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186368621/original/6hItUvU2BywVmRYnSxWuSwp1CJkA0k_vpw.png?1791331931",
+      "alt": "The MEMBER CREDITS: Enable Credit System setting on the Sign Ups & Billing tab of Advanced Settings, with its toggle set to ON (1)."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186368622/original/eZ0LuMn6nsctg5i4KbucGxS0VQSPib7OdQ.png?1791331932",
+      "alt": "Search Members (1) under My Members, with the Search Name, ID, URL or Email field (2) used to find the member."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186368623/original/Gcwjle13b3DIkamEMBkqaGkPQeRM6vFwdg.png?1791331934",
+      "alt": "A member's Actions button (1) open on Search Members, with Payment History (2) highlighted."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186368624/original/H8gDrhJIgM5fz87aAtcJVsK_kKERGSd92w.png?1791331935",
+      "alt": "The member's Transactions tab with the Credits button (1) and the Add Credit button (2) above the Credit History Log."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186368625/original/3IF4T3Ni6kb2X0J7pDVEPZE2iYYfM7x64w.png?1791331936",
+      "alt": "The Add Credits from Member window with the Credit Options (1), Credit Amount (2) and Internal Note (3) fields."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186368626/original/u6gUgzYK9ydbWB_BHEhZLq9tRoJQ1x_yEw.png?1791331937",
+      "alt": "Finance (1), Membership Plans (2) and a plan's Edit button (3) in the admin."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186368627/original/gSArgyvpkxTs-hQe2EUeL6TsNxDPhR2fSA.png?1791331938",
+      "alt": "The five credit options on a membership plan's Sign Ups & Upgrades tab, numbered 1 to 5."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186370613/original/cH5qLr4PMKXeznNMQE9lSj6ulhYS-t3VcQ.png?1791335123",
+      "alt": "A sign-up form with the Did Someone Refer You? Enter Referral ID Below field highlighted."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186370612/original/Pb2izv9p88vQhtbDVLR6x9_gZCVcX8y9AQ.png?1791335122",
+      "alt": "The New Website - Digital Product form with Credits to Add After Initial Purchase (1) and Allow Use of Existing Credits for Purchase? (2)."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186368629/original/XPWGJ_CRsLzGYPk0lm0T3ae5hKMpQpjJOg.png?1791331941",
+      "alt": "Search Members (1) with the Transaction Types filter (2) open, Credits Available ticked (3) and the Search Members button (4)."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186729914/original/NsxNLR3r12aOrUKbGOGnKz0QCD87pmsZzw.png?1791925178",
+      "alt": "The plan setting Display Available Credits Inside Member's Dashboard? with Yes selected (1)."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186729580/original/bktvr7Wy5T1RaA_-tw76QXMUYnDFtBUCpQ.png?1791924900",
+      "alt": "A member's Billing Information page showing Credits Available of 3.00 (1) and the Credits History tab (2) listing each credit change with its running balance."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186729581/original/P0B1tUoXIegcKXEKw2htplwoFqE0Uf7U3w.png?1791924902",
+      "alt": "The Review Order window for Add a New Article where 1.00 of 3.00 available credits will be used (1) and 0.00 is due now (2)."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186729585/original/WAjTRG2hGiyGcTWcrp6dcsKFDOBjKkFKfw.png?1791924903",
+      "alt": "The Review Order window for Add a New Article where 0.50 of 0.50 available credits will be used (1) and 0.50 is still due now (2)."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186368630/original/s2XI08rCRg3Ot2EbqV0G7kdoDnmr-PBwPA.png?1791331943",
+      "alt": "The MEMBER CREDITS: Select Transaction Types Credits Can Be Applied To setting with each transaction type ticked (1)."
+    }
+  ],
+  "content_hash": "d64c8f32c17bd61beaf550c3fe0c2c868f2c7e2cae110e18d136063a0cbf19c3",
+  "fetched_at": "2026-10-19T01:45:47.631452+00:00"
+}

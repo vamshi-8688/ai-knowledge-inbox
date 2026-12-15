@@ -1,0 +1,89 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000042159-settings-general-settings-localization",
+  "title": "Settings » General Settings » Localization",
+  "text": "Settings » General Settings » Localization\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000042159\nThis article covers the Localization tab found under General Settings, including all available options and configurations.\nVisual Guide of Localization and Currency Settings\n1. Primary Country\nSelect the country that the system will fall back on or will be recommended to users for their locations:\nIt may be necessary to check the country settings in the Finance section:\nFinance » Payment Gateways » Additional Settings » Billing Address Countries\n2. Default Website Language\nThis setting controls the language used for 3 different pieces of functionality in our platform.\nThe Google Recaptcha Keys:\nSet Up reCaptcha - Brilliant Directories Quick Start Guide\n.\nThe Google Location AutoSuggestions. Find examples of these autosuggestions here:\nBenefits And Limitations Of The Google Maps API For Locations\nThe Events Calendar:\nEvents Calendar\nNOTE: Recaptcha and Google Maps have their own lists of supported languages; if the default language selected for the site is not supported on their end, the language for that tool will default to English.\nList of Supported Languages for Automatic Website Translation\nar-AE (Arabic)\nbg-BG (Bulgarian)\nbn-BD (Bengali - Bangladesh)\ncs-CZ (Czech)\nda-DK (Danish)\nde-DE (German)\nel-GR (Greek)\nen-AU (English - Australia)\nen-GB (English - Great Britain)\nen-US (English)\nes-MX (Spanish)\nfr-FR (French)\nfi-FI (Finnish)\nhe-IL (Hebrew)\nhi-IN (Hindi)\nhu-HU (Hungarian)\nhr-HR (Croatian)\nid-ID (Indonesian)\nit-IT (Italian)\nja-JP (Japanese)\nkk-KZ (Kazakh)\nko-KR (Korean)\nmn-MN (Mongolian)\nms-MY (Malay)\nnl-BE (Dutch - Belgium)\nnl-NL (Dutch)\nno-NO (Norwegian)\npl-PL (Polish)\npt-BR (Portuguese - Brazilian)\npt-PT (Portuguese)\nro-RO (Romanian)\nsr-SR (Serbian)\nsv-SE (Swedish)\nth-TH (Thai)\ntl-PH (Filipino)\ntr-TR (Turkish)\nvi-VN (Vietnamese)\nzh-CN (Chinese - Simplified)\nzh-HK (Chinese - Hong Kong)\nzh-TW (Chinese - Traditional)\nIf the language selected is available in the Supported Languages for Automatic Website Translation list, and the\nUse same language for text labels and email templates\noption is checked, the system will automatically translate the text labels and the email templates to the selected language. To view the full list of supported languages, please check the available language options. If the selected language is listed, the site will display the corresponding\ntext labels\nin that language.\nAny place in front-end of the site that is using text labels will start displaying in that language, like shown below:\nAs the sections like header menu or main menu are not utilizing any text labels, their translation must be done via the Menu Manager.\nThe text direction for the site can be set using the Advanced Setting, \"\nText Direction\n\":\nSystem Variable: text_direction\nSelect \"\nRight to Left\n\" if the language of the website should be read from the right side of the page to the left.\n3. Time Format\nSelect the format to display time values on the frontend of the website with this setting:\n4. Date Format\nChange the way the date is displayed throughout the website with this setting:\n5. Website Time Zone\nThe system will suggest the time zones depending on the \"Primary Country\" selected above.\nThis setting will set the time for:\nThe Time in the admin panel, which is important for the website activity tracker to keep track of all changes at the right time.\nThis will also set the website time, so any post that expires on a certain date and time will make sure that it expires based on the right time zone.\nNOTE: The time zone may need to be adjusted for Daylight Savings Time (make sure the timezone matches the GMT time difference)\n6. Hour of Day to Collect Recurring Payments\nSelect the time to collect the recurrent payments. Billing processes will be scheduled within one hour of the selected time. This setting is synced with the selected website timezone.\n7. Display Website Timezone When Publishing a Post\nThis setting controls the display the website's timezone for posts, this appears underneath the date and time pickers on the forms that have these fields.\nIf selecting \"\nYes\n\" an additional field will appear to add a custom text:\nAdmins can enter custom text that will display as the timezone below time and date fields when members publish a post.\n8. Distance Format\nThere are two options for this setting;\nMiles\nor\nKilometers\n.\nThis setting will make sure that when visitors search for the professionals on the website the correct distance measurement is displayed.\ne.g: Say a visitor searches for\nlocation X\non the site, and there are no members in\nlocation X\n, but there is one in\nLocation Z\n.\nLocation Z\nis W miles/kilometers away from\nLocation X\n. Based on this setting when the visitor does a search our system will display the member's distance from location X to Z in either Miles or Kilometers.\n9. Location Search Suggestions\nThese settings go hand in hand; however, if \"Only Search Primary Country?\" is set to \"No\",  the \"Primary Country\" setting doesn't really have a purpose:\nThe \"Primary Country\" setting basically tells the system what country the website is targeted to.\nThe \"Only Search Primary Country?\" setting, when set to \"yes\" will instruct all the location modules on the site to only prompt autosuggestions for locations in that country.\nIf this is set to yes, we would also recommend following these instructions to localize the search:\nHow To Localize Searches\nNote:\nThe system will use the primary country of the site as the \"region\" when getting the info if the location from Google maps.\n10. Block Traffic by Country\nControl traffic from specific countries only as needed, primarily to reduce spam. Aggressive blocking may impact SEO rankings on Google. If unsure, leave setting blank.\nThis requires the add-on:\nBlock Website Traffic by Country\nCurrency\nThese settings control how the website displays and processes currency, including the symbol, format, and placement - ensuring consistency for both admin and member transactions.\nList of Supported Languages for Automatic Website Translation\nAOA - Angola Kwanza (Kz)\nARS - Argentine Peso ($)\nAMD - Armenia Dram (֏)\nAWG - Aruba Guilder (ƒ)\nAUD - Australian Dollar (A$)\nAZN - Azerbaijan New Manat (₼)\nBSD - Bahamas Dollar (B$)\nBHD - Bahraini Dinar (.د.ب or BD)\nBDT - Bangladesh Taka (৳)\nBBD - Barbadian Dollar (Bds$)\nBYN - Belarusian Ruble (Br)\nBZD - Belize Dollar (BZ$)\nBMD - Bermudian Dollar (BD$)\nBOB - Bolivia Boliviano (Bs.)\nBAM - Bosnia and Herzegovina Convertible Marka\n(KM)\nBWP - Botswana Pula (P)\nBRL - Brazilian Real (R$)\nGBP - British Pound (£)\nBND - Brunei Darussalam Dollar (B$)\nBGN - Bulgaria Lev (лв)\nBIF - Burundi Franc (FBu)\nKHR - Cambodia Riel (៛)\nCAD - Canadian Dollar (C$)\nCVE - Cape Verde Escudo (Esc)\nKYD - Cayman Islands Dollar (CI$)\nXAF - Central African CFA Franc (FCFA)\nCLP - Chilean Peso ($)\nCNY - Chinese Yuan (¥)\nCOP - Colombia Peso ($)KMF - Comoros Franc (CF)\nXPF - Comptoirs Français du Pacifique (CFP) Franc(₣ or CFPF)\nCDF - Congo/Kinshasa Franc (FC)\nCRC - Costa Rica Colon (₡)\nHRK - Croatia Kuna (kn)\nCZK - Czech Koruna (Kč)\nDKK - Danish Krone (kr)\nDJF - Djibouti Franc (Fdj)\nDOP - Dominican Republic Peso (RD$)\nXCD - East Caribbean Dollar (EC$)\nEGP - Egyptian Pound (£ or E£)\nSVC - El Salvador Colon (₡)\nETB - Ethiopia Birr (Br)\nEUR - Euro (€)\nFKP - Falkland Islands (Malvinas) Pound (£)\nFJD - Fiji Dollar (FJ$)GMD - Gambia Dalasi (D)\nGEL - Georgia Lari (₾)\nGHS - Ghanaian Cedi (₵)\nGIP - Gibraltar Pound (£)\nGTQ - Guatemala Quetzal (Q)\nGNF - Guinea Franc (FG)\nGYD - Guyana Dollar (GY$)\nHTG - Haiti Gourde (G)\nHNL - Honduras Lempira (L)\nHKD - Hong Kong Dollar (HK$)\nHUF - Hungarian Forint (Ft)\nISK - Icelandic Krona (kr)\nINR - Indian Rupee (₹)\nIDR - Indonesian Rupiah (Rp)\nILS - Israeli Sheqel (₪)\nJMD - Jamaican Dollar (J$)\nJPY - Japanese Yen (¥)\nJOD - Jordanian Dinar (JD)\nKZT - Kazakhstan Tenge (₸)\nKES - Kenyan Shilling (KSh)\nKGS - Kyrgyzstan Som (с or som)\nLAK - Laos Kip (₭)\nLBP - Lebanese Pound (ل.ل or L£)\nLSL - Lesotho Loti (L)\nLRD - Liberia Dollar (L$)\nMOP - Macau Pataca (MOP$)\nMKD - Macedonia Denar (ден or MKD)\nMGA - Madagascar Ariary (Ar)\nMWK - Malawi Kwacha (MK)\nMYR - Malaysian Ringgit (RM)\nMVR - Maldives Rufiyaa (Rf or ރ)\nMRO - Mauritania Ouguiya (UM)\n(now replaced by MRU)\nMUR - Mauritius Rupee (₨)\nMXN - Mexican Peso ($ or Mex$)\nMDL - Moldova Leu (L)\nMNT - Mongolia Tughrik (₮)\nMAD - Moroccan Dirham (DH or د.م.)\nMZN - Mozambique Metical (MT)\nMMK - Myanmar Kyat (K)\nNAD - Namibian Dollar (N$)\nNPR - Nepalese Rupee (₨)\nANG - Netherlands Antilles Guilder (ƒ or NAƒ)\nNZD - New Zealand Dollar (NZ$)\nNIO - Nicaragua Córdoba (C$)\nNGN - Nigeria Naira (₦)\nNOK - Norwegian Krone (kr)\nOMR - Omani Rial (ر.ع. or OMR)\nPKR - Pakistani Rupee (₨)\nPAB - Panamanian Balboa (B/.)\nPGK - Papua New Guinea Kina (K)\nPYG - Paraguay Guarani (₲)\nPEN - Peru Sol (S/.)\nPHP - Philippine Peso (₱)\nPLN - Polish Zloty (zł)\nQAR - Qatari Riyal (ر.ق or QR)\nRON - Romanian Leu (lei)\nRUB - Russian Ruble (₽)\nRWF - Rwanda Franc (FRw)\nSTD - São Tomé and Príncipe Dobra (Db)\n(now STN)\nSHP - Saint Helena Pound (£)\nWST - Samoa Tala (WS$)\nSAR - Saudi Riyal (ر.س or SR)\nRSD - Serbia Dinar (дин. or RSD)\nSCR - Seychelles Rupee (₨)\nSLL - Sierra Leone Leone (Le)\nSGD - Singapore Dollar (S$)\nSBD - Solomon Islands Dollar (SI$)\nSOS - Somalia Shilling (Sh.So. or So.Sh.)\nZAR - South African Rand (R)\nKRW - South Korean Won (₩)\nLKR - Sri Lankan Rupee (Rs or ₨)\nSRD - Suriname Dollar (SR$)\nSZL - Swaziland Lilangeni (E)\nSEK - Swedish Krona (kr)\nCHF - Swiss Franc (CHF)\nTWD - Taiwan New Dollar (NT$)\nTJS - Tajikistan Somoni (SM)\nTZS - Tanzania Shilling (TSh)\nTHB - Thai Baht (฿)\nTTD - Trinidad and Tobago Dollar (TT$)\nTRY - Turkish Lira (₺)\nUGX - Uganda Shilling (USh)\nUAH - Ukraine Hryvnia (₴)\nAED - United Arab Emirates Dirham (د.إ or AED)\nUYU - Uruguay Peso ($U)\nUSD - US Dollar ($)\nUZS - Uzbekistan Som (soʻm or UZS)\nVUV - Vanuatu Vatu (VT)\nVND - Viet Nam Dong (₫)\nXOF - West African CFA Franc (CFA)\nYER - Yemen Rial (﷼)\nZMW - Zambia Kwacha (ZK)\n11.Currency Preview\nGet a preview of the settings that have been picked for the website currency:\n12. Website Currency\nSelect the currency that members will be charged in.\nHowever, to charge any of the members it's always important to set up a payment gateway:\nSetting Up A Payment Gateway\nIf the desired currency doesn't appear in the drop-down please contact our support team.\n13. Website Currency Number Format\nIn some countries the order in which the currency symbol is displayed changes, some countries use the symbol in front of the amount, some others use it after the amount, also the way in which the decimals are delimited can change depending on the format that is used in the country the site is located.\nThis setting controls the format in which the currency and amounts should be displayed:\n14. Currency Prefix\nIf the format of the website currency should display before the amount use the currency prefix.\ne.g:\n[AU$]1,234.5\n15. Currency Suffix\nIf instead, the currency symbol should display after the amount use the Currency Suffix.\ne.g:\n1,234.56[AU$]",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161492961/original/u0xnXdpOhAFZftKlSlAydasUWlRAgoLl_w.png?1747590873",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12085290394/original/n1J8DlaNU-MLP01RkXruzm6az0hHEBcgnw.png?1605896043",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12156799429/original/u1_yWs8aBK2EG6l1PZsOTs9kq1zyJZwLWQ.png?1739290251",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12117400768/original/VFaVZWepN-91G53eB4iQycz9KiLHRFQGBQ.png?1668698790",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12165814401/original/qWoYSaZF5LjnHWYxpbcwdXmmsZQY-C6fQw.png?1755109371",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180139090/original/rMKIxOUAGAsaF3VBtQpTYzEL6t3SPwFSGg.png?1781023628",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182113665/original/1nYe7krL7cgnU37m-IWOwZsRZOMz4D8SaA.png?1784158981",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12085290345/original/DezTmBnc6zR984K_Vdz0l0seAYo8RGDs4g.png?1605895942",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12123894741/original/hWOyFOdAW-N2N8aGupHHoF-CAQW-cwbEaQ.png?1681229379",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161492850/original/J95PiS9B1IMaGZUaWtmC8SLkJN8sDkRQsA.png?1747590272",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161492866/original/WYTIeuQ1ivLXivrs6KX5-rOExJPSCraWNw.png?1747590357",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180139099/original/wQml5VZw5EzA5fad54uYeCWbURJ16hkfvw.png?1781023660",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180139303/original/LlkCQxVubOPEM8a0SX8F9XJBaLTzXEUEEA.png?1781023913",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161493002/original/nm1yn9mzavQC__yxq-fQdxjXMJz9aVrfRg.png?1747591074",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161493074/original/sIvCsP7YA1OnsnnbC7xdQBDkTM_bDP-QyQ.png?1747591296",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12084351478/original/i8gS-KMvNzWjFhupMqLebjk2zoRtVNeC_A.png?1604093992",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12085290478/original/yZbf9pKOm3wy8faRPTGwbNKnrB1vFLWfjA.png?1605896204",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12101452313/original/O0_VptUXoBn3b4iq4otcEfjKl1uVY24Khg.png?1637806989",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12101452301/original/7xwJDpx0GewhjNJsCsiRsTn8FYhJPw7JgA.png?1637806890",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12101452307/original/ns82_S7VrQxto5fm-WWHXOyHNz7XqK6bVA.png?1637806937",
+      "alt": ""
+    }
+  ],
+  "content_hash": "c9f0098bc2af1a4ef606d9ba77861e4c227a7f13a3e569005fe3d26eaba2c8cb",
+  "fetched_at": "2026-10-19T01:26:56.931835+00:00"
+}

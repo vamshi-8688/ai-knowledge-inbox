@@ -1,0 +1,61 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000063344-how-to-update-property-types-using-the-form-manager",
+  "title": "How to Update Property Types Using the Form Manager",
+  "text": "How to Update Property Types Using the Form Manager\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000063344\nThe Properties feature is the only feature type that does not offer post categories.\nHow To Add or Edit Categories For Post Types\nThis is because the Properties feature includes built-in search filters that members can use on the site, such as\nProperty Status\n,\nProperty Type\n, the number of\nBeds\n, and the number of\nBaths\n.\nAll of these search filters can be edited via\nToolbox\n>>\nForm Manager\n>>\nFeature - Properties\n.\nTo update the options for the\nAll Statuses\nfield:\nSearch for the variable name\nproperty_status\n, make the necessary changes, and click\nSave Changes\n.\nFront-end view after the changes:\nThe label\nAll Statuses\nis a text label that can be changed under\nSettings\n>>\nText Labels\nby searching for the\nproperty_all_statuses\nvariable.\nThe same process applies to the remaining search filters, including\nProperty Type\n(property_type),\nBeds\n(property_beds), and\nBaths\n(property_baths).\nBack-end changes:\nFront-end view:\nTo add a new dropdown option, click on\n+\nAdd Option:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091536769/original/P3K4SmXoYLNQRDrJjx6TG3ik6A81FlhWaw.png?1618848147",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091536853/original/Iq19LQPMcyPqHes3RDyXgCxA3qFTBzpeOw.png?1618848261",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091536950/original/-AvI1Y76FJG4LlgALgJ8J3Ci9f7Xkbx4hA.png?1618848389",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180237576/original/aCFumIu8WVetVlGuR5uhyWTohafFslPk1A.png?1781147369",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091584788/original/PEs56WYv_aVW8mmuONYYY2FveYW46GNjow.png?1618927207",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180237592/original/OYQejV1uXBQH_6pSLJdd9rD10cdySDH_3Q.png?1781147408",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180237598/original/ofoXlsID8jkaZJOuxJKXEg_aNwfBTNFOEg.png?1781147507",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180237651/original/-OwEaZmyRojOVqghjR9uj8Zum9Xc-sfsfw.png?1781147536",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180237654/original/sSDbacDA2GLXSdzuHxwcEWXzHe3Rd4t5bA.png?1781147567",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091585620/original/d-1yRdGSV7wmn85dKN9cTjQRnmQK-Ng32g.png?1618927854",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091585666/original/jY_c3y48SKo8bRQnIHobmyafaxen61y3Zw.png?1618927876",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091585686/original/U8S92yIu0SMECaJ3fJcOU0AECy74zIal2g.png?1618927898",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180237697/original/WTAA-86eTPuONrKIh8u7ukRM-GAGMvQ2vg.png?1781147679",
+      "alt": ""
+    }
+  ],
+  "content_hash": "61a9a5762d5a7885f2be0ee4c65b0d0bec23e9ac6cac0f90c69826a672e3be16",
+  "fetched_at": "2026-10-19T01:35:07.793021+00:00"
+}

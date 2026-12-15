@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000020843",
+  "title": "Quick FAQ | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nSection: Developer Hub\nQuick FAQ\nHow Can I Create a New Text Label or Custom Text Labels\nBrilliant Directories does not currently include a feature for creating custom text labels. However, the same result can be achieved by creating a custom wi...\nHow to Apply Coupon Codes or Price Overrides in the Admin When Manually Creating an Order\nWhen manually creating an order in the Admin Area, there is no need to apply a coupon code. Instead, the order price can be adjusted directly, allowing any ...\nQR Code for Member's Dashboard\nA QR code can be displayed in the Member Dashboard by enabling the appropriate setting in the Membership Plan.  Enabling the QR Code Module   Log ...\nLimit Members Shown on the Streaming Members Section\nThe Streaming Members section on the homepage can be configured to display members from specific Membership Plans only.  Limiting the Displayed Membership P...\nDelete the Website Logo\nA website logo can be removed whether it was uploaded as an image or created using the Logo Designer.  Deleting an Uploaded Logo Image  If the website logo ...\nWhat is a Backlink?\nA backlink is like a virtual high-five from one website to another. It's a link that points from another website back to yours. Think of it as a vote of...\nHow to Remove Post Image Gray Background\nTo remove the gray background behind the image on the post details page, you can use the Design Settings.      Here's how:   Navigate to your BD dashboa...\nImport Members: \"active\" Variable\nIn an import file for Brilliant Directories, the variable \"active\" decides the Active status of members. This controls whether the profile will no...\nHow to Set the 404 Redirect Page as the Homepage\nTo set up a 404 redirect to the homepage in Brilliant Directories, you'll need to use the Advanced Settings. Here's how:      Navigate to the &quot...\nHow To Add Member Profile URLs in Email Templates\nTo add a member's URL to an email in Brilliant Directories, follow these steps:   Navigate to Emails » Email Templates.  Select the email template you w...\n« Previous\n1\n2\nNext »",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "4d8fe006a592c1381ee39f171e1a4ac4925031a5367c6388b6779605e8f4fb35",
+  "fetched_at": "2026-10-19T01:17:09.199524+00:00"
+}

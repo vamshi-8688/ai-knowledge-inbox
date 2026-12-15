@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000065940-guide-1-how-to-connect-a-live-domain-name",
+  "title": "Guide 1. How to Connect a Live Domain Name",
+  "text": "Guide 1. How to Connect a Live Domain Name\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000065940\nConnect a Live Domain Name\nA Brilliant Directories website begins on a free\ndirectoryup.com\naddress. A domain owned by the website operator can be connected whenever the site is ready to use its public address.\nThe current Domain Manager guides the entire connection through up to four stages:\nChoose An Address\n,\nCheck It\n,\nPoint Domain\n, and\nSwitch Over\n. It checks the address before any change is made and displays the DNS record required for the selected domain.\nExample on a free directoryup.com address. Additional tabs appear when a custom domain and its services are available.\nConnection Choices\nUse a domain from my Cloudflare account\n— when this option is available, select a domain from the connected Cloudflare account and follow the guided setup.\nA domain name I own\n— connect a domain or true subdomain by adding the record shown by Domain Manager.\nA free address from us\n— choose a new\ndirectoryup.com\naddress.\nFor the complete connection instructions, DNS requirements, and post-change checks, see\nHow to Connect a Domain to a Brilliant Directories Website\n. A root domain such as\nexample.com\nis always connected as\nwww.example.com\n, and the record for the root itself depends on the company that runs the domain's DNS; see\nPoint the root domain\n.\nBefore switching:\nConfirm where email and DNS are hosted. Changing nameservers or mail records can interrupt existing email service.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12185668534/original/woU8C814_2yX08ziBJcQcO-54kLJi2FC_g.png?1790182288",
+      "alt": "Domain Manager on a free directoryup.com address, with Connect my domain name marked"
+    }
+  ],
+  "content_hash": "582bbc89971ae813a69c5edca78ac5d5d546a5a617b0b3177f6ca3efc38defa6",
+  "fetched_at": "2026-10-19T01:36:04.006802+00:00"
+}

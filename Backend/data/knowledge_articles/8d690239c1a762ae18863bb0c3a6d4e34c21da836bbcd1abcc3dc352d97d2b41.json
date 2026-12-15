@@ -1,0 +1,45 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000109387-how-to-add-custom-fields-to-the-manage-images-form",
+  "title": "How to Add Custom Fields to the \"Manage Images\" Form",
+  "text": "How to Add Custom Fields to the \"Manage Images\" Form\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000109387\nThe Manage Images form appears by default when publishing or editing multi-image post types such as Photo Albums and Products, providing a per-photo edit section.\nSteps to Add Custom Fields\nAccess Edit Post Settings.\nNavigate to\nEdit Post Settings\n>\nEdit view\nand locate the\nPer-Photo Custom Fields Form\nsetting under General Settings.\nLocate the default form.\nA default form already exists, named \"Feature - Photo Fields\" (\nphoto_fields\n), which can be customized.\nOpen Form Manager.\nNavigate to\nToolbox\n>\nForm Manager\n, search for \"Feature - Photo Fields,\" and select\ncustomize\n(or\nEdit\n, if the form has already been customized).\nAdd a new field.\nSelect the\nAdd Field +\nbutton to create a new custom field.\nConfigure and save.\nComplete the required field details, then select\nSave Changes\n.\nVerify selection.\nConfirm the customized form is selected under\nEdit Post Settings\n.\nThe new field will be available in the front-end when editing the images of a post:\nCritical Cautions\nNaming restriction:\nOnly forms containing \"Feature - Photo Fields\" in the name will appear under the\nPer-Photo Custom Fields Form\nsetting in\nEdit Post Settings\n.\nDisplay restriction:\nCustom fields created through this process are for internal use only for members. These fields will not display on the front-end detail page of the published post.\nPost type prerequisite:\nThe\nPer-Photo Custom Fields Form\nsetting will not appear under\nEdit Post Settings\nunless the\nType of Post\nfield is set to\nPost - Photo Album\n.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183296553/original/av5ewwO8X7-8I3EBvsAmO0WcOgPOBICkxw.png?1786125249",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183297431/original/UfWXXM6PMXz3N_kObXCQ1wDpUn7xaOpF8A.png?1786126042",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183297478/original/jf4-lvrFeDZSYZyXb4yI1Z2NCJlL9rtuPg.png?1786126059",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183297488/original/tfGLVkDQ4o-OvdtVk7-R-MTmWxm3D9w7HA.png?1786126069",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183297493/original/QYviGmYq104c8_-iwqaGmveDr2l9DGo3ew.png?1786126081",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183297499/original/cIqmG0thFxcyysA0Xtv_8ouGwy-P5J37Dw.png?1786126090",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183297505/original/uauwzS6XEAxp0Vc7eWEiSSuYomVIrjsK0g.png?1786126099",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183297034/original/FsNTLiEFVg1qFd0mvCBKs3Nc2SYzPmZm0w.png?1786125701",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12183297203/original/vMIyvAOc3SXV2qKE2Vw7THldCxhsWswGBA.png?1786125846",
+      "alt": ""
+    }
+  ],
+  "content_hash": "3c7306921f899147877025c4187f3fbddd9157145e0e332655c6275162596b25",
+  "fetched_at": "2026-10-19T02:28:03.413536+00:00"
+}

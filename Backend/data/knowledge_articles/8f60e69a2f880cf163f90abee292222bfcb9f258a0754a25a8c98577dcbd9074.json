@@ -1,0 +1,105 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000096184-how-to-create-smart-list-webhooks",
+  "title": "How To Create Smart List Webhooks",
+  "text": "How To Create Smart List Webhooks\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000096184\nHere is an overview of our Webhooks functionality:\nDeveloper Hub - Webhooks\nThe Webhooks functionality can be used to send data to any URL endpoint. This allows for sending data to intermediaries (Zapier, Pabbly Connect, Wokato, APIFuse, etc), API endpoints on other platforms, or custom endpoints created by the user to receive data.\nCreate the Smart List\nThe first step is to create the smart list based on the member search results.\nFollow the steps in this article:\nMy Members » Smart Lists\nCreate the Webhook Event\nThe Webhook Event must be created on Zapier, Pabbly Connect, Wokato, APIFuse, etc.\nWe have another article that explains how to do it:\nConnecting Webhook Events With Zapier\nHowever, we will share specific instructions for smart lists on this article.\nFor this example, Zapier is used.\nCreate a\nnew Zapier account\nor\nlog in to an existing account\n.\nClick on the \"\n+ Create Zap\n\" button:\nNext, add a Zap name at the top left.\nClick on the \"\n1. Trigger\n\" button:\nSelect the \"\nWebhook\n\" option:\nThen, in the right sidebar, select the Event >> Catch Hook and click on \"\nContinue\n\":\nThen click on \"\nContinue\n\" again:\nCopy\nthe Webhook URL:\nAdd the Webhook URL to the BD Admin\nGo to\nDeveloper Hub >> Webhooks\n:\nIn the search bar, type\nSmart\nto locate\nMembers Smart Lists\n. Paste the Webhook URL, enable the webhook using the toggle switch, and save the changes at the top right of the screen.\nConfiguration Note:\nPasting the Webhook URL directly into the global\nMembers Smart Lists\nfield applies the endpoint execution to all member smart lists on the site. To target an isolated list instead, leave the global field blank and click\nNew Webhook +\n.\nThen select the specific smart list you want to create the Webhook for:\nGo to\nMy Members >> Smart Lists\n. Find the smart list created at the beginning of this article and click on Actions >> Sync Webhook Now:\nSelect the information that needs to be sent on the webhook and click on the \"Continue With Webhook\" button:\nA success pop-up will show up.\nClick on \"Close Window\":\nTest the Trigger\nNow go back to Zapier and click on \"Test trigger\":\nZapier will show the information sent from the admin, which means it was connected correctly. Select a request and click on \"Continue with selected record\":\nHere is where we need to select what we want to do (Create a new google sheet, send an email notification, etc).\nIn this case, we will create a new Google Sheet, so we will type \"Sheet\" on the search bar and select \"Google Sheets\":\nFor this example, we will create a new spreadsheet row. Zapier will ask to connect a Google Account to proceed.\nA new Google Sheet named 'Smart List Webhook' can be created for this workflow, containing the specific fields intended for the webhook payload\nThen go back to Zapier. When the account has been connected, Zapier will recognize the new spreadsheet created.\nParse the data and click on Test:\nCheck the spreadsheet to see if the information was updated:\nGo back to Zapier and click on \"Publish\"\nSchedule the Webhook\nThere are 3 ways to schedule a smart list webhook:\nSchedule Daily:\nThe cron job will run once every day.\nSchedule Weekly\n: The cron job will run every Sunday.\nSchedule\nMonthly\n: The cron job will run on the first day of the month.\nIt can be selected here:\nRequirement\n:\nAutomated scheduling options (\nSchedule Daily\n,\nSchedule Weekly\n,\nSchedule Monthly\n) are only visible if the global\nMembers Smart Lists\nwebhook is enabled within\nDeveloper Hub\n>\nWebhooks\n.\nThe system will automatically create a cron job that will run on the selected schedule:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132213607/original/kEbufqgttgk2fn01zj0Vl1Csa9j-5ZdDIQ.png?1696350150",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132213709/original/wYb_ydQskL5_JyBVPaKp9q7nMCnvBncxAg.png?1696350323",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132213787/original/1GcozPpZMeGXQQoztx5YhsiDZtTm7DV0bA.png?1696350380",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132214043/original/zACvVXssS4V3zcMLJIq84f0xmG812QtZ3Q.png?1696350673",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132214132/original/DKdkE_B9hl5g_Bdnj3k7AcYdvpByAk5uuQ.png?1696350766",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132214266/original/cU3hVCFYFRCDEqGgZ6XUVyyd21_zPcX8QQ.png?1696350901",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132214352/original/9shisGwaoJOrice1AYWaw_8pthRf7G5VAA.png?1696350986",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132214437/original/HlsdqKCnwyZIvsElZVOvb5gHrLdvYk9wzg.png?1696351039",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134071637/original/IbvRbN-1HwymKm8M8Egaw_os565SPkxWyQ.png?1699368824",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134071572/original/awA6F9t_nF5FMULiJYMd0rrVtxtmtCAl6g.png?1699368764",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132221863/original/uRgoWXyhSqYIQ0xb-9MmMLPZ2hSQyZTvaQ.png?1696358905",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132221913/original/eycSgAYBazFdhEkyIQNwIGxYWTZnpUj2lw.png?1696358990",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132221980/original/bDoNF43CKkhdpQR1gxnExiQiuNG8QesrMg.png?1696359043",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132215014/original/Na5HJwJ5ZEQiean4d1RrITy26h8XbsEJ6Q.png?1696351723",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132215121/original/gXwgriDjt8LDkrW4Zss-1dHzNSwXRrtJYQ.png?1696351857",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132215169/original/StZtb8TQnkIYiqGlQcFlWNjOqxIIS9lr3A.png?1696351913",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132215270/original/eR3Gbime2HzqRarf1iJ3j5esWxh12et4YA.png?1696351980",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132222442/original/Tw1B9JhgapRqz5umvS85Vn06XcYSm82fAw.png?1696359498",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132215434/original/Z-_B3nsb54GCGSGhBdaeuWZO18pnxp4wxA.png?1696352107",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132215670/original/bGpkMKWV5Epjmd4FLcdfwPPAMRnMn4DRUg.png?1696352364",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132222867/original/xwNWQ1hcjGrjox5vnflLd4dAeTcXZoG78Q.png?1696359911",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132215714/original/T8Eg3WOFouC_RIQRyfF5zkzhVT1wXSfPrw.png?1696352417",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132223421/original/Cu6vv8oUiwDcKCsKEz4NxAp6Sr1T2q37qg.png?1696360407",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12132223483/original/anH16WFFaJAE7TvRAssULv-N7Gau3WYYfg.png?1696360477",
+      "alt": ""
+    }
+  ],
+  "content_hash": "b3c0e4d4383fad514120cebc0ddf46e14dbedff92269c17a21a463cbe9104e62",
+  "fetched_at": "2026-10-19T02:19:31.874353+00:00"
+}

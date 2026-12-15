@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000043296-04-13-18-software-updates",
+  "title": "04/13/18 - Software Updates",
+  "text": "04/13/18 - Software Updates\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000043296\nWe made updates to several Default Widgets this week. If you have customized any of these widgets and would like to update your customized widget, you can find the latest code in the corresponding Default Widget. Please remember that if you have a custom version of any of these widgets, our latest updates have not been pushed to your website.\nUpdates:\nFroala WYSIWYG now has the same styling options for the Admin and for the frontend of the site on all devices (mobile, tablet, and desktop).\nWidget Involved:\nForm - Froala Editor Javascript\nWe implemented several updates in order to make the Events Feature more stable.\nWidgets Involved:\nSearch - Post - Search Query\nBootstrap - Search - Lazy Loader tabs\nBootstrap Theme - Member Profile - Member Tabs lazyLoad\nBootstrap Theme - Display - Recent Events\nNow the Member Dashboard Menu Tab is fully based on Text Labels.\nWidgets Involved:\nBootstrap Theme - Account - Menu Tabs\nText Labels\nprofile_edit_pw\nbilling_details_account_sidebar\nengage_contacts_label\nNow the Member Export Data Add-On supports custom fields created by Site Admins.",
+  "images": [],
+  "content_hash": "4ccb22fb7d48621caa00ecf009b0dcd45cdf90c765a61eb9bad8b304fd4449ad",
+  "fetched_at": "2026-10-19T01:27:20.634639+00:00"
+}

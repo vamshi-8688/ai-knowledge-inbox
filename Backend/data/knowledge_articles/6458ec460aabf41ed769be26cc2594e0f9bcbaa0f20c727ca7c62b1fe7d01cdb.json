@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000084213-edit-checkout-pages-how-to-edit-checkout-url",
+  "title": "Edit Checkout Pages: How To Edit Checkout URL",
+  "text": "Edit Checkout Pages: How To Edit Checkout URL\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000084213\nOverview\nA default checkout page URL looks like this:\nwww.domain.com/checkout/2\nThe value \"\n2\n\" at the end of the URL comes from the membership plan ID number:\nHow To Edit Checkout URLs\nThe \"\ncheckout\n\" portion of the URL can be changed by navigating to Settings » Advanced Settings and conducting a keyword search for \"\nDefault Checkout URL\n\":\nFor this example, the URL segment was changed from\ncheckout\nto\ncheckout-pay\n:\nIt is also possible to change the portion of the URL that follows this segment., which is \"2\" in this example. To accomplish this, navigate to\nFinance »\nMembership Plans\nand click\nEdit\non the preferred membership plan:\nThen search for the setting \"\nMember Signup Page URL\n\":\n“In this example, the value was changed from\n‘2’\nto ‘\nfeatured\n’:\nImportant Rules About The \"Member Signup Page URL\" Setting:\nIf the setting is left blank, the system will assign the membership plan's ID# as the value.\nLetters, numbers, underscores, and dashes are allowed. EG: gold-plan\nEach membership plan's checkout URL has to be unique.\nA membership plan ID cannot be used as the URL value for another checkout page.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12166155004/original/MBIXihcZTBJ_DK3KHfgIr1y4t8XNMwyBlg.png?1755698977",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12166155159/original/vORnApHwsBackS8PRBBIl2zON00vAFo7yQ.png?1755699054",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12101662595/original/Y9rAfyjiDkJP42_Y9F6D2OFUzETXDPw4Fg.png?1638285276",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12166155348/original/crpV7NI49F270VgY89sQiO8Z3IDzEv8now.png?1755699160",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12166155412/original/taOTtkdn6wAkJEPPm8sNe7rjXy1vkrY8FQ.png?1755699208",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12101663182/original/M2etK2fD-wdlJoDikc-IHDsECSiDu6Em6A.png?1638285723",
+      "alt": ""
+    }
+  ],
+  "content_hash": "1448abfc381a23621439a834662f8febf2a373512769e622f7c662e36672f602",
+  "fetched_at": "2026-10-19T01:44:58.839505+00:00"
+}

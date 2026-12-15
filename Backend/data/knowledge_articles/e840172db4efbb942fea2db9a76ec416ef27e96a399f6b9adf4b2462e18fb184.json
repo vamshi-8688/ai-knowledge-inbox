@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000013438-how-bandwidth-and-storage-usage-is-calculated",
+  "title": "How Bandwidth and Storage Usage Is Calculated",
+  "text": "How Bandwidth and Storage Usage Is Calculated\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000013438\nIn the Dashboard Area of every Brilliant Directories website, there is an indication of the storage that is currently being used and the bandwidth that has been used for the current calendar month:\nOur server network utilizes the CentOS / WHM / cPanel stack to manage hosting accounts and calculate bandwidth and storage usage data.\nTo measure bandwidth, cPanel & WHM combines the amount of bytes of an incoming data request with the outgoing transferred data (the response to that request). cPanel & WHM obtains this data from the Apache logs. These logs include the following amounts of bandwidth:\nThe total bandwidth that the incoming request that solicited the content used.\nThe total bandwidth that the complete response used (the sum of the size of the content plus the header).\nFor more information about how bandwidth usage data is calculated, and why it may differ from data obtained using other tools, please see the full documentation on this topic here:\nApparent Discrepancies in Bandwidth Usage Statistics",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174859000/original/kOcVJLL3w5JAibsOO85KveKKyt4e3v0fYw.png?1771428467",
+      "alt": ""
+    }
+  ],
+  "content_hash": "3fcf1c8192a17f643da57b04b55cc8a8d7585771c029794977267f496a8a1b0d",
+  "fetched_at": "2026-10-19T01:21:48.437482+00:00"
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000034561-cancellations-from-member-s-perspective",
+  "title": "Cancellations from Member's Perspective",
+  "text": "Cancellations from Member's Perspective\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000034561\nThis guide explains how members can cancel their account.. In their dashboard, members should navigate to the left sidebar, where they will see these options.\nAccount » Manage Account » Close My Account:\nNext, they can choose to close the account immediately or at the end of the current billing period\nThe system will display a confirmation prompt, where they can select \"\nYes, Close My Account\n\" to proceed.\nIf the member has an active subscription, it will automatically be cancelled.\nAfter confirming, the system logs them out and redirects to the\nMember Login\npage.\nImportant:\nEnding a subscription does not always immediately close the member’s account.\nIf the member is on a recurring subscription, their access will remain active until the end of the current billing cycle. Once that billing period ends, the account will be automatically closed.\nIf the member has a one-time payment (non-subscription), closing the account will be immediate.\nMember Cancellation Email\nA confirmation email will then be sent to the member, as shown below.\nFind this email template inside the admin dashboard:\nSystem Email: cancel-account\nCancelled Accounts - Admin\nPerspective\nIn the Member’s Dashboard, their account status will display as “\nCancelled\n”.\nCancellations - Admin Perspective\nCancelling an account through the admin dashboard is possible. here are also admin notifications when a member cancels.\nMore information:\nCancellations From Website Admin Perspective",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12152561733/original/Nl4GUZunR3KXnxgd4r7G3vvOmMKdYlLMuA.png?1731618411",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12168706805/original/FiY7nxiWW6iveVJXXpqs1KkfoIvTtPx9Iw.png?1759958746",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12168706831/original/hJO_aT10PU85CUFt1NECLtK7vFrMcs-jIA.png?1759958786",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089796862/original/AOcKEyK7cnYcGryFpDiYOs62i7r26Pd3yQ.png?1615347157",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089850622/original/XznpIDpz3t9h1juSxPX04WLhG8hINauRrg.png?1615428917",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153460870/original/Kk6pTyKq_GNoXGY3YPI5ig0eWbCrxXdXBw.png?1733262383",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153461290/original/5gSblEvVG5VGFm3C3KGtShPztG4i9QQzLg.png?1733262880",
+      "alt": ""
+    }
+  ],
+  "content_hash": "226c6a87cb1082d247fe89f61a1a64cbb21b10fd324caa6819bfa57558287846",
+  "fetched_at": "2026-10-19T01:24:58.365728+00:00"
+}

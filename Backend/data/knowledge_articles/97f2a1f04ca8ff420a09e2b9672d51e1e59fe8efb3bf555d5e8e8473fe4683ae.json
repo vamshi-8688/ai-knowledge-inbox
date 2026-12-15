@@ -1,0 +1,29 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000097161-generating-a-csr-for-an-ssl-certificate-in-cpanel",
+  "title": "Generating a CSR for an SSL certificate in cPanel",
+  "text": "Generating a CSR for an SSL certificate in cPanel\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000097161\nGenerate a Certificate Signing Request (CSR)\nA Certificate Signing Request (CSR) is required when purchasing an SSL certificate from a third-party provider. The CSR contains information about the domain and organization requesting the certificate and is used by the SSL provider during the certificate issuance process.\nAccess the cPanel Dashboard\nLog in to the website's Admin Area and navigate to\nDeveloper Hub > cPanel Dashboard\n.\nOpen the SSL/TLS Manager\nWithin cPanel, locate the\nSSL/TLS\noption in the Security section.\nCreate the CSR\nClick\nGenerate, View, or Delete SSL Certificate Signing Requests\n.\nComplete the CSR Information\nComplete the required fields, including the domain name, organization details, and location information.\nThe\nDomains\nfield should include all domains and subdomains that will be secured by the SSL certificate.\nFor a wildcard SSL certificate, the domain can be entered as:\n*.example.com\nAlternatively, individual domains and subdomains can be specified separately:\nwww.example.com\nexample.com\nmail.example.com\nGenerate the CSR\nAfter all required information has been entered, click\nGenerate\nto create the Certificate Signing Request.\nSave the CSR and Private Key\nBoth the CSR and private key should be saved in a secure location. The CSR will be required when purchasing the SSL certificate, while the private key will be required when installing the certificate on the server.\nLoss of the private key may prevent the SSL certificate from being installed successfully and could require generating a new CSR.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134441075/original/N5NO8PK8h-J4f5WcwEf_Xs24T-U4gxtzww.png?1699995089",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134441095/original/YwwRmTOIiY8UMm5_YaeHLJMkTpdaq6Hh_g.png?1699995138",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134441186/original/QXx5Z4XKOOX85Tka-571NeN-CwGDm3gzvg.png?1699995239",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134442211/original/76DYpLuDrYrGgxa4Ywyia2i7Bnt2kNsHCw.png?1699996121",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134442218/original/ySN92LmakzKbia_sbWrVk8hwf__wpX41RA.png?1699996136",
+      "alt": ""
+    }
+  ],
+  "content_hash": "d513958cc32ba73464754583bad0781682fea4e30c227e102433db00b42b0516",
+  "fetched_at": "2026-10-19T02:19:46.175467+00:00"
+}

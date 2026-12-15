@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000005694",
+  "title": "Email Accounts | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nSection: Emails\nEmail Accounts\nEmails » Email Accounts\nEmail accounts (mailboxes) at the website's own domain, such as support@example.com, are created and managed in Settings > Domain Manager > Mailbo...\nEmail Forwarders\nEmail Forwarders Not Supported     IMPORTANT: The Email Forwarders functionality has been removed from our implementation of cPanel as of June, 2024.       ...\nHow To Setup A Third Party Email Application To Access The Email Accounts\nTo set upTo setup a 3rd party email client (Outlook, Thunderbird, Macmail, Gmail, etc) to access the account, follow these steps to find out the proper set...\nHow To Change Email MX Records\nHow to Change Email MX Records  MX records determine where incoming email for a domain is delivered. The mail provider supplies the required destination and...\nEmail Set Up (Troubleshooting)\nEmail Issues After Pointing Nameservers to BD     This can quickly be fixed by reverting the nameservers and pointing the domain via the CNAME Record instea...",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "9f768bc189c433a6532d211c59be9ce9b1c9a9dd449e98fa4b579a3680fd390a",
+  "fetched_at": "2026-10-19T01:13:27.278336+00:00"
+}

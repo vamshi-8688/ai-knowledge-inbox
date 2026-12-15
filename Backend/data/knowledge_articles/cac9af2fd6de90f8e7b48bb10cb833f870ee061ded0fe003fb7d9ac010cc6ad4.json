@@ -1,0 +1,65 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000101416-how-to-create-reviews-through-the-api-using-zapier",
+  "title": "How to \"CREATE\" reviews through the API using Zapier",
+  "text": "How to \"CREATE\" reviews through the API using Zapier\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000101416\nThis article shows an example of how a Google Spreadsheet can be used to create a new review for members on a site using the site's API.\nChecklist Before Moving Forward With This Example\n1) Make sure to generate a unique API Key using the documentation down below as a guideline. Please make sure to save the API Key in a safe place as it is not accessible after it has been created:\nHow To Generate an API Key\n2) Make sure to have a Google Spreadsheet ready. This spreadsheet should have at least one row of the review information shown below:\nPlease note the following\nrequired\nfields in order to create a member:\nuser_id\n,\nreview_title\nConnecting Google Sheets with Zapier\nLog in to the Zapier\naccount and click on\n+\nCreate\nand click on\nZaps\n:\nClick on Trigger and search for Google Sheet:\nSelect New or Updated Spreadsheet Row for the Trigger event and log into your Google account, once done click on Continue:\nSelect the Spreadsheet that has the review information with the respective Worksheet. If necessary, select a Trigger Column or leave as \"any column\" and click on Continue:\nClick on Test Trigger and the Spreadsheet information will display as a preview:\nClick on Continue with selected record for the next step in this process.\nConnecting the API with Zapier\nA new set of options will appear, select the option for Brilliant Directories:\nSelect the Action Event to Create Review and either choose a BD account if you've done this in the past or Connect a new account:\nIf an account is already, skip down to\nFILL IN THE BLANK.\nIf this is the first time, click on Connect a new account and a popup will show up.\nAdd the\nwebsite URL\nand the\nAPI Key\n,\nand click\nYes, Continue to Brilliant Directories:\nOnce finished, click Continue.\nConfiguring the Review Information\nThe next step will be aligning the fields from your worksheet to the correct fields for the Review to be created.\nOnce all the respective fields have been selected and added, click on Continue:\nIf there is a need to send a notification, select\nSend Email Notifications\n?\nThese are the options:\nEmail Member About This Update\nEmail Reviewer About This Update\nEmail Member & Reviewer About This Update\nThe next step will ask to test the trigger, do so to verify that everything went well:\nIf done correctly, the review will show up in the\nInteractions » Member Reviews\n:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149196464/original/JmFo74WqTi_Pamm76CIVcdE_sRcrYdV3aw.png?1725921723",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149196680/original/2Y8017rb6Elut7_Ng_CHUEo71Ki5Aere7g.png?1725922128",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149196948/original/nZZXjY2yCyB6EscuKzQTJCn7s43jpjdV1g.gif?1725922583",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149197057/original/tnib63qjTygc8yZp5CmJnswPG2U1UZOx3A.png?1725922793",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149197431/original/rs3nOPeOurnFeJtsRRWCqhXDD_0iKxvi_g.png?1725923190",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149197761/original/YvnhUrYGgxjgQkm67PKu17bfUMi3hO8zXQ.png?1725923910",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149197936/original/HbY9BUDAxqa5-u31-Gp34W4D-MEdmwtmXg.gif?1725924212",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149198015/original/epRdckvqNpouGPP3f_Kz4TJOAAnWCAj5qQ.png?1725924311",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149198044/original/6JwQQYePiJRVhb_JQCahLV5lbsNKAu-Png.png?1725924495",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149198200/original/XByl47n4n8dmnkf2EoNiItmM3BHSbVMD7A.gif?1725924884",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149198273/original/kJl4Da7Y8uDpNg7mPUcVqu83Nx2vK1WatQ.png?1725925047",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12158193307/original/aAP7-UhQ1dQ1W4wTFUizZIJalEdwVbEEDw.png?1741698889",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149198295/original/lOfuqoDctHKsRNdt3WqsqsqMlOnHlWWI8g.png?1725925110",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149198365/original/VBQkk_3w9HMYWyH7i7jY8qI8r-6eeiChmA.png?1725925246",
+      "alt": ""
+    }
+  ],
+  "content_hash": "2df1897f78067e818dcbb3d73bf22925b40e1de818ac75510f0367765fd1464a",
+  "fetched_at": "2026-10-19T02:22:01.190913+00:00"
+}

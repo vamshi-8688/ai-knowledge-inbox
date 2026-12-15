@@ -1,0 +1,37 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000069761-homepage-front-back-end-overview",
+  "title": "Homepage » Front & Back End Overview",
+  "text": "Homepage » Front & Back End Overview\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000069761\nBy default, all sites come with a Homepage that can be accessed using the \" example.com/\nhome\n\" URL. In this article, we will show where to edit each section of the Homepage.\nLogo\nThere are two available logo settings:\n1. Upload an image in General Settings » Brand Images:\nBrand Images Tab\n2. Create a logo in Design Settings » Logo Design:\nDesign Settings » Logo Designer\nHeader Mini Nav\n1. To edit the Links (Phone Number, Contact Us, Login) go to Toolbox » Menu Manager » Header Mini Nav:\nHow to Edit the Header Mini Nav\n2. To edit the Search Module and button colors go to Design Settings » Header Design:\nHeader Search Module\nMain Menu\nThe Main Menu is also edited inside the Toolbox » Menu Manager » Header Main Menu:\nHeader Main Menu\n&\nMain Menu Design\nHomepage Image and Search\nThe Image and Search display can be edited inside the Design Settings:\nHomepage Search Settings\nHomepage Content\nThis is done through the Streaming Widget functionality available on all sites:\nHow To Add Content On Your Homepage (Coupons, Newest Members, Main Categories, etc)\nFooter Menu & Newsletter Signup\nThe Footer Menu is edited in Toolbox » Menu Manager » Footer Menu:\nHow to Edit the Footer\nThe design settings article for the Footer and Newsletter can be found here:\nFooter & Newsletter Design",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12125207260/original/G9NqWwzJvS9mAoaiu6cTN_MEqgAn9DeRlw.png?1683654510",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12125207534/original/oF1OnU6FNoK6qGl08n1-iWSuiMHJTii3wQ.png?1683654774",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12125207565/original/liEs4HzzK39E8XIk1fv7UwNOpZW0sa43sQ.png?1683654808",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12125207624/original/NH0nusTzD8l_oE8fHV9Gi-9t-DCNpGOUPg.png?1683654892",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12125207645/original/NCSfvVcUXxFSOZrBA3LIhLxxO5RxRSLluA.png?1683654923",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12125207695/original/LPqRrydm6EeAxlURJYFGtDbTsL_fVn-otQ.png?1683654957",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12125207778/original/93Il1daJq6DBY2ACcHtUbNqqzkiUvzCppg.png?1683655044",
+      "alt": ""
+    }
+  ],
+  "content_hash": "2966d119be869bfb66665b32d3840bb2dec27bf6c91a27369e0491608f67e5c2",
+  "fetched_at": "2026-10-19T01:37:34.718595+00:00"
+}

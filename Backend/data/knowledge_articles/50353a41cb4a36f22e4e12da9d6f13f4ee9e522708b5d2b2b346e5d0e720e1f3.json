@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000078795-form-settings-overview",
+  "title": "Form Settings Overview",
+  "text": "Form Settings Overview\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000078795\nImportant Note:\nThese form settings are only available for\nCustom Forms\n. This option does not display for Default Forms.\nTo reach the Form Settings, click\nEdit\non the preferred custom form:\nIn the Edit view, the\nForm Settings\noption is in the top right:\nThis article covers each of these settings and how they function.\nOnce\nEdit Form Settings\nis clicked, a module with three tabs displays:\nSubmission Settings\nControls what happens after a form is submitted, such as the redirect or the message shown to the user.\nSubmission Settings\nEmail Notifications\nControls the email notifications sent when a form is submitted, including recipients and message content.\nEmail Notifications\nDeveloper Settings\nControls advanced options such as the database table the submission posts to and the form's system name.\nDeveloper Settings",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169819375/original/xQM3pogCthPnaaTj1fTJZXkMcwtSGmvClA.png?1761871997",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12129558268/original/56ZYL-1IFaH5X6Ge1wc-xtaLYjEsf7gufw.png?1691509472",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090802227/original/sTZD9BmP51IVZKCIO1usab30wNzwQmpZ1A.png?1617304978",
+      "alt": ""
+    }
+  ],
+  "content_hash": "bb5af9ca6243afbc7f84e09573f68f3b1902916c553a9b9c07043c864dca85f1",
+  "fetched_at": "2026-10-19T01:42:17.868868+00:00"
+}

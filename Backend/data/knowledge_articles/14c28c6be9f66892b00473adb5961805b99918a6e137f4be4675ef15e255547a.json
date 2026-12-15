@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000084689-tracking-member-sign-ups-events-with-facebook-pixel",
+  "title": "Tracking Member Sign-Ups Events With Facebook Pixel",
+  "text": "Tracking Member Sign-Ups Events With Facebook Pixel\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000084689\nStandard events are predefined visitor actions that correspond to common, conversion-related activities, such as searching for a product, viewing a product, or purchasing a product.\nThis article explains how to track completed purchases on the site.\nDetailed information about conversion tracking can be found in the article below:\nConversion Tracking\nStep 1:\nEnsure the pixel's base code is installed on every page where conversions will be tracked. This process is explained in detail in the article below:\nFacebook Pixel\nStep 2:\nCustomize the\nBootstrap Theme - Conversion Tracking Codes\nwidget to call the\nfbq('track')\nfunction which tracks completed purchases on the site.\nThe following example code is provided by Facebook Pixel:\n<script>\nfbq('track', 'Purchase', {currency: \"USD\", value: 30.00});\n</script>\nThe next step is to replace the specified parameter values with the default variables. All of the available variables can be found in the\nBootstrap Theme - Conversion Tracking Codes\nwidget:\nThe resulting code would look like this:\n<script>\nfbq('track', 'Purchase', {currency: \"USD\", value: <?php echo $conversion_tracking['amount']; ?>});\n</script>\nThen add the code to the specified widget below line 38:\nWhen this function is called, the event is tracked as a purchase event in Events Manager:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12103142825/original/LIL_0OyZQi-67izntHX-Z5E2wP_nhP6TcA.png?1641308257",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12103142971/original/RkrpQOS_L8kB7MDEhxr5uKmC8T6qADe93w.png?1641308404",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12103143231/original/2y2z1T_TbFy9EtrIlSrzbo409LRp0UxrPQ.png?1641308616",
+      "alt": ""
+    }
+  ],
+  "content_hash": "834350a85a09420fe718f0e75199018bd4083447dfeebd1173558afd3e4100c2",
+  "fetched_at": "2026-10-19T01:45:16.252977+00:00"
+}

@@ -1,0 +1,85 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000091756-star-ratings-for-posts",
+  "title": "Star Ratings For Posts",
+  "text": "Star Ratings For Posts\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000091756\nThe Star Ratings for Posts add-on works with the free Community Comments add-on to allow the users to submit a 1-5 star rating with the comments they leave on any of the website’s published posts. Perfect for products, properties, events & more!\nThe post’s overall rating will be displayed on both the post’s detail page as well as in post type’s search results page on the website.\nKey Features and Benefits\nSelect which post types users can leave comments & ratings\nMembers can leave a 1-5 star rating on posts\nOverall post rating will be displayed on post’s page and in post search results\nImprove and increase user engagement\nEncourage members to publish more beneficial content for your community\nImprove SEO with built-in schema markup\nCommon Use Cases\nProducts: Review products and services\nEvents: Review local attractions & events\nProperties: Review hotel stays, rental properties, etc.\nArticles: Rate articles, recipes, tutorials, etc.\nCoupons: Rate deals based on if the shared coupon code works\nVideos: Rate movie trailers, informative videos, etc.\nCommunity Feedback: Privately ask for & receive feedback from your members on new ideas or concepts\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nStar Ratings For Posts\nEnabling the Star Ratings for Posts\nThe star ratings for posts can be enabled within the Comment settings:\nFor more information about all of the Comments settings, check out our in-depth guide covering the Comments add-on:\nCommunity Comments\nNow, in the comment settings, the options to enable the star ratings are at the bottom of the screen:\nBut before these settings are changed or enabled, lets go over some of the other settings that need to be enabled in order for this functionality to work:\nThe comments need to be enabled, otherwise there is no way to leave a star rating on a post.\nAllow the post type(s) that will have the star ratings enabled.\nIn the example above the\nCommunity Articles, Coupons, Discussions\nand\nPhoto Albums\nhave been selected as post types that will allow comments.\nWith these post types allowing comments, the settings can now be utilized:\nThese tabs will display the same settings for each post type, allowing a lot of flexibility to modify each individual post type and the accompaning settings.\nThe Star Rating settings - there are 3 settings to modify.\nWe will now cover the individual Star Rating settings:\nUsers Can Only Rate a Post One Time\n- If this setting is left unchecked, the website members can rate published posts as many times as they'd like.\nWhen the setting is enabled, the stars will not appear for additional comments:\nWhen it is disabled, the stars appear:\nDisplay Star Rating on Search Result Pages\n- This settings allows the ratings to display on the search results pages of the post types so that all website users/visitors can see it.\n*see \"\nFront-End Use\n\" section for an example\nDisplay Star Rating on Post Detail Page\n- This will allow the rating to display on the details page which is where the post information is displayed in detail. This setting has a few more options:\n• No - Hide Star Rating\n• Yes - Above Post\n• Yes - Above Comments Section\n• Yes - Above Post and Comment Section\nFront-End Use\nThe option to leave Star Ratings will appear above the comment text field:\nMembers will type in their comment or review, then select the star rating they want to leave and that will appear immediately on the post:\nOnce the comment has been submitted the rating will appear on the post, in the position that has been selected in the settings:\nThe rating will also be shown in the search results page for the post type:\nBack inside the post details page, the comments section will allow members and visitors to sort through comments on posts that have received a lot of engagement:\nSearch comments:\nFilter by rating:\nSort Comments:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180453502/original/thfHERSj9imnQGeDbkuCt5_HkV7Zkl-CMg.png?1781543305",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180453575/original/QoQ1uDxJUolFQERNHIsvPDTkE3zb3U46qQ.png?1781543363",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180453643/original/YMwUnM139Dh7gTccs6QCGYNRMSTVjlcVkA.png?1781543432",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180453876/original/PR0vR7I0QXkP1YHuANX-Pe8Yw2mD3TEsnw.png?1781543566",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12120325039/original/iUFUowRsv1GvLbsC1pfgZBeo6S3k_Vj9Hg.png?1674571908",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12120386808/original/hr8MtGBfea6IkUjBBGK-aLeTyd3G5cAPEA.png?1674660029",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12120386793/original/EezYJQAh_4p7UNuyFWFOXA9rmBf_Nw4aRg.png?1674660017",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12120387463/original/Jy_eSGyV-O_MffJxV19nkcqUeeRtSYCjzA.png?1674660603",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12120387369/original/rLPTA_dFhjXG3IUjC3d1rkW5ghR1F7WCDA.png?1674660543",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12120387291/original/pMUhbe8t6qMTMk3jWe6kVB5cl3Im0Joy2w.png?1674660494",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12120387216/original/l0YujHmKXbJPrlnU3Uarn9fYo24S02TS-g.png?1674660400",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12120382971/original/dTfxmhlUxj6rbxxjtsuUbrsgoog6iLVfrQ.png?1674656470",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12120383099/original/39VsKLHNo_3sdMMR5Z70OaHnCTNh_RQXCg.png?1674656571",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12120383212/original/ypgcd__PqkNVq4AzEnH1F4_DV5rWIAlnQQ.png?1674656687",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12120383381/original/-bdFytivVYXoTFhxZyjY8e0AJy9sWtnJFg.png?1674656850",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12120383484/original/HZUo3_iqLKE_V2LLqq7s4sZjLSWeIR1wgg.png?1674656971",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12120383628/original/7qB1zReOIxe3JYvv1MxpfJCl9LsjTV-G_A.png?1674657136",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12120383582/original/LmzXD2fDQGmWPwpaE8OC8zBirWQZqFMS8g.png?1674657071",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12120383649/original/ZD4yeLbCtnkYxhhFL1aL4mhVS9lsvOstOw.png?1674657153",
+      "alt": ""
+    }
+  ],
+  "content_hash": "da7f6dbbcf759ff36f537590c9633ccadc0d7500edfe8d6a08cedd0b4be58bd5",
+  "fetched_at": "2026-10-19T02:06:26.245041+00:00"
+}

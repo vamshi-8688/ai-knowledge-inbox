@@ -1,0 +1,53 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000060993-profile-cover-photo",
+  "title": "Profile Cover Photo",
+  "text": "Profile Cover Photo\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000060993\nThe Profile Cover Photo add-on allows members to better personalize their profile pages by uploading their own profile cover photos.\nSimilar to Facebook, Twitter, LinkedIn and other social networks, once a member uploads their cover photo it will be placed at the top of a their profile page.\nNOTE: Accepted image extensions are JPG, PNG, GIF and WEBP files.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nProfile Cover Photo Add-On\nEnabling the Add-On\n1. Go to Finance - Membership Plans:\n2. Click Edit for the product level the admin wish to grant this for:\n3. When the new page opens, click on the Member's Dashboard tab:\n4. Scroll all the way down until this the Profile Photo Uploads section and enable the Profile Cover Photo:\n5. Save Product Details.\nOnce enable, the members will be able to upload their cover photo in their Profile Photo tab, the recommended size is 1520 x 800 px:\nNOTE: Accepted image extensions are JPG, PNG, GIF and WEBP files.\nThe admin will also be able to set the desired width and height in the image settings, members will not be able to show more than what the settings are:\nDevelopers » Image Settings » Profile Photos, Logos & Cover\nThis is how it is going to display:\nStock Images\nThis option will allow members to choose the cover image from the stock libraries. To search for the images, click on the\nStock Photos\nbutton:\nEnable stock image functionality:\nStock Photo Library for Post\nAdd Alt Text to the Cover Photo Image\nTo add an alt text to the cover photo, go to Text Labels > search for \"Alt Text For Cover Photo Image\":\nDefault Member Profile Cover Photo\nThe admin will be able to set a default cover photo in Settings - Design Settings - Brand Images tab as shown below, which will set a cover image automatically until the member selects its own.\nNote:\nCover Photos can also be imported to members in bulk via CSV file, for more information check out the following documentation.\nMember Images: Importing Members with Profile Photos, Logos & Cover Photos",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12114095420/original/a5AJsNsg_RJj7wHh7F7SrofQrHwL5THy-w.png?1662479216",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12114095516/original/Ctx9YPoWVEdKUVh0ItsLj2gVE_4TQSuBgA.png?1662479276",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12114095767/original/vqpYY0G1kq44IjBf3Kn5B6gQGkpGjh5zGA.png?1662479547",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12114095869/original/iRJCbKzt1yb6aqn-CEj99aTXcf-hTvin2Q.png?1662479622",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12176345152/original/toErnB3dSW6s92uQFXEd-VsmLCfnsACLiw.png?1774189690",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12112537527/original/u9I83VP1nQIP9zfnLr3R0n0N2Pes2s0qOQ.png?1659462279",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089773502/original/ji-GIVJyXO-qD93DayDpDOYRSdgh7Ttj0A.gif?1615304833",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089772457/original/iRMubUzUSv0MoLR0PfNDpo3nDe0J6L2oUg.png?1615303643",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12146931456/original/1ecddMT-1VwC9Pe6ycXZ3AdkXlNmrXZdBw.jpeg?1721952196",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12106956473/original/lfha3K0OhBP5tq7KcMl8Om6meCStCwRsgg.png?1648573525",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12114232389/original/ZP55bSGyzGZb73Pih-Q-eH3txMNDKo2hYw.png?1662684046",
+      "alt": ""
+    }
+  ],
+  "content_hash": "85c775c77437d7fd4af4dfe21d76aa724d75d0e20f69d0f4a0483232c00acb02",
+  "fetched_at": "2026-10-19T01:34:48.744362+00:00"
+}

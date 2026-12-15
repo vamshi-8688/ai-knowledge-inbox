@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000099989-how-to-add-member-profile-urls-in-email-templates",
+  "title": "How To Add Member Profile URLs in Email Templates",
+  "text": "How To Add Member Profile URLs in Email Templates\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000099989\nTo add a member's URL to an email in Brilliant Directories, follow these steps:\nNavigate to\nEmails\n»\nEmail Templates\n.\nSelect the email template you want to edit or create a new one.\nUse the variables\n%protocol_website_url%/\n%filename%\nto insert the member's profile URL into the email content.\nSave\nthe changes to the email template.\nVariables explained:\n%protocol_website_url%\nvariable adds the website domain: HTTP(s)://www.website.com\n%filename%\nvariable adds the member profile url but only relatively.\nJust adding\n%filename%\nwill add the relative URL for the member profile which means it will not be clickable.\nIf you need more information, this article may be helpful:\nEmail Template Variables\n.",
+  "images": [],
+  "content_hash": "d5004e0cc710fca83bb45c7bc45e3a88ff3012152abdee5bab58c0ed9a9e52cd",
+  "fetched_at": "2026-10-19T02:20:54.349409+00:00"
+}

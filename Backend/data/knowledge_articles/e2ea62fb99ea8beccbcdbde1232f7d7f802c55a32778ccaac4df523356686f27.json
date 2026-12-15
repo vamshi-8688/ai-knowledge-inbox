@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000107644-02-13-2026-software-updates",
+  "title": "02/13/2026 - Software Updates",
+  "text": "02/13/2026 - Software Updates\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000107644\nWe made updates to several default widgets this week. If you customized any of these widgets and want to update them, you can find the latest code in the corresponding default widget. Please remember that if you have a custom version of any of these widgets, the latest updates will not be pushed to your website.\nFixed an issue that prevented a few sites from connecting to the billing system in some rare cases.\nReleased a new feature called\n“Add Event to Calendar”\n. This allows users to add an event post to popular calendar platforms like Outlook, Google Calendar, and Apple Calendar.\nWidget Involved:\nBootstrap Theme - Display - Posted By Snippet\nRefactored and updated the Social Share Buttons widget on sidebars in the frontend.\nWidget Involved:\nBootstrap Theme - Module - Social Share\nUpdated the\n“Support & Updates”\nsection on the Admin Dashboard to improve compatibility with the Admin Whitelabel setting.\nFixed an issue that caused the system to display error messages when viewing forms in the Admin in some cases.\nFixed an issue that prevented the \"Report\" button from working properly when replying to a private chat on the Member Dashboard.",
+  "images": [],
+  "content_hash": "9332125ab29aaf667cce284745519934024fa8a3393b96289b3dec1d5145c6e8",
+  "fetched_at": "2026-10-19T02:24:38.418048+00:00"
+}

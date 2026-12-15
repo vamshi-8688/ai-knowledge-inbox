@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000000921-web-page-page-types-",
+  "title": "Web Page \"Page Types\"",
+  "text": "Web Page \"Page Types\"\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000000921\nWhen editing a static page (or creating a new static page), the Page Info tab will show a dropdown of options for the \"Page Type\".\nThese are used to tell the system how the page should be handled (including how some functions and variables will be used).\nPage Types\nSingle Web Page\nThis will tell the system that this page is a static page. Content-type pages can use images, call widgets, and more. This is the type that is most likely to be used.\nPost Search Results\nThis page type is designated for post search results (coupons, events, properties, etc.)\nMember Search Results\nThis is typically assigned to the search results page, mostly related to members (e.g.: /california or /doctors/california, etc).\nCustom Widget as a Web Page\nWhen choosing this type of page, it will load only the content of the selected widget and no other code provided by Brilliant Directories. All design settings and the BD framework will be hidden in the Page Options tab; instead, a dropdown with the custom widgets will become available. See:\nUsing the \"Custom Widget as Web Page\" Page Type for the Web Page Builder\nPassword Retrieval Page\nEvery Brilliant Directories website will come with a default URL called /login/retrieval, where members can receive an email to update their password if they forget it. This option allows you to customize the elements on this page.\nUnsubscribe Page\nEvery Brilliant Directories website includes a default URL at /unsubscribed, where members and visitors can unsubscribe from the newsletter.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181397234/original/sWPuwdNAnLdaSL2AhyLBZ0nRF5XYCTtRag.png?1783005296",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181397406/original/-Ox3z22lzuG4t7TBhQsTu5ZII12anPFugg.png?1783005492",
+      "alt": ""
+    }
+  ],
+  "content_hash": "2797c6ef38a7d8ffa9e6b4ca7031bfc6aa3318c4b0664a1f470625c37aec0b12",
+  "fetched_at": "2026-10-19T01:19:45.996328+00:00"
+}

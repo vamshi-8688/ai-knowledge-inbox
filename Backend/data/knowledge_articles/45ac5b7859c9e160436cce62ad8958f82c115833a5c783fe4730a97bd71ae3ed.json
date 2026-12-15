@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000097799-how-to-enable-stock-photos-for-single-image-posts",
+  "title": "How to Enable Stock Photos for Single Image Posts",
+  "text": "How to Enable Stock Photos for Single Image Posts\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000097799\nSingle-Image Posts such as\nblog articles, jobs, or events, (\nSingle-Image Posts vs Multi-Image Posts)\nnow have the option to use the stock photo libraries to select their images.\nTo enable this feature, go to Advanced Settings and check the following option under\nFroala Enable Stock Photo Library:\nOnce the option has been enabled, using the Stock Libraries will become enabled for Single Image Posts:\nClicking on this button will open up the following options:\nEnabling this Feature for Specific Membership Plans or Members\nOn each Membership Plan's Settings, the option to use stock photo libraries can be limited with the following settings:\nThis can also be activated for specific members only by accessing the Quick Edit menu on the Search Members tab:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136936156/original/nb4xoZUbzOgzoybubEjSnm4Uko5RaRl0sg.jpg?1704813937",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136936317/original/WGl4XpIWLnUslizq390c_4M8QM5ok-UUDw.png?1704814094",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136936924/original/ZTWydO-4NUlpXtB1lVtYTlivhTXaLmfF1A.png?1704814557",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136936967/original/5YUKAFX_miuiXphitVwvGoLrLGF9j7SPig.png?1704814594",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12141231184/original/ZcVsgvXS29rG2zijljkGfJ6kTRWiByZmuQ.png?1712248893",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12141231281/original/ULyRlaCbozhXwMWPDrrEevKl94R5Nm5Ekw.png?1712248966",
+      "alt": ""
+    }
+  ],
+  "content_hash": "5d0cc017c31d9e89350caaf58dd0d2f8e229582be3bfab10da108892819527b0",
+  "fetched_at": "2026-10-19T02:20:04.703725+00:00"
+}

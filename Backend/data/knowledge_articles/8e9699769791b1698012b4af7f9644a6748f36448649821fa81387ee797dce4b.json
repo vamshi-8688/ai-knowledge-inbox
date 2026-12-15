@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000030177-05-26-17-software-updates",
+  "title": "05/26/17 - Software Updates",
+  "text": "05/26/17 - Software Updates\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000030177\nWe made updates to several Default Widgets this week. If you have customized any of these widgets and would like to update your customized widget, you can find the latest code in the corresponding Default Widget. Please remember that if you have a custom version of any of these widgets, our latest updates have not been pushed to your website.\nUpdates:\nWe fixed the issue in the billing module that was displaying an \"unsuccessful\" message when a payment was indeed successful in some cases.\nWe updated the Request Review and Invite Colleagues features in the Member Dashboard.\nWidgets Involved:\nBootstrap Theme - Account - Input Invite Emails\nGet More Recommendations\nInvite Contacts Cloudsponge Box\nInvite Friends Header Text\nWebsite - Main Footer Scripts\nSettings Involved:\npromote_feature\npromote_feature_reviews\npromote_feature_invite\nWe updated the method by which Design Settings are saved to prevent an issue that was causing Design Settings to save as blank in some cases.",
+  "images": [],
+  "content_hash": "b68442ea7917a1fc6f217a1e276150596116ebd3798f9f0976caa83a1921a2ac",
+  "fetched_at": "2026-10-19T01:23:53.518331+00:00"
+}

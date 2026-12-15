@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000075850-developer-hub-robots-file",
+  "title": "Developer Hub » Robots File",
+  "text": "Developer Hub » Robots File\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000075850\nTo edit the default version of the Robots.txt file navigate to\nDeveloper Hub >> Robots File\n:\nDefault Rules\nThe default file includes the following rules.\nUser-agent: Googlebot\nDisallow: /api/\nAllow: /\n\nUser-agent: Mediapartners-Google\nDisallow: /api/\nAllow: /\n\nUser-agent: Googlebot-Image\nDisallow: /api/\nAllow: /\n    \nUser-agent: Yahoo-MMCrawler\nDisallow: /api/\nAllow: /\n\nUser-agent: Yahoo-slurp\nDisallow: /api/\nAllow: /\n\nUser-agent: slurp\nDisallow: /api/\nAllow: /\n    \nUser-agent: Msnbot\nDisallow: /api/\nAllow: /\n\nUser-agent: MSNBot-media\nDisallow: /api/\nAllow: /\n\nUser-agent: Bingbot\nDisallow: /api/\nAllow: /\n\nUser-agent: Bing Preview bot\nDisallow: /api/\nAllow: /\n    \nUser-agent: Twitterbot\nDisallow: /api/\nAllow: /\n    \nUser-agent: *\nDisallow: /\nTo add to the file, click inside the text field and add the necessary rules.\nSee\nHow To Add Bots To Your Robots.Txt File (Ahrefs Example)\n.\nRestore Default File\nThe following button replaces any value imputed to the default version of the file:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094106908/original/OpJk8GuLXGPLPrn69hN3Z96LG_XooIXB9A.png?1623774021",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12085399056/original/SMAL8GXCLwyM4T8t-DZRRhzyFxUwMDVmUQ.png?1606162699",
+      "alt": ""
+    }
+  ],
+  "content_hash": "3a474ce44e0ecdbf6e096a6cb46dd10a3b01bff8e08e36ca4c6951bd49bff61c",
+  "fetched_at": "2026-10-19T01:39:59.507823+00:00"
+}

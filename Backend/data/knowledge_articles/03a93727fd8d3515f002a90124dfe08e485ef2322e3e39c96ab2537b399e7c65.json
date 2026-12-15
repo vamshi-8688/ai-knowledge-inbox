@@ -1,0 +1,45 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000036962-google-login-add-on",
+  "title": "Google Login Add-On",
+  "text": "Google Login Add-On\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000036962\nThe One-Click Google Login add-on allows users to register or log in to the website using their Google account.\nThis works with the default Brilliant Directories login and registration system. Existing members can also connect or remove their linked Google account from inside the member dashboard.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nThe add-on can also be purchased individually:\nOne-Click Google Login Add-On\nThis setup requires a Google Cloud project and a Google OAuth Client ID.\nIf Google Maps is already set up for the website, use the same Google Cloud project. This keeps the Google settings for the website in one place.\nThe Google setup screens are managed by Google and may look different depending on the account, project, or Google Cloud updates. The steps below focus on the settings needed for Brilliant Directories.\nStep 1 - Open Google Cloud\nLog in to the Google account being used for the website and open Google Cloud:\nOpen Google Cloud APIs & Services\nMake sure the correct Google Cloud project is selected at the top of the page.\nStep 2 - Create the API Key\nIf Google Maps is already set up for the website, this step can be skipped because the website should already have a Google API key.\nIf an API key has not been created yet, open the Google Cloud Credentials page:\nOpen Google Cloud Credentials\nClick\nCreate Credentials\n.\nSelect\nAPI Key\n.\nName the key something easy to recognize, such as\nGoogle Login\n.\nCopy the API key.\nAfter the API key is created, add the correct HTTP referrers so Google knows which website domains are allowed to use the key.\nFor help editing HTTP referrers, see this article:\nGoogle Maps Issues: Editing HTTP Referrers\nStep 3 - Branding Details\nIn Google Auth Platform, open the\nBranding\nsection.\nOpen Branding\nComplete the required branding fields for the website.\nApp name:\nThe website or brand name users will recognize.\nUser support email:\nThe email users can contact for help.\nApp domain:\nAdd the website homepage, privacy policy, and terms of service URLs.\nAuthorized domains:\nAdd the website domain used for Google Login.\nDeveloper contact information:\nAdd the email Google can use for project notices.\nSave the branding settings before continuing.\nStep 4 - Create OAuth Client ID\nOpen the Google Auth Platform Clients page:\nOpen Google Auth Platform Clients\nClick\nCreate Client\n.\nFor application type, select\nWeb application\n.\nEnter a name for the client, such as\nGoogle Login\n.\nAdd the website domain under\nAuthorized JavaScript origins\n.\nCreate the client.\nCopy the\nClient ID\n.\nThe authorized JavaScript origin should use the live website domain with HTTPS.\nExample:\nhttps://www.yourdomain.com\nReplace\nyourdomain.com\nwith the website’s live domain.\nStep 5 - Add Scopes\nOpen the\nData Access\nsection in Google Auth Platform.\nAdd the following scopes:\n.../auth/userinfo.email\n.../auth/userinfo.profile\nopenid\nThese scopes allow Google Login to confirm the user’s basic profile information and email address.\nStep 6 - Enable the People API\nOpen the Google People API page:\nOpen Google People API\nMake sure the correct Google Cloud project is selected, then click\nEnable\n.\nStep 7 - Copy the Key and ID\nAfter the Google setup is complete, copy the details that need to be added to the Brilliant Directories admin.\nAPI Key:\nOnly needed if a Google API key has not already been added for Google Maps.\nClient ID:\nRequired for Google Login.\nStep 8 - Add the Google Details\nLog in to the Brilliant Directories admin and go to:\nClick on\nSettings\nGo to the\nGeneral Settings\nThe field to add the Google details is in the\nIntegrations\ntab\nAdd the Google details:\nAPI Key:\nAdd the API key if one has not already been added for Google Maps.\nClient ID:\nAdd the Google Developer Client ID.\nMake sure Google Login is enabled in the Integrations settings, then save the changes.\nStep 9 - Allow Google Login\nAfter the Google details are added in the admin, enable Google Login for the membership plans that should offer this option.\nGo to:\nFinance\nMembership Plans\nEdit the membership plan\nEnable\nSign In with Google\nSave the changes\nLive Buttons\nOnce Google Login is set up and enabled, the Google Login button will display on the website.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182540272/original/uYOLpxIX7fwy4Qwb0Fs6424bQuSwim_1Bw.png?1784843073",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182540329/original/7AtuCw0WLVf6Ew6eWg3AO-T5Rx1tckxwxA.png?1784843178",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182540404/original/eDHqplUEBcY7SdrLIRZ8VHOn9rleb5nnWw.png?1784843332",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182540445/original/tz5hx4mbrFsJlnuYfdoJ0vQLg1wqgsxHfQ.png?1784843419",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182540476/original/odr2nC-RN3ZksAHKHrNOodN0rZnvzjv2uw.png?1784843518",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182540510/original/wknTNrcwk6W7t2vTG4LfO96m6OBtlbGxQQ.png?1784843575",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182540587/original/5Xb6blr7aqW_hjfwI2fbHOVjcmxC4aMcWg.png?1784843629",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12085521350/original/UiR9A5NZjpFbu73ouLouCTX2afNyuFqQOg.png?1606348840",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12123265146/original/d5FAko0exSWdFizF5oSKzpyjnA3pCN_sDQ.png?1680022152",
+      "alt": ""
+    }
+  ],
+  "content_hash": "6773bee16a40ab28b6d4f88ce0e3f6eddec3483a87a0592146794acc7e0c7e0b",
+  "fetched_at": "2026-10-19T01:25:54.873901+00:00"
+}

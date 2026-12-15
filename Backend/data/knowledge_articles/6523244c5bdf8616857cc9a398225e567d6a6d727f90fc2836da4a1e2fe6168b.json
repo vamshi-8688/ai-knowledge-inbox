@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000069504-showing-related-posts-by-category",
+  "title": "Showing Related Posts by Category",
+  "text": "Showing Related Posts by Category\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000069504\nHow Does It Work\n?\nThis default widget will display related posts inside the sidebar of your\nP\nost Detail page\ns.\nBy default, it will display\nFIVE(5)\nrelated posts:\nIn this example, we use the Properties but this widget will work with all the post types inside: Content » Edit Post Settings.\nHow To Enable It\n:\nLook for the \"\nBootstrap Theme - Display - Related Posts by Category\n\" sidebar widget inside Toolbox » Sidebar Manager » Post Single Page:\nDrag and drop the widget into the order:\nAdditional Information\n:\n» Toolbox » Sidebar Manager\nHow Posts are Determined to be Related:\nThe widget will follow the exact order outlined below to display Related Posts -\nUser Category Post Match:\nThis means that the system will look for other posts within the same Post Type (Properties) that have the\nsame post type category selected\nfrom the Member posting (Jane Doe).\n- For Properties, it will only skip the category filter and search for Property posts from Jane Doe.\nUser Post Match:\nThis means that the system will look for other posts within the same Post Type (Properties) from the Member Posting (Jane Doe).\nPost & Category Match:\nThis means that the system will look for other posts within the same Post Type (Properties) that have the\nsame post type category selected\nfrom all Members that have published this Post Type.\nOther Match for Same Post Types:\nThis means that the system will look for other posts within the same Post Type (Properties) from all Members that have published this Post Type.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12142649258/original/1hfIJJxqUXRmJ_Sqv8YFgI2Swm-0ELmNEA.jpeg?1714669219",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107083165/original/lwPhbtqclbARXg_AgH5eFY4HWaNwf7VAzw.png?1648771405",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107083211/original/RFVt5_Did_0cnwlc0LTg1f-YSx6tPpxhiA.png?1648771568",
+      "alt": ""
+    }
+  ],
+  "content_hash": "bff1138c4443edbd3dcdf63dcfa8314ce5c94c23e10018f8dab684d18f964a1f",
+  "fetched_at": "2026-10-19T01:37:26.036528+00:00"
+}

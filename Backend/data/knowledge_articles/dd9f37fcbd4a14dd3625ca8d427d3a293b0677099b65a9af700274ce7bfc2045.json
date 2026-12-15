@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682658-how-to-add-a-snippet-of-code-to-every-page-of-a-site-in-the-head-section",
+  "title": "How To Add A Snippet Of Code To Every Page Of A Site in The HEAD Section",
+  "text": "How To Add A Snippet Of Code To Every Page Of A Site in The HEAD Section\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000682658\nThere are many 3rd party applications that require adding a snippet of code to every page on the website. To do this, we simply add the code to the Website's HEAD.\nPlace the code that the 3rd party application requires to be present on every page on the site.\nGo to Settings >> Design Settings:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12111332240/original/X5ZBkgvSsU6xIYzVeBU8F2ae422NhG64HQ.png?1657167789",
+      "alt": ""
+    }
+  ],
+  "content_hash": "ddb671fea70b9621ef0fed77bee0e1196e1f239e5e9b14d9baacecdd3d8fdbe5",
+  "fetched_at": "2026-10-19T01:19:07.070467+00:00"
+}

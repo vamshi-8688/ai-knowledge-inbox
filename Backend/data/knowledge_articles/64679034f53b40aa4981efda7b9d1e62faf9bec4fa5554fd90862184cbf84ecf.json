@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000097731-how-to-apply-coupon-codes-or-price-overrides-in-the-admin-when-manually-creating-an-order",
+  "title": "How to Apply Coupon Codes or Price Overrides in the Admin When Manually Creating an Order",
+  "text": "How to Apply Coupon Codes or Price Overrides in the Admin When Manually Creating an Order\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000097731\nWhen manually creating an order in the Admin Area, there is no need to apply a coupon code. Instead, the order price can be adjusted directly, allowing any discount or price override to be entered manually.\nCreating a Manual Order with a Custom Price\nLog in to the Admin Area.\nNavigate to\nMy Members → Search Members\n.\nLocate the member and click\nActions → Payment History\n.\nClick\nNew Order\nin the upper-right corner.\nSelect the appropriate\nMembership Plan\nand\nBilling Cycle\n.\nEnter the desired price for the order. This value overrides the default price for the selected membership plan, making a coupon code unnecessary.\nComplete the remaining order details as needed.\nClick\nSave Changes\nto create the order.\nThis approach can be used whenever a discounted price or one-time price adjustment needs to be applied to a manually created order.",
+  "images": [],
+  "content_hash": "810a667908e07da190dcc9740496a8543991eb51e1d20404d8c2e662cdc675c9",
+  "fetched_at": "2026-10-19T02:20:02.756761+00:00"
+}

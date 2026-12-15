@@ -1,0 +1,25 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000030821-lead-settings-receiving-indirect-leads-automatic-lead-matching-",
+  "title": "Lead Settings » Receiving Indirect Leads (Automatic Lead Matching)",
+  "text": "Lead Settings » Receiving Indirect Leads (Automatic Lead Matching)\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000030821\nTo edit the general settings for \"\nReceiving Indirect Leads\n\" when using the Advanced Lead Matching package go to: Interactions » Member Leads\n»\nAutomatch Workflows » \"\nEdit\n\"  and click on the \"\nReceiving Indirect Leads\n\" tab:\nAvailable Settings within \"Receiving Indirect Leads\"\nThese settings control what happens when a lead is matched to a qualified member automatically (indirectly).\nA Lead can be matched to a member automatically if it is submitted through the \"Get Matched\" page of the website and “Automatically Match Leads To Qualified Members\" is set to \"\nYes\n\" in the General Lead Settings tab.\nShould Members Receive Indirect Leads\nSelect \"\nON\n\" to allow members to receive leads that are automatically (indirectly) matched to them.\nSelect \"\nOFF\n\" to not allow members to receive leads that are automatically matched to them.\nIf \"Automatically Match Leads To Qualified Members\" is set to \"Yes\" in the General Lead Settings tab, it is recommended to set this to \"Yes\" for most websites.\nMember Notification Type\nSelect \"\nPreview\n\" to send the member who received the lead a portion (preview) of the information submitted in the lead, rather than all of the information submitted in the lead. This preview will typically contain the content of the lead, but will not contain the contact information (phone and email) of the person who submitted the lead. Members will have to accept or purchase the lead in order to see the complete information of the lead.\nSelect \"\nComplete\n\" to send all of the information submitted in the lead immediately without the need to accept or purchase the lead.\nLabel Indirect Leads As\nSelect \"\nPending\n\" for each indirect match to count only against the \"Maximum Matches\" number set in the General Lead Settings tab. Select \"Accepted\" for each indirect match to count against both the \"Maximum Matches\" and the \"Maximum Acceptances\".\nIf \"\nPreview\n\" is selected as the \"Member Notification Type\" above, then \"Pending\" is the recommended choice. If \"Complete\" is selected as the \"Member Notification Type\" above, then \"Accepted\" is the recommended choice.\nPreview Email Template\nSelect the email template to send to the member if \"Preview\" is selected above.\nComplete Email Template\nSelect the email template to send to the member if \"Complete\" is selected above.\nCopy Admin On This Email\nSend a copy of the \"Preview Email Template\" or \"Complete Email Template\" to the Admin email address(es) when it is sent to a member.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12116693118/original/rdGBmdSXiz4YR8STvA3RXjzYMcSt6yEqvw.png?1667340476",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12116693152/original/SR-1_7FDrPJH2pHIZrCmaQPOLI27uuc1Og.png?1667340519",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12115155274/original/NQlJyLy6f3QLOp4yPFq9-P0v8QKsTKtHuA.png?1664306528",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12115155295/original/PV8s11YcFayIBPYS-0nv4QMEOnuca8ek1w.png?1664306575",
+      "alt": ""
+    }
+  ],
+  "content_hash": "99a38ae8ea36cb11e1c94a23d778925e7e074eeccb70f7fb373455bec579fadf",
+  "fetched_at": "2026-10-19T01:23:58.097339+00:00"
+}

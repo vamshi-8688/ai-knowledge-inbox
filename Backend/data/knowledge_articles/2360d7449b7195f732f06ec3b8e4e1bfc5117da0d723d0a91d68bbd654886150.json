@@ -1,0 +1,57 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000657865-predictive-keyword-search",
+  "title": "Predictive Keyword Search",
+  "text": "Predictive Keyword Search\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000657865\nSearch functionality is a key element of any directory website… It’s how the users are able to find the information they need.\nThe Predictive Keyword Search add-on can help users find information on the website even faster. With this add-on, as a user begins typing their search term into the website’s search field they will instantly be presented with potential search results.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nPredictive Keyword Search Add-On\nEnabling the Add-On\nTo customize the auto-suggest on the website please follow these steps:\nGo to Developers Tools:\nClick on Autosuggest Settings:\nAuto-Suggest Settings\nRule Variable:\nThis is the variable that will be linked to the search box the admin would like to apply the auto-suggest rule to.\nThe admin can locate the current variable being used by hovering the mouse over the search box and inspecting the element. Here is a quick video that shows how to complete this.\nThese are the default options that we provide:\nWhen any of the default options is being edited or created, they all have the same setting options:\nUse a Class or ID:\nIt is always recommend to select \"Class\".\nEnable Auto-Suggest After How Many Characters:\nThis is the number of characters a website visitor needs to enter before the auto-suggest starts to show options.\nMaximum Auto-Suggest Limit:\nThe total number allowed to be shown. If there area total of 25 possible results, but the limit is 10, only ten lines will show(1 header and 9 results), respected the order that it was set in the \"Select the features the admin would like to be searched in the autosuggest rule\" section. Keep in mind that the number set here includes the heading of each section.\nExample:\nIf the maximum Autosuggest limit is set to 2\nIt will show the Header and just one listing.\nAuto-Suggest Rule Settings\nEnable Listings:\nThis decides whether or not listings will appear in the auto-suggest. The same setting is available for all features and categories as well.\nLimit:\nThe amount of listings that will display so long as the max limit has not already been reached.\nPhoto:\nThis allows the admin to decide whether or not a photo will display in the auto-suggest. We suggest turning this on for Listings and all features.\nLink:\nTurning this on will automatically take the visitor to the next page. Turning this off will auto-fill the box with that entry, but still allow the visitor to add a location. We suggest setting categories to \"no\" and the rest \"yes\".\nShow Header:\nThe \"Header\" is the main title for that section. The following image shows three features that have \"Show Header\" as \"Yes\".\nLocation:\nIf \"Yes\" is selected, the location for that member or data post will show in the auto-suggest. In the image above, \"Listings\" have this set to \"yes\".\nDetails\n: This will add a second line of information in the auto-suggest. The details vary on the item selected:\nListing Details = The top-level category\nSub-Categories Details = The top-level category. If it is a sub-sub, it will show the parent category (sub-level)\nAll Feature Details = They will show the name of the Feature. Some customers prefer to use this instead of the \"Show Header\" option.\nEditing The Order\nThe auto-suggest also allows the admin to easily change the order of items being shown in the auto-suggest.\nThe highlighted modules are the ones active on the rule that's being edited:\nIn order to restore the settings back to default, click on the Restore Button:\nThis tool will reset\nall\nthe settings to their default version and delete any updates the admin have completed so far.\nTo learn more about this add-on, please read this article:\nHow To Edit Keyword Search Autosuggest Settings For Member Searches",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12097447705/original/MO8UE9DMqNGpwPTxPv8dkNZFpJk0G2PQLA.png?1630107474",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12097447698/original/XMwffWbkT0Xvo432CfqzoKzjXazkabyUOQ.png?1630107427",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/5033775196/original/blob1440439599892.gif?1440439611",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12097447732/original/bF9iJ6eZ4D05RwuPrj6_edS7Yfjs3W2-zg.png?1630107528",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12118956367/original/CUjAROnYyA7KyAp4ZQuTGUGcgo3K3IiMCA.png?1671733677",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12119086796/original/5vl4aYAaUQPLKu8LNaGZHXl0W_WOenZBsg.png?1672168400",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12119087135/original/x7M723z0wlml-JNdQmoPDxLeUCpHRMIeyA.png?1672168781",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12086685851/original/xoFeXeZl7NF5oAFIn53s-JHs5P6GYN_3VA.png?1608734906",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12097447784/original/--FhxQfia9JAahVz2ug664v1yzZdGLv_-A.png?1630107934",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12075252347/original/ylWjmcI79liIL7FiexS-0UPUdchDT4_S2A.gif?1584457149",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12075252142/original/Sv_4CP7qAeFT8Kv1yy94Jt8fdXOYp-dC-w.png?1584456928",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12097447789/original/3H4ZnzpcTByfTgvm-ZLImGevpBGK41Qg3g.png?1630107990",
+      "alt": ""
+    }
+  ],
+  "content_hash": "5827efe76f5b42e016522ecaef1db0b33d2bc258ad98976b358fe42643b40cf8",
+  "fetched_at": "2026-10-19T01:18:11.846546+00:00"
+}

@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000098255-delete-the-website-logo",
+  "title": "Delete the Website Logo",
+  "text": "Delete the Website Logo\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000098255\nA website logo can be removed whether it was uploaded as an image or created using the\nLogo Designer\n.\nDeleting an Uploaded Logo Image\nIf the website logo was uploaded as an image:\nLog in to the Admin Area.\nNavigate to\nSettings → General Settings\n.\nOpen the\nBrand Images\ntab.\nScroll to the\nWebsite Logo\nsection.\nClick the red\nX\nto remove the current logo.\nAlternatively, click\nReplace Image\nto upload a new logo.\nNote:\nAfter removing the logo image, the website title will automatically be displayed in its place.\nYou can learn more about the Website Logo settings here:\nSettings » General Settings » Brand Images Tab\nDeleting a Text-Based Logo\nIf the website uses the\nLogo Designer\ninstead of an uploaded image:\nNavigate to\nSettings → Design Settings\n.\nOpen the\nLogo Designer\nsection.\nClear the contents of both the\nLogo Designer\nand\nLogo Slogan\nfields.\nClick\nSave Changes\n.\nYou can learn more about the \"Logo Designer\" settings here:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000045051",
+  "images": [],
+  "content_hash": "5f759d901a73fecf89e28c0e7bbf3f645213c0a10c633abd265f4c438d768e12",
+  "fetched_at": "2026-10-19T02:20:11.589652+00:00"
+}

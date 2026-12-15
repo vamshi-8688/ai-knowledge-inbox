@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000016234",
+  "title": "Google Maps Troubleshooting | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nSection: Settings\nGoogle Maps Troubleshooting\nGenerating a New Google Maps API Key\nA new Google Maps API key may be needed when setting up Google Maps for a new website, adding another Brilliant Directories license, or replacing an existin...\nGoogle Maps: Add APIs\nIf Google Maps or location search is not working, one of the required Google Maps APIs may not be enabled in Google Cloud.     This can happen even if the ...\nGoogle Maps: Edit HTTP Referrers\nIf Google Maps is not loading after the API key was added, the website domain may be missing from the key’s HTTP referrers.     HTTP referrers tell Google w...\nGoogle Maps Issues: Billing Errors\nBilling problem shown in the admin. When billing is not active on the Google Cloud project, the Google Maps API Status card on the dashboard shows a red Bi...\nGoogle Maps: Verify Domain\nAccording to Google guidelines:   \"If you already own a domain name (such as example.com), and you want to use this domain name as the name of your Clo...\nGoogle Maps: Reducing Usage and Costs\nGoogle Maps is used for everything related to locations in the system:   Contact Details form   Members choosing Service Areas in the Member Dashboard   Mem...\nGoogle Maps: Removing All Maps\nGoogle Maps is used for everything related to locations in the system:    Contact Details form   Members choosing Service Areas in the Member Dashboard   Me...\nGoogle Maps API: Features, Functions, and Key Considerations\nThe Google Maps API plays an essential role in powering location-based features on Brilliant Directories websites. By integrating directly with Google’s map...\nSet Up Pretty URLs with Google Maps\nThis article covers the steps to create a second Google Maps API key for use with the Enable All Location Features For \"Pretty URL\" Search Results...\nGoogle Maps Issues: Index\nThere are 3 errors that can cause momentary interruptions to the Google Maps integration:      Missing an API  Missing HTTP Referrers  Billing Errors      T...",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "6a90ce574df9cc32d22c0386c04b3e60038a183f3838fdac5dfae9fd1319e0e4",
+  "fetched_at": "2026-10-19T01:16:03.455116+00:00"
+}

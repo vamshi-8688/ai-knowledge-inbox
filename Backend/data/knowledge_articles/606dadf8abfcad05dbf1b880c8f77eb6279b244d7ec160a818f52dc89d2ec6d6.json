@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000042604-03-23-18-software-updates",
+  "title": "03/23/18 - Software Updates",
+  "text": "03/23/18 - Software Updates\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000042604\nWe made updates to several Default Widgets this week. If you have customized any of these widgets and would like to update your customized widget, you can find the latest code in the corresponding Default Widget. Please remember that if you have a custom version of any of these widgets, our latest updates have not been pushed to your website.\nUpdates:\nWe moved the \"Keyword Search\" Menu Item from the Settings Tab to the Developers Tab in the Admin Menu and changed the name of the menu item to \"Autosuggest Settings\".\nWe fixed an issue which was affecting the normal behavior of the Recent Events Widgets when the Recurring Events Add-On is active.\nWidget Involved:\nBootstrap Theme - Display - Recent Events\nWe fixed an issue that was affecting the Tags functionality on search results pages for posts when the Insta-Load Search Results Add-On was active.\nWe fixed an issue which was affecting saving the \"Quick Edit\" page accessed in the \"Actions\" menu in the Search Members page in the Admin.\nNow Admin Moderators can only update their own Admin credentials.\nWe fixed an issue which was affecting the logic of the Multi-Member Manager Add-On in the Admin Dashboard.\nWe made an improvement to how the system handles all search result pages when the Insta-Load Add-On is active.",
+  "images": [],
+  "content_hash": "8b151b740f887f18cac05bfc55d9ad36cbc9a7d7f09a8dd1af4d119f5a440572",
+  "fetched_at": "2026-10-19T01:27:09.849637+00:00"
+}

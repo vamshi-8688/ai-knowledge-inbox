@@ -1,0 +1,37 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000048094-featured-members-on-homepage",
+  "title": "Featured Members on Homepage",
+  "text": "Featured Members on Homepage\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000048094\nOverview\nBy default the website has the option to display new members on the homepage. The Feature Members on Homepage add-on lets the admin select specific members to show on the homepage.\nThis add-on can provide additional revenue channels, member upgrade benefits and more by letting the admin hand pick members, new or old, to be displayed on the homepage.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nFeature Members On Homepage Add-On\nEnabling the Add-On\nGot to Members - Search Members:\nLocate the member the admin would like to update and hover over the \"Actions\" and click on ''Quick Edit\"\nClick on the Listing Settings tab at the top and change the Homepage Featured Member Order of the member.\nClick on \"Save Changes\".\nImportant\n: The system will not allow to add more than one member in the same position. If there are more than one member it will show something like the image below. Please edit those members and move them into their respective order.\nSelecting the Featured Members Streaming Widget\n1. Go to Settings - Design Settings - Homepage - expand the Select Content to Display:\n2. Select the \"Streaming Featured Members\" option:\n3. Click on \"Save Changes\"\nThere are different primary sections that the admin can edit by clicking on\n\"Edit Settings\"\nImportant Note\nThe maximum number of allowed featured members is 24.\nStreaming Section Settings\nTo learn more about the streaming settings please go to the link below:\nStream Content On The Homepage (Coupons, Articles, Members & Others)",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090967224/original/g3pkHHF57V0_bwpOblMr7F1U-6pj6Xmm8A.png?1617735461",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090967267/original/ox04S7w78UzcTuOLpAx3KVmQv1SolVkf0w.png?1617735556",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090967287/original/mC2p_mUl79fuf8EYIQasXhs6zYiLbh_Pog.png?1617735596",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090383090/original/6KUmM9Vfw6NiBKe9dRbcnwWzQIyc-2dfGg.png?1616519961",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090967346/original/V251O_PEdjTBabOs_u8givjvd9MSmuDPRw.png?1617735694",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090967398/original/LSZsxMgjJbkVWpKk8RMotzfvxbGNy7u07w.png?1617735744",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090967407/original/nulZhUQ76QKfiW2oqA7XLBfCTIm9wE1r2w.png?1617735762",
+      "alt": ""
+    }
+  ],
+  "content_hash": "90d2e7431663f3888f5d6e3a8d77e5dffb808f1aefbc78776707f53f6d21f07c",
+  "fetched_at": "2026-10-19T01:29:48.003415+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000102884-how-to-search-for-members-through-the-api",
+  "title": "How to \"Search\"  for members through the API",
+  "text": "How to \"Search\"  for members through the API\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000102884\nIn this article, we will be going over how to \"Search\" members using the /search API .\nWhat this API endpoint allows to do is to send information to the endpoint, just like it would emulate the functionality of using one of the member search features on the site.\nHow to \"Search\" Members\nThe user search API leverages various parameters to retrieve data displayed the same way as on member search results pages on the site.\nParameters\nThere are 10 parameters that can be used to filter the results.\ndynamic:\nSet to 1 to simulate a Dynamic Category Filter search.\nq:\nEnter a keyword to search for in member data.\npid:\nEnter member Top Level Category ID to search for. Enter a comma-separated list of IDs if the Dynamic Category Filter search is enabled.\ntid:\nEnter member Sub Level Category ID to search for. Enter a comma-separated list of IDs if the Dynamic Category Filter search is enabled.\nttid:\nEnter member Sub-Sub Level Category ID to search for. Enter a comma-separated list of IDs if the Dynamic Category Filter search is enabled.\naddress:\nEnter the location to search for. Example: Los Angeles, California, United States.\noutput_type:\nEnter the type of response to receive. Valid options - html, array. By default the results will show in HTML similar to the search results page on the site. If set to Array the results will show in a JSON array.\nlimit:\nEnter the maximum number of search results to return per page of results.\nsort:\nSet the Order the data would be display. The options here are :\nreviews, name ASC, name DESC, last_name_asc, last_name_desc\npage:\nEnter the page number of results to return. For Example, enter 2 to return the second page of results.\nExample with Postman\nWhen endpoint is sent by default the results will show in the HTML format, the same as the search results page:\nWhen selecting Array as the output_type, the results will show in a Json Array format:\nImportant Note\nWhen using the address field, it is required for the site to have the Pretty URL advanced setup enabled. For more information on how to do so:\nSet Up Pretty URLs with Google Maps",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12154344470/original/oSNp0ftvvSXQX5QmKczC8qyDuz-Km290mA.png?1734720614",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12154348016/original/qa0Da5GCeJDzL6RX8KI5FPNogQpiLOdBmw.png?1734724637",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12154348108/original/TtLqBUZyGUZdfrOxYqaau-eYWLoW0IqPfg.png?1734724689",
+      "alt": ""
+    }
+  ],
+  "content_hash": "3aec627e45a0797d8684ae2a49f9a792e5b2c63ab68227a537cc6a3ac71b95aa",
+  "fetched_at": "2026-10-19T02:22:34.656378+00:00"
+}

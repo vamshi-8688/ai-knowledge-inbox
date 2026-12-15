@@ -1,0 +1,61 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000087485-troubleshooting-member-keyword-search-result-issues",
+  "title": "Troubleshooting: Member Keyword Search Result Issues",
+  "text": "Troubleshooting: Member Keyword Search Result Issues\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000087485\nImportant Note\n: This is a continuation of the\nMember Search Result Issues Overview\narticle hence we highly recommend our users go over the original article before diving into specific search result issues.\nHow to Conduct a Keyword Search\nKeyword searches can be conducted from any search module that offers a keyword search field:\nHow To Troubleshoot Keyword Search Issues\nIf a keyword search has been conducted and expected members are not appearing in the search result, here are a few things to check that might play a role in this:\nCheck The Category Keyword Searches Search Setting\nThe\nCategory Keyword Searches\nsetting under\nSettings\n>>\nGeneral Settings\n>>\nSearch Settings\nplays an important role in member search results:\nThe Strict Match keyword search will return the category results if the keyword is an exact match for a category or a category keyword. If the user searches for a keyword that is not an exact match, it will continue looking through the rest of the member profiles and return members that have that keyword in their profile.\nLet's use the member down below for example with the name Johnny Cook, who selected the sub-level category\nAmerican Food\n:\nIf the user conducts a keyword search with the wording \"american\", this member will not show up in the search result:\nThe reason for that is the\nCategory Keyword Searches\nsetting is set to be\nStrict Match\nand there are no exact matches for a category or a category keyword:\nIf the user conducts a search for \"american food\" instead, the member specified will indeed show up in this keyword search result:\nAs this is an exact match with the sub-level category named \"American Food\" this member is selected.\nLet's change the\nCategory Keyword Searches\nsetting to be\nBroad Match\ninstead and see the difference:\nThe Broad Match keyword search will return the results if a keyword is a match for the start of a category name or category keyword.\nIf the user conducts a keyword search again with the wording \"American\", the member specified will indeed show up in this search result this time:\nFor more information regarding the differences between the Broad and Strict Match keyword searches, please refer to the article down below where this is explained in detail with additional examples:\nMember Keyword Search Type\nCheck If The Expanded Keyword Search Add-On Is Enabled\nIf the\nExpanded Keyword Search\nadd-on is enabled on the site, wordings saved in default fields like About Me, Phone Number, or custom fields created on the site will all be taken into consideration:\nLet's use the same member as an example, in the About Me section for this member, we can see the wording \"Mexico\" has been used:\nAs the Expanded Keyword Search add-on is enabled on this site, conducting a keyword search with \"Mexico\" would indeed display this member as a result:\nIf we disable the add-on for testing purposes:\nThe member will no longer show up on this search result:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12109644360/original/WRKBN_Il5T_9Skng5ifsyS2opQGpPlZmTw.png?1653929914",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12109946126/original/0V_VOpxQbgu72nCMf6AW6A1Ou4NKaBjHyA.png?1654542330",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12109946624/original/QFOr6ZS5XZbcJezUuktau1dCDYdaFkAKHQ.png?1654542977",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12109946648/original/TiarpNRZQ_543ksOFX9DRtjPXYnonHFa0A.png?1654543027",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12109946785/original/Vh8li4GaDoHsBvWHss01mbCaGXVQZ1L8bg.png?1654543237",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12109946825/original/7Ep0_2I20PaJUbIyA0RnYID5cReJQTNb4w.png?1654543296",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12109946908/original/LzXTJ9LRZ319rTu4v4a5_ZmjZ4rmYf5OsQ.png?1654543413",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12109947239/original/ewcW3MBcOxKtkOt0M1j_uPIdMJwLa78xWw.png?1654543920",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12109948316/original/sdRH3nJ_lkM6G6FAc4c3QiFqsEeeQy9bDA.png?1654545563",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12109948594/original/P5evWg6UNQGu9nt3sMzR_MrnOWyZUpPFWA.png?1654545931",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12109948626/original/lFqvW4L23wky3ZQ6GEMJHVWYmBtXKI_b9Q.png?1654545982",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12109948637/original/wOpi8No7PHCM8oeau6zBTaNKl-zrxbFD-w.png?1654546001",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12109948648/original/TxO4FWR3dCJfc7L63_ISNLe_Q5EFDcpDtA.png?1654546022",
+      "alt": ""
+    }
+  ],
+  "content_hash": "997b475b718fa85e0d49bd9a1409107ac9f9886489769317c8b7ade01a643e52",
+  "fetched_at": "2026-10-19T01:46:34.153841+00:00"
+}

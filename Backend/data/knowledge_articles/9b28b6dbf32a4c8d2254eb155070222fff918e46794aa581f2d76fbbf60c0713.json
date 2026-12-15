@@ -1,0 +1,49 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000104272-error-reporting-for-php-and-widgets-forms-and-menus",
+  "title": "Error Reporting for PHP and Widgets, Forms, and Menus",
+  "text": "Error Reporting for PHP and Widgets, Forms, and Menus\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000104272\nError handling has been improved across all BD websites, including widgets, forms, and menus.\nInstead of pages or features failing to load silently, regular users will now see clear and friendly messages when something doesn’t work as expected. Admins get more detailed information to help identify and resolve issues quickly. For more complex situations, our support team continues to receive full technical details to provide additional help.\nThe PHP errors will show up on these sections:\nWidgets\nForms\nMenus\nMinor Errors\nThese are the kinds of errors that will break certain functionality, like a search bar, but not the entire page.\nWebsite Member/User for Widgets\nIn this example, the header search module is missing. Users won't see the error, the section will simply not appear.\nWebsite Admins for Widgets\nThere will be more information available when a website admin is logged in. The widget name and/or PHP error will be displayed.\nWebsite Member/User for Forms\nIn this example, the\nWebsite - Contact Us\nform is missing. Users won't see the error, the page will simply show blank.\nWebsite Admins for Forms\nThere will be more information available when a website admin is logged in. The form name and/or PHP error will be displayed.\nWebsite Member/User for Menus\nIn this example, the footer menu is missing. Users won't see the error, the section will simply not appear.\nWebsite Admins for Menus\nThere will be more information available when a website admin is logged in. The menu name and/or PHP error will be displayed.\nEdit Mode\nThis also appears when the website is in \"edit mode\" accessible through the admin bar.\n»\nHow to Locate Widgets, Sidebars, Menus, and Forms Via Admin Bar\nCritical Errors\nThese kinds of errors will shut down an entire site or page.\nThese errors will automatically notify our technical team so they can investigate the issue.\nWebsite Member/User\nThere will be a message indicating that the site cannot load the page with an option to return to the homepage.\nWebsite Admins\nThere will be more information available when a website admin is logged in. The widget name and/or PHP error will be displayed.\nBrilliant Directories Support\nOur technical and support teams will be able to see in-depth information about the error so we can quickly resolve the fatal error presented by the website.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12160884055/original/98vrPFTr8OzSG7TclmHUlqrXTFc2JV6jJQ.png?1746497857",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12160882608/original/t0de5HB_WIMvfRtxY8C4vpZglUHdBdXCUw.png?1746493786",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161496255/original/RZu_hX3ZhbnKZAlhg_xo-shedx2QSPc7Dg.png?1747603631",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161496245/original/zodG-1RxrZFUG7qAdt3oUR-Ntp502sZOiQ.png?1747603591",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161496362/original/d2kJ5pLAW_yq7Y8PgIIkrmyvm9HJfFl29Q.png?1747604244",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161496381/original/Ia6VPFdeuxOBnIMda92M8d3X1DHVxPUtWA.png?1747604324",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12160882611/original/irclxZUH27fbkGOzGkrYXmbTZRBjP5ipUg.png?1746493795",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12160883588/original/tjZX0R4Ci41244tGL9qXJa5Nkano1TUelA.jpeg?1746496769",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12160884103/original/JiiY-OzNUxF13lE2we94a3YV7xXNpcoODQ.jpeg?1746498012",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12160882321/original/Fsdlxa1CVsHg5Z6Bc2kVInS4tHolMkdBxw.png?1746493216",
+      "alt": ""
+    }
+  ],
+  "content_hash": "c2de6552dda96869a571056406133df2e91b94b700f66366ebc00160229b4591",
+  "fetched_at": "2026-10-19T02:23:13.051123+00:00"
+}

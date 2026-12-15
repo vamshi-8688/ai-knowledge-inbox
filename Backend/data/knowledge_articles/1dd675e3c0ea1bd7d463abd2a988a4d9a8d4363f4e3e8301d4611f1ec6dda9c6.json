@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000070467-get-parameter-rule-for-member-search-results-parentid-123-",
+  "title": "Get parameter rule for MEMBER search results \"&parentid=123\"",
+  "text": "Get parameter rule for MEMBER search results \"&parentid=123\"\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000070467\nMember search results can be filtered by adding the\nparentid\nparameter to the search results URL.\nThis returns sub-account members assigned to the specified parent member ID.\nURL Format\nUse the following URL structure:\nCopy\n/search_results?parentid=123\nReplace\n123\nwith the parent member's User ID.\nFind the Parent Member ID\nTo locate a member's User ID, see:\nHow to View a Member's Unique ID Number in the Admin Area\nExample\nIf the parent member's User ID is\n18\n, the search results URL would be:\nCopy\n/search_results?parentid=18\nThe search results page will then display members assigned as sub-accounts of that parent member.\nHow To View A Member's Unique ID Number In The Admin Area",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181295990/original/greR2LWKUQQJ0BGkJEx85ZhtEuyzsZq8nw.png?1782860152",
+      "alt": ""
+    }
+  ],
+  "content_hash": "cd29d168015710aca89fc8dbe86b7eb98c95058e320610fb54524f9f028298a2",
+  "fetched_at": "2026-10-19T01:37:57.052497+00:00"
+}

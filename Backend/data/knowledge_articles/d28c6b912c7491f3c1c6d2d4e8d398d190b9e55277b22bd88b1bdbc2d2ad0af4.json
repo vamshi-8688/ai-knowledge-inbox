@@ -1,0 +1,29 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000078433-how-to-disable-enable-a-widget",
+  "title": "How To Disable/Enable a Widget",
+  "text": "How To Disable/Enable a Widget\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000078433\nDisabling a custom widget keeps it saved on the website but prevents the system from using it on the live site. This makes disabling a reversible alternative to deletion: the widget remains available and can be re-enabled at any time.\nNOTE: Only custom widgets can be disabled and enabled — default widgets don't have this option.\nDisabling a Widget\nTo disable a custom widget, navigate to\nToolbox >> Widget Manager\nand click\nDisable\nin the\nActions\ndropdown:\nOnce clicked, a confirmation pop-up will appear:\nOnce confirmed, the widget is highlighted in red and a \"\nDISABLED\n\" tag is added to it:\nRe-Enabling a Widget\nTo re-enable a widget, click\nEnable\nin the\nActions\ndropdown:\nFiltering Enabled and Disabled Widgets\nTo filter between enabled and disabled widgets, use the\nEnabled / Disabled\nfilter dropdown:\nIMPORTANT:\nIf two customized widgets on a site have the exact same name, the widget with the greater ID number is used. To prevent conflicts and confusion, rename or disable the version of the widget that should not be used on the website.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184958309/original/jRJPZVXznjcc9DM-SMEuHqzwuCVtwLJCtQ.png?1789005522",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180345729/original/aC9EprGrM02w3B4OF9oHYN7T0nK_KcQA0g.png?1781291204",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184958397/original/KaFA49vfCWjlg1SoC7CruBs2UmxbAmcxcQ.png?1789005700",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184958467/original/i5TVA1Yj8zEwBdlEuc08pdfeQkxrkImYRA.png?1789005758",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184958472/original/ZX0inj0jo8ZrU3pQNDm_utJq7PJL6hRRRg.png?1789005799",
+      "alt": ""
+    }
+  ],
+  "content_hash": "d5a4094ce93ac6d062bb5dfaba6dae0954e8888250e29e9ac51cdc104aaec329",
+  "fetched_at": "2026-10-19T01:41:55.749585+00:00"
+}

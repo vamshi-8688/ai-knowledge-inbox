@@ -1,0 +1,61 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000076567-emails-compose-emails",
+  "title": "Emails » Compose Emails",
+  "text": "Emails » Compose Emails\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000076567\nTo compose an email from the back end, navigate to\nEmails - Compose Email:\nOverview of the Fields\nClicking the \"Compose Email\" button will open a modal window displaying the available fields and options for writing and sending a manual email through the system.\nFrom Name\nBy default, the website name will be autofilled, this is an editable field nonetheless.\nTemplate\nThis dropdown contains a list of custom and default\nemail templates\n.\nFrom Email\nThe default website email will be autofilled; the prefix is an editable section, nonetheless.\nInclude Default Website Signature\nThis dropdown contains options to select between the default\nWebsite Signature\nand the signature of the Admin sending or composing the email.\nUse Different Reply-To-Address\nSelect the reply-to address (if different from the 'From' email).\nPrimary Recipients\nAdd a list of the recipients of this email. Once added, hit ENTER or TAB on the keyboard to add the email address to the recipients field.\nAll One Email\nIt sends one email with all of the email addresses listed as recipients.\nOne Per Recepient\nIt send a separate email to each recipient with each individual email address as the recipient.\nCC/BCC\nThe CC/BCC option can also be selected to add additional carbon copy fields.\nSubject\nField to add the subject line for the email.\nEmail Content and Preview Email\nAdd the content for the email or the body of the email to this section. Preview the work by selecting this option:\nTest\nThe end product by sending it as a test to an admin of the site with a valid email address:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180354373/original/sJVSdyTJK7BmE07EdMleFx0Qgfnn0Ltumw.png?1781301820",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12165740575/original/GEQkN8Wx7WptqOKn6u4ojN1E-AAaNnlb3Q.png?1755014887",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12165740712/original/nvmv_qC2dmTgphLVxCB0dHfAA4HpI8a89w.png?1755015016",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12162307345/original/hoimTk7mzSZfz1dYK_R5VP03tTWW4mpVaw.png?1748993663",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12162307272/original/ywbspMDN0Be0-dvkNfnoizChzk84mFLK0w.png?1748993576",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12162776475/original/BVHvXd9cnDQrLFmyHU8zFssDTxhtmDQmPQ.png?1749758897",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180354452/original/2NaWznIseJMTrH4lw350H8cset8lMI41bA.png?1781301907",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12165741477/original/OJukOrN1I-KCVTmLbeTqVpdkdewDJqm8ZA.png?1755015563",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12165741654/original/plRpPV3Q0U_R32wJDg6D994gV3mMnzMetw.png?1755015762",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12162776333/original/1Vb3MzAzGrk7Tz5whIQixU31bwEG72w0oQ.png?1749758702",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12166100075/original/TzdmgOOGEqKqAzNOGb5PbsMxCFe5qmlneg.png?1755622594",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12166100198/original/aCGWcogv97Ka3GdL0BgpL3l-Du2zk16iaA.png?1755622713",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12166100300/original/c_zXZaqH0upIXASLRIiM8b43LQyDrxa-xw.png?1755622771",
+      "alt": ""
+    }
+  ],
+  "content_hash": "dc70adb846c15d3a6e6a9b98a9189edfd359ddda0a338ddc61911e4477276f66",
+  "fetched_at": "2026-10-19T01:40:22.684440+00:00"
+}

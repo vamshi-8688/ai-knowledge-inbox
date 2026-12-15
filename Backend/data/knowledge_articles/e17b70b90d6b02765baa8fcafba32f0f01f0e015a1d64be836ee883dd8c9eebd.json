@@ -1,0 +1,73 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000681790-how-to-enable-remote-mysql-access",
+  "title": "How To Enable Remote MySQL Access",
+  "text": "How To Enable Remote MySQL Access\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000681790\nAdvanced users with experience in databases, programming, and security may want to enable remote MySQL access for reasons such as faster development, easier external access, or other development-related tasks. However, it’s important to understand the risks associated with enabling this feature.\nAllowing remote access to the database bypasses several built-in security layers that are designed to protect the site and its data. While it may offer flexibility, it also introduces potential vulnerabilities. Some of the common issues reported in the past from enabling remote access include:\nAccidental access or misuse by third parties using the authorized computer (e.g., family members or colleagues)\nRunning incorrect SQL commands with full privileges (e.g., using DELETE, UPDATE, or REPLACE commands improperly)\nMistakes in queries that unintentionally affect large portions of the database (e.g., updating multiple rows without using unique identifiers)\nData corruption during long transactions if the connection is interrupted (due to local network issues, ISP outages, power loss, etc.)\nConflicts during simultaneous access (e.g., editing tables while maintenance or optimization tasks are in progress)\nMan-in-the-middle attacks that intercept sensitive data, including passwords\nMalware or viruses affecting the database through vulnerable third-party software or infected systems\nUnauthorized access or manipulation of customer data, accounts, or credentials\nBrilliant Directories is not responsible for any issues that arise from enabling remote MySQL access, including database corruption, loss, or unauthorized changes. If remote access is still preferred, it is strongly recommended to make regular backups to mitigate potential data loss.\nImportant Notes\nBefore enabling remote access, contact the Brilliant Directories support team with the static IP address that will be connecting. The IP must be whitelisted to allow full access. Please note that Brilliant Directories does not offer database support or assistance with any issues that may result from enabling remote access.\nThe cPanel dashboard layout is continuously being updated, however, all the instructions presented in this article apply in the same way.\nEnable Remote MySQL Database Access\nTo have Remote MySQL access, we need 4 variables:\nMySQL Username (User that can connect to a database via MySQL)\nMySQL Password (Password for said user)\nMySQL Database Name (Database name where user can connect to)\nMySQL Hostname (Server where the database resides)\nIn order to grab all 4 variables,  l\nogin and navigate to\nDevelopers - cPanel\nWe recommend using the keyword search tool to find specific sections:\nOnce in the cPanel dashboard, click on\nRemote MySQL:\nHere we will be adding\nYOUR IP\nto the list of allowed IPs. If you do not know how to grab it, simply go to sites like\nwhatsmyip\n,\nipchicken\n,\niplocation\n,\nwhatismyip\n,\nwtfismyip\n,\nipify\n,\nor simply\nAsk Google for your IP\n.\nFor this example, the IP is 191.102.100.12, so we add it in the\nAdd Access Host\nbox.\nIf we add\n191.102.100.12, then only this IP has remote access to the database, but to offer access to a range of IPs, use the wildcard \"%\".\nFor example, in the image below\n191.102.%.%, was used which means that any IP that starts with 191.102 can access the database remotely.\nAfter Adding in the IP and saving this, continue with adding the users (In case there isn't an external user assigned yet).\nFor this we go back to the main cPanel dashboard and click this time on\nMySQL Databases\n.\nNow go to the\nMySQL Users\nsection and on the\nAdd New User\nwe fill this with the information for the user.\nThe end result after filling this up should look something like the image below where the new user is named \"\nninj2860_test\n\", the password fields are filled and click on the blue\nCreate User\nbutton.\nNow we click on the\nGo Back\nlink and go to the\nAdd User to Database\nsection. Here we select the user we just created and the database we want that user to have permissions on.\nAfter clicking on\nAdd\n, we are shown the following Permission Form. Here we select what permissions that user will have over the whole database. After selecting the permissions we wish to add to the user and clicking on\nMake Changes\n, we should see a message similar to the 2nd image below:\nUp to this point we now have the MySQL Username, MySQL Password and MySQL Database Name. We are only missing the\nMySQL Hostname\nwhich can also be the IP of the server.\nIf the IP of the server is known, skip the following 3 steps including this one.\nIf not, then we can learn how to search for the Hostname. So let's go to the cPanel Dashboard one last time and click on the\nPHPMyAdmin\nicon.\nClick on\nVariables\nOn the\nContaining the word\n, search for\nhostname\n. This will return the value for the\nMySQL Hostname\nwe were looking for. We all 4 variables, we can now connect to our MySQL database.\nIn the following images, as an example, I am using\nMySQL Workbench\nto connect to my database using all 4 variables and adding my IP to the whitelist:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12086349318/original/qi1LRpCO-uydwVhGHFN0p7Lsqhlq1S2MxA.png?1608050681",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124667016/original/ENZXJT_X7v-eqENRQtXDH8HtWcTc78AOSA.png?1682605653",
+      "alt": "image"
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12037761225/original/cKZ_MU9Qjdzjw49druXMyE05voluiDRAoQ?1532458268",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/5019597206/original/Selection_004.png?1432752774",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12037761319/original/a4u-iLZ3OeGCMSA29s9JmERhiZ7PqvVMaQ?1532458336",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/5019598897/original/Selection_006.png?1432753358",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/5019599115/original/Selection_007.png?1432753426",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/5019599247/original/Selection_008.png?1432753508",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/5019599409/original/Selection_009.png?1432753561",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/5019600133/original/Selection_010.png?1432753879",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/5019600158/original/Selection_011.png?1432753903",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12037761351/original/4UHvKCKirtxhFfmYq15qhMTkxNfe2uujUQ?1532458382",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/5019600239/original/Selection_014.png?1432753950",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/5019600257/original/Selection_015.png?1432753959",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/5019601811/original/Screenshot_from_2015-05-27_13_20_31.png?1432754545",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/5019601849/original/Screenshot_from_2015-05-27_13_21_40.png?1432754556",
+      "alt": ""
+    }
+  ],
+  "content_hash": "27c8a246a7746eebe2354ca5dc5c85215a9d463e721af9b913031d330132f34c",
+  "fetched_at": "2026-10-19T01:18:34.912757+00:00"
+}

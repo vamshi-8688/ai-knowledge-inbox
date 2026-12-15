@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000002543-assigning-specific-sub-level-categories-to-all-members-via-an-sql-command",
+  "title": "Assigning Specific Sub-Level Categories To All Members Via An SQL Command",
+  "text": "Assigning Specific Sub-Level Categories To All Members Via An SQL Command\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000002543\nThis article demonstrates how to assign a specific sub-level category to every member in the database using a SQL query. This approach is useful when multiple category trees contain sub-level categories with identical names.\nWhy This Happens\nWhen a website contains multiple parent categories with sub-level categories that share the same name, the member import process cannot determine which category tree should be used.\nThe example below shows two parent categories that both contain the same sub-level category names.\nBecause the import file only stores the sub-level category name, Brilliant Directories matches the first occurrence it finds in the database. This can result in members being assigned to the wrong category.\nImport Members Without Services\nWhen importing members into a category structure like the one above, leave the\nservices\ncolumn empty.\nThe example below illustrates an import file containing duplicate sub-level category names. In this scenario, including the\nservices\nfield may assign members to the incorrect category tree.\nAfter the import is complete, run the SQL query below to assign the desired sub-level category to all imported members.\nImportant\nThis query assigns the specified sub-level category to every member in the database. Before running it, create a database backup and confirm that the selected\nservice_id\nis correct.\nSQL Query\nThe example below assigns the sub-level category with a\nservice_id\nof\n135\nto every member.\nINSERT INTO rel_services (user_id, service_id)\nSELECT user_id, 135\nFROM users_data;\nUpdate the Service ID\nReplace\n135\nwith the\nservice_id\nof the desired sub-level category.\nThe corresponding IDs can be found in the\nlist_services\ndatabase table.\nSummary\nWhen multiple parent categories contain sub-level categories with the same name, the import process cannot distinguish between them.\nImporting members without the\nservices\nfield and assigning the correct\nservice_id\nafterward ensures every member is associated with the intended sub-level category.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12001313125/original/blob1454448378147.png?1454448387",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12001313354/original/blob1454448837176.png?1454448846",
+      "alt": ""
+    }
+  ],
+  "content_hash": "d1d4f8d6e06d64900d4913f5759590747a19c4396564dfbbe82f9ee90e5449dc",
+  "fetched_at": "2026-10-19T01:20:19.092800+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000058112-affiliate-program-integrations",
+  "title": "Affiliate Program Integrations",
+  "text": "Affiliate Program Integrations\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000058112\nBy default, Brilliant Directories can be integrated with\nPostAffiliatePro\nintegration.\nNOTE: Other affiliate solutions can be integrated using a different method. Please check:\nAdding Affiliate Tracking & Conversion Codes\n1. Go to Settings, General Settings and click on the\nIntegrations\n:\n2. Search for the keyword \"\naffiliate\n\" which will show the PostAffiliatePro options:\nThere was previously an integration with ShareASale; however, it is no longer supported, as the platform is expected to be deprecated.\nIf ShareASale credentials were configured prior to this change, they may still appear and continue to function temporarily. However, if no credentials were previously added, the integration options will no longer be available.\nThese integrations can track any of the following\nT\nransaction Types\n:\nMember Sign Ups\nMember Upgrades\nMember Lead Purchases\nDigital Product Purchases\nPay-Per-Post Purchases\nIf the site is using\nPost-Affiliate-Pro\nthe code would look similar to this:\nThese codes will include information about the purchase such as:\n1. Tracking code\n2. Total Cost\n3. Order ID, or Invoice ID\n4. Product ID",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12097234363/original/WljYRnVgl_aKUqnkzGVnmToyFZUw2yaEBw.png?1629762186",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12176416652/original/hXYWr5zLBbkIVpwY490rkEGmZzXZFwrxOA.png?1774325463",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12176453652/original/xq2nPywQBRAOMjLXqsPSKNaKX1NP51YaeA.png?1774375230",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12054578262/original/W-nKBafvUCc4VseiJVf_UclbOSAEzbXvOQ.png?1564619042",
+      "alt": ""
+    }
+  ],
+  "content_hash": "41f001efd8c405836be7ac989735d5fab6212473d5dd6d0538c338407980adb5",
+  "fetched_at": "2026-10-19T01:33:51.373813+00:00"
+}

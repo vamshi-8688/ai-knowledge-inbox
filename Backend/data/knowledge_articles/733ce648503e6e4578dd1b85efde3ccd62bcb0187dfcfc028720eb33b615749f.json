@@ -1,0 +1,93 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000034716-toolbox-menu-manager",
+  "title": "Toolbox » Menu Manager",
+  "text": "Toolbox » Menu Manager\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000034716\nWhere Can I Access This Tool?\nInside\nToolbox\n»\nMenu Manager:\nWhat are the Default Menu Options?\nBy default, the Menu Manager comes with 5 different menu options.\nHeader Main Menu\nAccessible via\n/home\nand most of the website.\nSide-by-Side Pricing Menu -\nadd-on\nCan be added to the\n/join\npage.\nFooter Menu\nIs accessible on\nany\npage by the default\nHeader Mini Nav\nIs accessible via\n/home\nLogin Page Links\nIs accessible via\n/login\nHow Can I Edit These Menus?\nClick\nCustomize\nunder\nActions\nto edit a menu.\nIn this instance, let's make changes to the \"\nMain Menu\n\".\nAdd an additional link by clicking on the \"\nNew Link+\n\" button:\nOnce the text and URL are added, click\nSave Changes\n. Once saved, the edited menu will start appearing above the Default Menus, indicating it is a Custom Menu.\nWhen clicked on \"\nEdit\n\" on Custom Menus:\nThere is a button option called  \"\nEdit Menu Settings\n\":\nOnce clicked, a module will display where the\nNickname\nand\nSystem Name\ncan be assigned for the menu:\nAdditionally, Custom Menus will have a few options under\nActions\n:\n- Clicking\nDisable\nwill disable the custom menu and its default version will be used on the website. This is very helpful for troubleshooting purposes:\n- Clicking\nClone\nwill clone this custom menu and will assign a custom\nMenu Name\nand\nShortcode\n:\n- Clicking\nCopy Shortcode\nwill copy the shortcode of this custom menu, with this copied shortcode, it is easy to call the menu on the preferred location like in a webpage or a widget (\nHow To Call A Menu On A Webpage\n).\nEx) [menu=main_menu_clone_33]\n- Click\nDelete\nto remove this custom menu.\nHow to Create Dropdown Menus\nDrag a menu item beneath another to create a child element.\nAfter saving:\nClick to hide:\nThe drop-down menu shows up on the front end:\nMore Editing Options For Menu Links\nAll menu links come with a \"\nSettings\n\" button that allows for further changes:\nLink / Text Link CSS Class -\nIn this section, add preferred CSS Class to the <a> element. This is an ideal place to use pre-maid Bootstrap classes if needed.\n<li> CSS Class -\nIn this section, add preferred CSS Class to the <li> element. This is an ideal place to use pre-maid Bootstrap classes if needed.\nLink / Text Inline Style Attribute -\nIn this section, add preferred style elements to the <a> element.\n<li> Inline Style Attribute -\nIn this section, add preferred style elements to the <li> element.\nAdd no-follow -\nThis setting will indicate if search engines should follow this link or not.\nOpen in a new window -\nThis setting will indicate if the link should open in a new tab or not.\nHide Item -\nThis setting will hide the menu item in the front end but will still be available in the menu manager.\nAdditional Information:\n>>\nHow To Edit The Options For Menu Links",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124075562/original/nQaepMMpbnaDVvUwBo6bSbymaunlTPVRLg.png?1681491698",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124075687/original/CIVR4W8Ou7gX7mbieCgl6Md9GUKoaceHpA.png?1681491784",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124075871/original/R8q7NkB1AaXWosmyCCcWQ498s1oEh0Tv6A.png?1681491967",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124076002/original/AtRK7-QYJCJDrkGq3s8cyjmkU1aSFw5Vxg.png?1681492143",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124076020/original/HTNI3rJX0Gxu1aUg_g5Q-eMR7unGeoPa2g.png?1681492207",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161699960/original/Z6C8n0aPNJpY2GZAfnqNAMoCa1SVxQunZQ.png?1747890971",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124076121/original/VG7DzbbQ41Y88yEsi9S6fR0xf3m8Lfs5MQ.png?1681492323",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124076208/original/4LgvUEXfXzFhIGNZc0m89vtkN4QGpDcyUg.png?1681492434",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124076232/original/8khdt6EXT2lujF__mA3HDOwb67BGHb23Ow.png?1681492486",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124076327/original/nYoOxbtIhzmAdpNqrgKtf1R_Ai1rUv1PAQ.png?1681492605",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124076345/original/YFPQgLaWa5TfJfVO_RtrlHZ70mzJyAtm4g.png?1681492631",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124076392/original/09Ry8Nn6ueAQrVq3gPhzTaFtXnaWxJVRsg.png?1681492678",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124076498/original/PnFNipucR2Iv6BUkLnqLMtMs-7287TXYpA.png?1681492740",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124076542/original/EJ1__d5DtGMAKqmsI5erQvmc8lZ1y_HzHw.png?1681492780",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124076575/original/1yGnC3RodWxVNckvtnC4ECCqxyBnn7wnRw.png?1681492825",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124076620/original/0e1yW1SLc0ntMFPpNICPYULzPl9Oyh908g.png?1681492867",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124077589/original/4SJwzRkidf3u65XpZhNvaaeU8vL9-I3VPQ.png?1681493881",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124077626/original/yBt0ejDjZbKKrsiFRsrcTOYD55I_1Kldvw.png?1681493956",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124077606/original/EPcUaUXevLK-HYDbE5Si7aOKolTnhQoHfA.png?1681493936",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124077646/original/l0gHXTcceCG4TQre-j4CiOlb29yikkpV-A.png?1681493989",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124077727/original/cZdUPTAKbzw0ik6OSkOjgtns2ej0OfHD9A.png?1681494026",
+      "alt": ""
+    }
+  ],
+  "content_hash": "86af928cbd3472312a16aef47a70982f69c8b9155419e4af923b39c1569b6d24",
+  "fetched_at": "2026-10-19T01:25:02.836236+00:00"
+}

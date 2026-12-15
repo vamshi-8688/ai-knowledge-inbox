@@ -1,0 +1,53 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000106455-quick-create-wizard-create-newsletter",
+  "title": "Quick Create Wizard - Create Newsletter",
+  "text": "Quick Create Wizard - Create Newsletter\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000106455\nWith this tool creating a Newsletter is quite simple.\nTo start the process, select the option to create a Newsletter from the admin dashboard\nThe first step is to give the newsletter a name and select from the different options:\nStart Blank\nAI generate\nSelect Template\nStart Blank\nThis option will take the admin to the normal\nNewsletter\nsection where is able to create an newsletter from scratch.\nAI Generate\nWhen selecting the AI Generate option, The admin will need to create a good AI prompt with all the required details so the System is guided to create a high quality Newsletter.\nThe admin will also be able to select additional options like:\nEmail Format\nTone\nPurpose\nWriting Style\nAudience\nLength\nInclude images\nColor Mood\nTry Suggested Prompts\nFrom the drop down shown below, the admin will be able to select sevrea promtos taht can be use a guide\nThe sample prompts shown are filtered by 3 main sections:\nAccount Related\nNewsletters\nPromotional\nAfter selecting one of these pre-made prompts, these can be further edited:\nOnce the prompt is completed, Click on the Continue Button:\nAfter clicking on the Continue button, a status bar will show indicating that is currently working on creating the newsletter and within a minute or two, everything is done automatically.\nReview and Finalize the Newsletter\nOnce the process is completed, the tool will present the newsletter where the admin will be able to do further edits in any section of the newsletter before clicking on save and continue.\nAfter completing the last step above, the quick create tool will take the admin the normal\nNewsletter section\nwhere the newsletter can be sent from.\nSelect Template\nWhen selecting this option, the wizard tool will display all preview Newsletter templates saved on the site:\nThe admin will be able to select the template, and the quick create tool will take the admin the normal\nNewsletter section\nwhere the newsletter can be edited and sent from.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180021329/original/PJsdlmnsiuYjr7obXzZt0zOSGfA_GTTxhA.png?1780873313",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169385644/original/_nvlULBq0Qe8TFV8B2_7CxICeMbllGWMwQ.png?1761149608",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169386046/original/jO-jg7qrrWkf4cbtJQTDF6M_mvs27r2Xpg.png?1761149829",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169387727/original/xB5CrXcW5jr6z8vXoJk3NEFU4qBJAaiaSA.png?1761151005",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169463315/original/ZtjOmdxyzGHZRPbwSZRXXRy5C3-y5eEezA.png?1761252095",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169463583/original/nVAXlMTN-ObzEx7VzPphc7PZJ-p8VIQxVA.png?1761252283",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169463714/original/Q9Y01UrhDL6FuGVbB4Arv17mnKzIwdbnNA.png?1761252400",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169463776/original/eNCbdYM6cdolDfZxYjzzrDhErobvtYfaDA.png?1761252518",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169387785/original/rwVuWNf4uUgrS62G-IRf05m21EGoVlCPxQ.png?1761151075",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169388223/original/iPGKR9Amk4NoEruMczDrx7Z7RF9eWTL4fA.png?1761151374",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169388824/original/C_bE8QpIZ172oUgb5dsw6rfjwYmhsbIy5A.png?1761151798",
+      "alt": ""
+    }
+  ],
+  "content_hash": "45411fb8b30c8b87bd888570abbdb984b167f0d293e3f7a174faa3dec8902925",
+  "fetched_at": "2026-10-19T02:24:07.485027+00:00"
+}

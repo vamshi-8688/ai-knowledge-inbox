@@ -1,0 +1,25 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000000583-database-administration",
+  "title": "Database Administration",
+  "text": "Database Administration\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000000583\nThe MySQL Database Manager allows direct access to the website database for querying, updating, and deleting records.\nImportant\nChanges made directly to the database are permanent in most cases. Before executing any SQL statement, create a complete database backup and verify that the query targets the intended records.\nAccess the Database Manager\nNavigate to\nDeveloper Hub\n.\nSelect\nMySQL Database\n.\nSelect the desired database from the left navigation panel.\nSelect the table to query.\nSelect the\nSQL\ntab.\nThe SQL editor is now ready to execute queries.\nRetrieve Data\nThe\nSELECT\nstatement retrieves information without modifying the database.\nRetrieve all members\nSELECT * FROM users_data;\nThe asterisk (\n*\n) returns every column in the selected table.\nRetrieve specific columns\nSELECT first_name, last_name, email FROM users_data;\nOnly the selected columns are returned.\nFilter results with WHERE\nRetrieve members assigned to membership level 1.\nSELECT first_name, last_name, email FROM users_data WHERE subscription_id = 1;\nFilter multiple conditions with AND\nRetrieve active members assigned to membership level 1.\nSELECT first_name, last_name, email FROM users_data WHERE subscription_id = 1 AND active = 2;\nExclude values with NOT\nSELECT first_name, last_name, email FROM users_data WHERE NOT subscription_id = 1;\nThe same result can be achieved using:\nSELECT first_name, last_name, email FROM users_data WHERE subscription_id != 1;\nMatch one of multiple values with OR\nSELECT first_name, last_name, email, subscription_id FROM users_data WHERE subscription_id != 1 OR active = 2;\nRetrieve a range with BETWEEN\nSELECT first_name, last_name, email FROM users_data WHERE subscription_id BETWEEN 1 AND 4;\nThis query returns members assigned to membership levels 1 through 4.\nMatch specific values with IN\nSELECT first_name, last_name, email FROM users_data WHERE subscription_id IN (1,2,3,4);\nThe\nIN\noperator is useful when matching several specific values.\nUpdate Data\nThe\nUPDATE\nstatement modifies existing records.\nUpdate membership levels\nThe following example changes every member assigned to membership level\n1\nto membership level\n2\n.\nUPDATE users_data SET subscription_id = 2 WHERE subscription_id = 1;\nUpdate records matching multiple conditions\nThe following example updates only active members.\nUPDATE users_data SET subscription_id = 3 WHERE subscription_id = 0 AND active = 2;\nThe same filtering operators used with\nSELECT\n(\nWHERE\n,\nAND\n,\nOR\n,\nIN\n, and\nBETWEEN\n) can also be used with\nUPDATE\n.\nDelete Data\nThe\nDELETE\nstatement permanently removes records.\nDelete members from a membership level\nDELETE FROM users_data WHERE subscription_id = 5;\nDelete records matching multiple conditions\nDELETE FROM users_data WHERE subscription_id = 5 AND active != 2;\nOnly records matching every condition are removed.\nSummary\nThe SQL statements most commonly used for database administration are:\nStatement\nPurpose\nSELECT\nRetrieve data\nUPDATE\nModify existing records\nDELETE\nPermanently remove records\nAlways verify the affected records with a\nSELECT\nquery before executing an\nUPDATE\nor\nDELETE\nstatement.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181046489/original/qBTpryn029mpwwYvjnK7FBmmi-n7ITy-nQ.png?1782417030",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181046578/original/H6aIm-_abIKW7Qd7-bkVr0TefGlDEd4EPA.png?1782417140",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181046645/original/OBd0ngQj-FV-BU6c0zusrGOArsIc6hfWHA.png?1782417213",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181046698/original/ZIkV1kuN18Jd7cUEspg4uLyPIwez9LPKUw.png?1782417281",
+      "alt": ""
+    }
+  ],
+  "content_hash": "808b751a06a1f7fe6ef2b33c0b501d1d8eaf841e9d655ecf8fefd43d6f0c2ee3",
+  "fetched_at": "2026-10-19T01:19:41.038090+00:00"
+}

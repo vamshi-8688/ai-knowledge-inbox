@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000047136-how-to-create-a-sidebar",
+  "title": "How to Create a Sidebar",
+  "text": "How to Create a Sidebar\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000047136\nTo create a new sidebar, navigate to\nToolbox » Sidebar Manager\n, then click the \"\nNew Sidebar\n\" button:\nThen name the new sidebar:\nThe new sidebar is ready to use:\nThe new sidebar starts out empty. Click\nEdit\nto search for widgets and drag them into place. See\nToolbox » Sidebar Manager\nfor the full editing steps and\nPopular Sidebar Widgets\nfor widget suggestions.\nTip:\nIf an existing sidebar is close to what is needed, cloning it from the\nActions\ndrop-down can be faster than building a new one from scratch.\nAdditional Information:\n»\nToolbox » Sidebar Manager",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180357037/original/Kz0258480oXygXYeXnd66PTySs2whEQDWA.png?1781308724",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180357052/original/7EXUrd_gzKRMN3smPuWv9aFS8zSpWRlDQQ.png?1781308770",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180357060/original/QL4IP3kyGcFwa8Kop2f0dSa1kATdgfekzA.png?1781308814",
+      "alt": ""
+    }
+  ],
+  "content_hash": "0fbc4cc6264cdf33f318f1790d891fa123e76771ff7ad063e78141e38ce98e6f",
+  "fetched_at": "2026-10-19T01:29:17.158507+00:00"
+}

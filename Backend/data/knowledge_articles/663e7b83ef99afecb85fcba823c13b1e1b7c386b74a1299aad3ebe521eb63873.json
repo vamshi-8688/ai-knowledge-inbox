@@ -1,0 +1,29 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000057921-manage-add-ons",
+  "title": "Manage Add-ons",
+  "text": "Manage Add-ons\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000057921\nIn this section, the admin can view all activated add-ons on the site, see details about each one, and find out how to get them individually if needed.\nGo to\nDashboard > Manage Add-Ons\n:\nAdd-On Status\nThe admin can filter the results:\nActive\nInactive\nAdd-Ons Search\nOr search for a specific add-on:\nAdd-Ons Documentation\nThere is also a link to the documentation about the add-on:\nActivating Add-Ons\nAlready purchased Add-Ons will be available to activate in the\nAccount Dashboard.\nA\nny purchased Add-Ons still pending activation\nwill be listed in this section.\nThe \"\nClick to Activate +\n\"\nbutton to assign the add-on package to one of the available Website Licenses.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12168212706/original/53Nj6vdF0LgPFxSAR1HvgelhDQvLAhP2oQ.png?1759160048",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12168213259/original/xr2wzsmLBz4B8-ztCYsWB3jKhn6q-N0MMA.png?1759160440",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12168213299/original/-k0PaEk9n-Ly03BLR9srn_fY61OfwoqLIA.png?1759160487",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12168213338/original/3a2kz9y8IP3h7OimIrqT6lqdAHHo8fU9tA.png?1759160539",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12123337109/original/4B1MKtW7LBCe5qAe4lqDPra9eAMlftIzvQ.png?1680119884",
+      "alt": ""
+    }
+  ],
+  "content_hash": "f5053b3ebc0a720024cc63d8d4091a2166bc74a2d7edf54616cc47bd618f4e4d",
+  "fetched_at": "2026-10-19T01:33:44.533422+00:00"
+}

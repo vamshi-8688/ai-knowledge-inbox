@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000077193-adding-private-chat-messages-to-post-details-page",
+  "title": "Adding Private Chat Messages to Post Details Page",
+  "text": "Adding Private Chat Messages to Post Details Page\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000077193\nThe admin is able to add the private chat messages widget to the details page in order for other members to contact them right away. To do this please follow the steps below:\n1. Go to Toolbox - Sidebar Manager:\n2. Customize the Post Single Page Default Sidebar:\n3. Search for the keyword \"private member chat\" and then click and drag the widget Bootstrap Theme - Module - Private Member Chat to the right:\n4. Save changes.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091955719/original/7EUokEqbO0E2FIQgVqbfqW_OaFDbqabIHA.png?1619656860",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12087964679/original/6UQUZ0NiPCjcMQwlTTza86bNUbbou3789Q.png?1611678016",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12087964875/original/vAWXhi7c0IJPnwKZ6rgP-0R5kQQXXSiNxQ.png?1611678195",
+      "alt": ""
+    }
+  ],
+  "content_hash": "bdd4071d3e8ea707b71481622d735926fb411110145d006d75bb836db805447e",
+  "fetched_at": "2026-10-19T01:40:56.149459+00:00"
+}

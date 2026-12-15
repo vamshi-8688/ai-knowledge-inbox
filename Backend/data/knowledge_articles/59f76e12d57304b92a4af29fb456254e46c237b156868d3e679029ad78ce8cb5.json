@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000065750-how-to-disable-option-to-complete-member-s-address-based-on-the-map-s-marker",
+  "title": "How To Disable Option To Complete Member's Address Based On The Map's Marker",
+  "text": "How To Disable Option To Complete Member's Address Based On The Map's Marker\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000065750\nMember's of the directory have the option to select and set their location based on the location of the marker in the map on the Contact Details form:\nUse the Advanced Setting:\nDisable Drag-able Pins on Member Google Maps\nSystem Variable:\ndisable_drag_drop_member_map\nOnce the Advanced Setting is enabled, the option to move the pin is gone:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105280465/original/8zgz-XHKusHNo8S8p4znazF5Yj7PhceEfQ.png?1645316810",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12164647200/original/lrT7wgLKomvvjJAQWaJS-UW19dEOcYPTGw.png?1753160999",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105280508/original/OBGyAJoqFhBM1cNfnj71-sVzaGNWNNVQ-A.png?1645316984",
+      "alt": ""
+    }
+  ],
+  "content_hash": "eba1303230fe188fec8c904a3ec5e60850118dabfc7741a8bc7e11c8b6974b2a",
+  "fetched_at": "2026-10-19T01:35:53.456105+00:00"
+}

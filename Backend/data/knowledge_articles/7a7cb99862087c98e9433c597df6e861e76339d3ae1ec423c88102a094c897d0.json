@@ -1,0 +1,29 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000001792-how-to-add-or-edit-categories-for-post-types",
+  "title": "How To Add or Edit Categories For Post Types",
+  "text": "How To Add or Edit Categories For Post Types\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000001792\nPost Types come with pre-set, example categories:\nThese will need to be replaced with actual categories or deleted to remove the post category option from the post form. This field has a limit of 999\ncharacters.\nEdit Post Categories\nLocate The Post Type\n1. Go to\nMy\nContent > Edit Post Settings\n2. Locate the desired post type to edit:\nEdit The Categories\n1. Look for the\nPost\nCategorie\ns\nfield\n2. Proceed to edit the categories while following these rules:\nNo spaces\nNo special characters\nIt's possible to have the first category appear blank on the members drop-down box, and add a \",\" in front of the first category to achieve this.\nNote:\nThe allowed characters for Post Categories are\nletters, numbers, periods, and apostrophes.\nIf this is not an option on the site, please check the Software Updates module, which is located on the Dashboard:\nApplicable Post Types\nThese steps apply to the following post types:\nArticle\nAudio File\nClassified\nCoupon\nDiscussion\nEvent\nJob Opening\nPhoto Album\nProduct\nVideo\nWebsite - Digital Product\nWebsite Blog Article\nException: Properties Post Type\nThe\nProperties\npost type does not have a Post Category field in\nEdit Post Settings\n. Instead, it uses different classification fields such as\nProperty Status\nand\nProperty Type\n. These fields can be edited directly in the\nFeature - Properties\nform within the\nForm Manager.\nFor more details, refer to the  following documentation:\nHow to Update Property Types Using the Form Manager",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12145378705/original/jVD9H0b1zHYjxvZsWUCb1u-xkrtbiGonAQ.png?1719331795",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12130491570/original/rRAvP4ydNr2t5YHXcxlvyV4MNktZCyfb6w.png?1693241327",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12130495744/original/mb-TKPe9LcTLRttsWPIc-XBm6EYpybnYrQ.png?1693245708",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104720578/original/FGVsxmomLfU4MjVjeziUWg4yzDR-nlluWA.png?1644255715",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089662821/original/gky9PuJBqQ6PmvXt6SnRBg9weYvzo4pxsQ.png?1615056368",
+      "alt": ""
+    }
+  ],
+  "content_hash": "38b622b813af25320df7be3fbafe2c06c3cc7191a22593e3f745293d1aea5a21",
+  "fetched_at": "2026-10-19T01:19:55.970404+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000078432-how-to-create-a-new-widget",
+  "title": "How To Create a New Widget",
+  "text": "How To Create a New Widget\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000078432\nCreating a custom widget can come in handy when adding completely new functionality that the software does not offer by default.\nTo create a new custom widget, navigate to\nToolbox >> Widget Manager\nand click the\nNew Widget +\nbutton:\nName the widget, add the custom code in the tab corresponding to the code language, and click\nSave Changes\n:\nAfter saving the new widget, the module reloads and redirects back to the main Widget Manager page, where the new widget appears above the default widgets:\nOnce created, the custom widget can be used in two ways:\nIn a sidebar:\nopen\nToolbox >> Sidebar Manager\n, edit the desired sidebar, search for the widget by name, and drag it into place.\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000673365\nAnywhere widgets are supported\n(web pages, other widgets, SEO templates): call it with its shortcode, using the widget's exact name:\n[widget=Widget Name]\n[widget=Widget Name]",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184958171/original/Kxs1Nlq3Vg5jiHdnFXSkC89AbRKOmjdbvA.png?1789005232",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180345117/original/wN1DsYPzX9F6a8hCHog-Y9TnuoJLBIRqzQ.png?1781290237",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180345165/original/mi1aXHNBLd8t_wbLPEBMOrF14c_FzOjkVg.png?1781290272",
+      "alt": ""
+    }
+  ],
+  "content_hash": "6dc191e650a20b29bce5a8082d151f7ce57f5ea54a2cb87781232a973b00c819",
+  "fetched_at": "2026-10-19T01:41:53.295331+00:00"
+}

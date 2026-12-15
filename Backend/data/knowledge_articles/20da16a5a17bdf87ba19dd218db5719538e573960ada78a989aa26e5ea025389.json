@@ -1,0 +1,41 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000079364-smart-list-export-functionality-for-leads",
+  "title": "Smart List & Export Functionality for Leads",
+  "text": "Smart List & Export Functionality for Leads\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000079364\nOverview\nSite administrators can export lead data or create Smart Lists based on filtered lead results. These tools make it easy to save targeted lead groups for future use or download lead information for external analysis and reporting.\nTo access these features:\nNavigate to Interactions » Member Leads.\nApply any desired filters to narrow your lead results.\nOpen the List Actions dropdown menu.\nSelect the action you would like to perform.\nExport Lead Results\nSelect the \"Export Current Results\" option from the drop-down:\nOnce the export is complete, the lead data will be downloaded as a compressed ZIP file containing the exported results.\nIn order to export leads, the Export Member Data add-on is\nrequired\n:\n»\nExport Member Data Add-On\nCreate a Smart List from Lead Results\nSelect the \"Create Smart List from Results\" option from the drop-down:\nAfter the Smart List has been created, select Go To Leads Smart List to view and manage the newly generated list.\nRelated Documentation:\nLearn more about managing Smart Lists:\n»\nMembers » Smart Lists",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127485599/original/6qbrio2Ee_H9ZPY6sEpUgZr1IhvSnUbHrA.png?1687814623",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127485615/original/gGldtA6ElWUMOdWdG62R-LBgeCzXaacyCw.png?1687814656",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127485796/original/rTox4gm8dtdO-j2Ude0uHIvYD8LPcJwY3Q.gif?1687814834",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127485789/original/Ko2ILQzN4xFOwas-xHxIebUovNU7Ad4vYQ.png?1687814816",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127485826/original/u6EkjZMyIpTOeBipIXQ48id-DkMTguVTmA.png?1687814893",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127485860/original/3kIY8_LAPIOsM4is8pyvigLpU3dAKoFzTg.gif?1687814953",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127485918/original/E4LmkJb3c8dcQk5VnXdKVYfRY6ELX5DOSg.png?1687815023",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169869641/original/gHvPx70wmI-0ZNF_1EeQT0xHinPAw_Hzfg.png?1761943368",
+      "alt": ""
+    }
+  ],
+  "content_hash": "1666e95ab01e2cdcc84a4420d9da63185be21703756e6a6b629740362595c64e",
+  "fetched_at": "2026-10-19T01:43:04.161803+00:00"
+}

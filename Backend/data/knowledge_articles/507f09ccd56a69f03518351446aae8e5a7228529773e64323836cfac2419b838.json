@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000095723-how-to-get-members-through-the-api",
+  "title": "How to \"GET\" members through the API",
+  "text": "How to \"GET\" members through the API\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000095723\nIn this article, we will be going over how to \"get\" members using the /get API  by email or any other column using these query parameters.\nImportant Note\nThis process can also be used for leads APIs and posts to search a lead or post by a column.\nHow to \"get\" Members\nIt is possible to \"get\" the member by email or any other column using the following query:\ncurl --location 'https://stufebruary18997.directoryup.com/api/v2/user/get?property=email&property_value=sample%40sample.com' \\\n--header 'X-Api-Key: a4dec6f5434c48b4c8d128567923e040'\nPagination\nBy default, the system displays up to 100 results per page. If needed, the number of results can be adjusted by entering any value between 20 and 100 in the \"\nlimit\n\" field.\nThe unique values of\nnext_page\nand\nlast_page\ncan be used in the\npage\nfield to load the corresponding next or last page of results.\nMultiple Properties\nIt is possible to include multiple properties when searching for data through the API.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133362593/original/5_CWP0O2HDpq6X32GTjs3c6LD0jQuZAkYg.png?1698340362",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12150785924/original/l7T5oIaf46oH6F3K1UAyICxw6pd5wM3AiQ.png?1728592358",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12155860481/original/HAmZOcctUM5qAkFmCl585LXtGioDy34WwQ.png?1737645898",
+      "alt": ""
+    }
+  ],
+  "content_hash": "11fa4587f7a8a22e8798539bc8021ef9d70b84baca22432ca43f54c52b391aba",
+  "fetched_at": "2026-10-19T02:19:17.101205+00:00"
+}

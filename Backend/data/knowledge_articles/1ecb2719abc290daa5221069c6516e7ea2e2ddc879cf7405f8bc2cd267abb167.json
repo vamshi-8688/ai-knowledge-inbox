@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682657-how-to-activate-staging-mode-coming-soon-splash-page-as-the-homepage",
+  "title": "How To Activate \"Staging Mode\" / \"Coming Soon\" Splash Page as the Homepage",
+  "text": "How To Activate \"Staging Mode\" / \"Coming Soon\" Splash Page as the Homepage\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000682657\nA \"Coming Soon Page\" is a landing page when the site is under construction, this mode can be used when the site is under development or if the site is still not ready to be launched.\nGo to\nSETTINGS\nand select\nGENERAL SETTINGS,\nthe setting will be inside \"\nGeneral\".\nClick on the Website Status dropdown, and select\n“Staging Mode”:\nA “coming soon” splash page will now be used when a user tries to visit the website domain:\nNOTE: Switching the site to \"Staging Mode\" will apply a \"noindex, nofollow\" directive to all pages, preventing them from being crawled until the site is returned to \"Live Mode\".\nEditing the Coming Soon Page\nAs soon as \"Staging Mode (shows pre-registration form on homepage)\" is selected a link will appear:\n** Clicking on this link opens up the web page, this web page is only available through this link. It will\nnot\nbe found inside My Content >> Web Page Builder.\n**\nIMPORTANT: If you DO NOT see the \"EDIT COMING SOON PAGE\" link, you may need to enable an update from your main admin dashboard area.\nLearn More Here\nThis page comes with all of the standard web page functionality.\nIncluding:\nFroala Editor\nPre-Made Elements\nHero Section\nSeo Settings",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12133632839/original/m5euLRnBvgGwylliMjWKvHKbCeDMbLGQRg.png?1698866213",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12099129728/original/gH2nh807NWsTe2Oo3SY2HKw7RtBvlP71VA.png?1633443867",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12099129837/original/S8QKG26yunN4AkvztUpquTLtbe4tQd4n8Q.png?1633443986",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12099129891/original/IDEcnXWTKH96EXlokTEqCCu7FNCGLnhFDg.png?1633444034",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12110004975/original/GzsLYAz7U1_pb6dZw9AonIsbIwkh03xf_w.png?1654627884",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12099132267/original/OyrULLcoWzq6zrwyN57f4KMFztbWxUPpdw.png?1633445828",
+      "alt": ""
+    }
+  ],
+  "content_hash": "ce9fa0e5f1c17c1b83d440b8d7cbb7a2435d11fcd2cd70f29a4649aaa7dfdfb5",
+  "fetched_at": "2026-10-19T01:19:05.417270+00:00"
+}

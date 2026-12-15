@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000102910-code-to-require-location-before-search",
+  "title": "Code to Require Location Before Search",
+  "text": "Code to Require Location Before Search\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000102910\nThe code below will make the location field in search modules required when doing a search\n<script>\n// This script adds the 'required' attribute to all input fields with both classes 'googleSuggest' and 'googleLocation'\n$(document).ready(function() {\n   // Select all inputs with both classes 'googleSuggest' and 'googleLocation'\n   $('input.googleSuggest.googleLocation').attr('required', true);\n});\n</script>\nThis code needs to be added to the Additional Footer Code in Design Settings:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12154552470/original/fHA4kZUnL4YRjh-rhbfYUK2xnbzOeeAkVA.png?1735317871",
+      "alt": ""
+    }
+  ],
+  "content_hash": "0c6f6368e0e3089a45213960d816ccd270e4a60fe361838aee3f503b8cfff271",
+  "fetched_at": "2026-10-19T02:22:36.498191+00:00"
+}

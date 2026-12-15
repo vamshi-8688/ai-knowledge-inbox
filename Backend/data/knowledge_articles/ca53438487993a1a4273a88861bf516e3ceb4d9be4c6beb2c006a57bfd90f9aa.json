@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000005707",
+  "title": "Widget Manager | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nSection: Toolbox\nWidget Manager\nToolbox » Widget Manager Overview\nWidgets are the core components of a Brilliant Directories website. They contain most of the PHP, HTML, CSS, and JavaScript that control how the site functi...\nHow To Customize a Widget\nCustomizing a widget creates an editable copy that overrides the default version on the website. The default version remains stored in the system, which mak...\nHow To Create a New Widget\nCreating a custom widget can come in handy when adding completely new functionality that the software does not offer by default.      To create a new custom...\nHow To Disable/Enable a Widget\nDisabling a custom widget keeps it saved on the website but prevents the system from using it on the live site. This makes disabling a reversible alternativ...\nHow To Delete a Widget\nDeleting a custom widget permanently removes it from a website. This can't be undone, so be sure the widget can be removed completely before continuing....\nHow To Export a Widget\nExporting a widget provides direct access to its underlying code, including the HTML, CSS, and JavaScript. This is useful for reusing the widget's code ...\nBulk Actions for Widgets\nA set of bulk actions is available for custom or brand-new widgets under Toolbox >> Widget Manager. These actions are not available for default widget...\nHow to Locate Widgets, Sidebars, Menus, and Forms Via Admin Bar\nThe Admin Bar is a tool that helps directory owners make live design edits on the front end. It also serves to locate SEO Templates, Static Web Pages, Widge...\nHow To Call a Widget On a Custom Page\nThis article explains how to display a widget on a custom static page using a widget shortcode.     Widgets are reusable blocks of code that can display con...\nAdding Google Tag Manager and Google Tags\nGoogle Tag Manager is a tag management system (TMS) that can be used to quickly and easily update measurement codes and related code fragments, collectively...\n« Previous\n1\n2\nNext »",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "a780b0a61291f156201c747942fc1721dbce7d7a7479a132767a98a5bc52c2e4",
+  "fetched_at": "2026-10-19T01:13:41.113992+00:00"
+}

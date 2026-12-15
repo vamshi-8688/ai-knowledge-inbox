@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000100077-how-to-edit-the-home-url-of-the-domain",
+  "title": "How to Edit the /home URL of the Domain",
+  "text": "How to Edit the /home URL of the Domain\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000100077\nBy default the Homepage of the site is\nwww.yourdomain123.com\n/home\nHowever, depending on the site verbiage or language, this may need to be changed. There is an advanced setting that will allow the /\nhome\nportion of the URL to be updated.\nAdvanced Settings\nWebsite Homepage URL\nSystem Variable:\ndefault_home_url\nAdd the text into the field, save the changes, and the URL is immediately updated without needing to reset anything.\nExample",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12164647802/original/R1jfYNPjr_OglhKrIl-3AxSqbhW-4JnuuQ.png?1753162566",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12164647808/original/3Vg_oFuqMJKW22MHk_RYLEjQmSMTm_caSQ.png?1753162588",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12144018845/original/676N0aanYpbYybuelFi6zTIiE8jR96OgTQ.png?1717017175",
+      "alt": ""
+    }
+  ],
+  "content_hash": "dc792ee68ff551fd3f867dd33a1319334f624319684f9164c7289941bb3dd8c2",
+  "fetched_at": "2026-10-19T02:20:56.322177+00:00"
+}

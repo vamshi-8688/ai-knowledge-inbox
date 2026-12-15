@@ -1,0 +1,25 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000103082-setting-up-razorpay",
+  "title": "Setting Up Razorpay",
+  "text": "Setting Up Razorpay\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000103082\nAs of February 1st, 2025, Razorpay is available as a native payment gateway integration in Brilliant Directories. Follow the steps below to generate the necessary credentials and complete the setup process.\nStep 1: Access the Razorpay API Section\nLog in to the\nRazorpay Dashboard\nat\nhttps://dashboard.razorpay.com\n.\nClick\nAccount & Settings\nfrom the left sidebar.\nNavigate to\nAPI Keys\nunder\nWebsite and App Settings\n.\nStep 2: Generate the Razorpay API Key\nIf an API Key has not been created yet, click\nGenerate Key\n.\nNote whether the system is in\nTest\nor\nLive\nmode. Test mode keys work only for test transactions. If these keys are for the live website, ensure Live mode is selected before generating keys.\nStep 3: Copy the Key ID and Key Secret\nAfter generating the keys, a pop-up will display the\nKey ID\nand\nKey Secret\n.\nCopy the\nKey ID\n. This will be required to complete the integration.\nCopy the\nKey Secret\n. The\nKey Secret\nwill only be displayed once, so ensure it is securely saved.\nIMPORTANT:\nIf a new API Key is ever created in the future, make sure to update the Brilliant Directories website with the new\nKey ID\nand\nKey Secret\nto ensure uninterrupted payment processing.\nStep 4: Add Razorpay as a Payment Gateway in Brilliant Directories\nLog in to the\nBrilliant Directories Admin\n.\nNavigate to\nFinance\n→\nPayment Settings\n.\nClick\nAdd a New Payment Gateway\n.\nSelect\nRazorpay\nfrom the list of available payment gateways.\nStep 5: Enter the Razorpay Keys and Save\nIn the Razorpay setup popup, paste the\nKey ID\ninto the designated field.\nPaste the\nKey Secret\ninto the corresponding field.\nClick\nSave Changes\nto complete the integration.\nStep 6: Verify the Integration\nProcess a test transaction to confirm that payments are being processed correctly.\nCheck the\nRazorpay Dashboard\nfor transaction logs.\nIf any issues arise, refer to Razorpay’s official support documentation or contact Brilliant Directories support for assistance.\nIMPORTANT: Required Razorpay Settings\nThe following settings must be configured correctly for the integration to work properly:\nUnder General Settings >> Locatlization >> Website Currency Set To: Indian Rupee\nEnsure these settings are verified before completing the setup. Incorrect configurations may cause payment issues.\nLive Mode vs. Test Mode\nRazorpay offers two modes:\nLive Mode\nand\nTest Mode\n.\nLive Mode:\nUse this mode to process actual transactions. The\nKey ID\nand\nKey Secret\ngenerated in Live Mode are separate from those in Test Mode.\nTest Mode:\nUse this mode for testing purposes. Transactions in Test Mode do not involve real payments, but the Test Mode Key ID and Key Secret must be used.\nEnsure the appropriate mode is selected based on the intended use of the integration.\nAfter completing these steps and verifying the configuration, transactions will be securely processed through Razorpay, ensuring a seamless payment experience.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182028879/original/2GTwLWppM0bmVJ_UkTDzxDdKjtpdCwk3zg.png?1784054853",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12156117745/original/7GeTB0xonTcqtaOSSF-OkDRzITL_EgGYSQ.png?1738112362",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182034858/original/cZa21tG9TSF_Fp2SBChJtShfIo5HfyW1Qg.png?1784060583",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182035116/original/Qi93OI7tRzcLHa2gCFrhM5YANPRlyfK_JA.png?1784060823",
+      "alt": ""
+    }
+  ],
+  "content_hash": "a320fb48adbeb8bdfac571224f4e3ddfa3831ec91c0834ead14cb43730a3d566",
+  "fetched_at": "2026-10-19T02:22:44.712116+00:00"
+}

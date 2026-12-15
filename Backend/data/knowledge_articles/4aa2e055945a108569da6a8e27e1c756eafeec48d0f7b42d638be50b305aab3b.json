@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000088694-import-301-redirects-via-csv-file",
+  "title": "Import 301 Redirects via CSV file",
+  "text": "Import 301 Redirects via CSV file\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000088694\nWhen migrating a website to a new platform, URL structures often change. It is best practice to implement permanent (301) redirects from the previous URLs of important pages to their corresponding new destinations.\nThe platform supports bulk import of redirect rules using a CSV file.\nPreparing the Import File\nCreate a CSV file containing each redirect to be applied. At minimum, this file must include two columns:\nsource_url\n— the original URL that requires redirection\ndestination_url\n— the target URL to which the original should redirect\nThe CSV may include additional optional columns intended for developer reference only (e.g., type, db_id). These are not required for successful import.\nExamples of values used by the optional type column include:\n\"type\"\nField Description\nadmin\nManually created 301 redirects through the admin dashboard.\ndata_post\nSingle Image Post Type redirect\nlist_services\nSub/sub-sub category page redirect\nlist_professions\nTop category page redirect\nphoto_group\nMultiple Image Post Type redirect\nprofile\nMember Profile redirect\nImportant Note\n: For type \"\nimport\"\ncan also be specified to identify which redirects were imported and which ones were created by the system.\nPlease see the sample CSV file\nattached here\n.\nStarting From an Export\nThe\nExport CSV\nbutton on the 301 Redirect Rules page downloads the redirects currently shown, with any search and filters applied, in the same columns the import reads. An export makes a convenient starting file: edit or add rows, then import it.\nImport CSV\n: opens the import dialog.\nExport CSV\n: downloads the redirects shown in the list as a CSV file.\nUploading the File\nGo to\nDeveloper Hub\nand click\nManage Redirects\non the 301 Redirect Rules card.\nClick\nImport CSV\n. The\nImport CSV File\ndialog opens.\nDrag the CSV file onto the dialog, or click\nbrowse\nand choose it. Files up to 10 MB and 50,000 rows are accepted.\nThe dialog checks the file before anything is imported and shows its size and number of rows.\nReplace\npicks a different file and\nRemove\nclears it. If the headings are missing or the file cannot be used, the problem is shown here instead.\nClick\nImport CSV\n.\nThe column rules: the first row holds the headings,\nsource_url\nand\ndestination_url\nare required, and\ntype\nand\ndb_id\nare optional.\nThe drop area. Click\nbrowse\nto choose the file instead of dragging it.\nThe checked file, with its size and number of rows.\nImport CSV\nstarts the import. It stays disabled until the file passes the check.\nReading the Import Report\nWhen the import finishes, a report shows how many redirect rules were imported, and the list behind it refreshes. Rows that could not be imported are skipped, and the report gives the reason for each one, EG:\nThe source already has a redirect rule (or appears twice in the file).\nsource_url\nor\ndestination_url\nis empty.\nsource_url\nis a full address instead of a path on the website, like\nold-page\n.\nsource_url\nand\ndestination_url\nare the same.\nThe address holds characters a web address cannot contain, such as quotes or angle brackets.\nColumns the import does not recognize are ignored, and the report lists them under\nColumns not imported\n.\nThe reasons rows were skipped, by row number in the file.\nDownload Skipped Rows\nsaves a CSV of just the skipped rows (row number, source_url, destination_url and the reason). Fix those rows and import the downloaded file again.\nImported rules with no\ntype\nin the file are given the type\nimport\n, which keeps them apart from redirects the system created.\nNote.\nThe import runs as one batch: if a row cannot be saved partway through, no rows from that file are added, and the report asks for that row to be checked before the file is imported again.\nTo verify many redirects at once, an external HTTP status checker such as\nhttps://httpstatus.io/\ncan be used.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186370592/original/lcBl_chWWaXdDbX7zwWaW_CaRjfgEf4XPw.png?1791335044",
+      "alt": "The sample redirect CSV open in Google Sheets with the required source_url and destination_url columns highlighted."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186370591/original/G7gwlpdizVDNRQht_XX9Zuz6p9onblc4Qg.png?1791335043",
+      "alt": "The sample redirect CSV open in Google Sheets with the optional type and db_id columns highlighted, both marked not required (developer use)."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186365000/original/bG_AqiADQFN0sIYYgyiPCcgNnf8Cby0MSA.png?1791325251",
+      "alt": "301 Redirect Rules page with the Import CSV button (1) and the download icon for exporting the shown redirects as CSV (2)."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186365001/original/eu5caqPsg1GmcPIfU0bUDsJ7FKZl8NQ3tg.png?1791325252",
+      "alt": "Import CSV File dialog with the column rules (1) and the drag and drop area with a browse link (2)."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186365002/original/UmGilvusVbpTcp1BRb6Q_pjZTC2wRn_3xg.png?1791325253",
+      "alt": "Import CSV File dialog showing the chosen file with its size and row count (1) and the Import CSV button (2)."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186365003/original/b0u-Eahaui3owWUsRZ-0uR8G2Fl6KhqGUQ.png?1791325254",
+      "alt": "No Redirect Rules Imported report listing skipped rows and their reasons (1) with a Download Skipped Rows button (2)."
+    }
+  ],
+  "content_hash": "43d9717a437bab71dce5b6e5460b284b26a7cd70b504bf132fe3b503abd8dbd6",
+  "fetched_at": "2026-10-19T01:46:57.035641+00:00"
+}

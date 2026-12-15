@@ -1,0 +1,85 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000078878-how-to-create-testimonials-page",
+  "title": "How To Create Testimonials Page",
+  "text": "How To Create Testimonials Page\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000078878\nIt is possible to create a testimonials page within the Brilliant Directories software by repurposing existing functionality. The simplest starting point is cloning the existing Contact Us form, since it already contains the basic fields and submission settings a testimonial form needs.\n1) Cloning the Contact Us Form to Create a Testimonial Form\nNavigate to Toolbox >> Form Manager and locate the Contact Us form in the list.\nClick the Clone option for the Contact Us form. This creates a copy of the form, including its fields and settings, without affecting the original Contact Us form.\nRename the cloned form to something descriptive, such as \"Testimonial Form.\" The clone receives its own system variable/shortcode, so it can be edited freely without interfering with the live Contact Us form.\nThe cloned form comes with the Contact Us fields already in place. For this example, we re-named some of the form fields and removed the unnecessary ones:\nOnce ready, the next step would be editing the form settings by clicking on\nEdit Form Settings\nbutton:\nUnder the\nSubmission Settings\ntab, the site owner can choose the action after the form is submitted, for this example, we choose to display a unique pop-up message that will be displayed after the form is submitted:\n2) Calling the Testimonial Form on a Webpage\nNow that the Testimonial Form is ready, copy its shortcode by clicking\nCopy to Clipboard\nso it can be called on a web page:\nThe next step would be navigating to\nMy Content\n>>\nWeb Page Builder\n>>\nNew Web Page\n:\nThe minimum requirement to create this page is pasting the copied shortcode into the page's Froala Editor section and specifying a unique URL. There are many design options that can be implemented, like adding a hero image, but for this example, we kept it simple:\nAfter clicking on\nSave Changes\n, the site owner can view the live page via the\nView Page\nbutton:\nOur form is displaying as it should:\n3) User Experience\nOnce the page is ready, this form can be utilized by the members or website visitors on the fly. Submitting the form will display a success message if it has been set up:\n4) Where To Find The Submitted Testimonials\nAs we specified which table this form will be saved at the database at the end of step #2, this submission can be found under\nEmails\n>>\nForms Inbox\nand can be sorted through using the Filter By Form:\nClicking on\nView Full Inquiry\nwill display the full message for future usage:\n5) Where To Display The Submitted Testimonials\nThe submitted testimonial can be displayed on a new web page. To accomplish this, navigate to\nMy Content\n>>\nWeb Page Builder\n>>\nNew Web Page\n:\nHere, the site owner can utilize any of the pre-made draggable contents. For this example, we will be utilizing\n3 Column Feature List\n:\nDragging and dropping this element will display some default information that can be edited further:\nFor this example, we went ahead and removed the buttons, added some member images, and utilized the titles as member names and paragraph as the testimonial itself:\nOnce clicked\nSave Changes\n, the live page can be review via the\nView Page\nbutton:\nOur page is displaying as it should:\nSome Useful Articles:\nHow To Create A New Form\nEdit Form Settings » Developer Settings\nHow To Embed A Form On A Web Page\nHow to Create a New Static Page\nEmails » Forms Inbox\nDraggable Content Blocks\nHow To Add A Hero Section On Static Pages",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180238097/original/kaF47jZKzuAR_x06EDle6OeF3KkpnKZn-A.png?1781148445",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180238359/original/8691xCjbSE5c7P-chCpaw7Vzs5Z98vfSCA.gif?1781149141",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180238401/original/H8rMIG17GFopuogNN73JZxzHdvgwCf2WvQ.png?1781149292",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180238432/original/FqT_vBPLXn6ktPz5oWTtZ-YAZb3MXetpTw.png?1781149343",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180238440/original/IyxGJT0dW_IoEIGkOafMVRs6Xj5Cclq1mg.png?1781149410",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180238465/original/Q_srrGqenQNnB7hYim7xq8g3F0OyWJgspA.png?1781149493",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180238487/original/-Ez9NTqdIxr1N5NhgNaZ8E8uFr9UqUJmBw.png?1781149560",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180238513/original/iM02FSs07bVjK7BNDoXFY8skRkHHUV-6lA.png?1781149708",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180238526/original/l696PEoB8ynAFOkgXuKEqBUBurYStwU5-g.png?1781149737",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180238539/original/M643UvVK24isXG1OHExK5oq229nHy2idAA.png?1781149766",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091142243/original/Ho56aytfpzOsrwzbxHagAaDlIk_0s-8Bpw.gif?1618010423",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180238564/original/J9uGjVPPo-fP_ggFykqiCxmLxbu0lFQAYA.png?1781149944",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091142307/original/Q7HnOYvB1HpFZFRobOQGWYqGuaHCf-nNYQ.png?1618010815",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180238603/original/jGGhx2VzQc0a79P9dNiiLYlC97maiQHNUA.png?1781150072",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180238647/original/6YBduomyQW5Gy9wXVMAtlTiC6rIqPfcMbA.png?1781150166",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180238658/original/9NYjBiwiCo0v1iZRbdreGndqxpqT3b1_zQ.png?1781150204",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127605549/original/w8BO5H_fkFzd9F8xCDH5KbhDa9osXlT1GA.png?1687980328",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127605594/original/Pw4xiSx1lJ8MCB9UjkmbYcIWucL1npMv6Q.png?1687980365",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12091142430/original/rffPuAdJJQ6f_h-FYvPAFwKz-M92lf2U1A.png?1618011544",
+      "alt": ""
+    }
+  ],
+  "content_hash": "91025a0f6ee99a471e0bccebd8edd4a7c015189f59b5d7772cf555670c85d020",
+  "fetched_at": "2026-10-19T01:42:33.279488+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000087030-front-end-optimization-use-a-content-delivery-network-cdn-for-images",
+  "title": "Front-End Optimization: Use a Content Delivery Network (CDN) For Images",
+  "text": "Front-End Optimization: Use a Content Delivery Network (CDN) For Images\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000087030\nThe\nFront-End Optimization: Use Content Delivery Network (CDN) For Images\nis one of the new advanced settings that will enable additional\noptimization to the website performance.\nIn this setting enter a URL to use a service like\nimagekit.io\nto serve images from an image CDN with automatic optimization and real-time transformation. Images that are served from a relative path will be updated to include the inputted CDN.\nFor example, if this setting is enabled, an image that is set to /images/logo.png will be served from\nhttps://ik.imagekit.io/your-account-id/images/logo.png,\noptimizing the loading speed.\nTo find this setting go to\nSettings > Advanced Settings:\nFront-End Optimization: Use Content Delivery Network (CDN) For Images\nEnter the URL of the service to use as a CDN to load the images. In this article, we will be using\nimagekit.io.\nTo use\nimagekit.io\nthe first step is to create an account. To do this go to:\nhttps://imagekit.io/\nand click on the\nGET STARTED FOR FREE\nbutton:\nThen to create the account signup with either a Google account or set up an email and password:\nIt will give the\nimagekit.io ID\n, but it still needs to be configured,\nselect a region\nand click\nNEXT\n:\nTo set up imagekit to load the site images click on either \"\nConfigure External Origin\n\" or \"\nExternal Storage\n\":\nIn the\nexternal storage\nsection click on\nAdd new, then fill out the following:\n1. Origin name: Enter any name to identify this \"new origin\"\n2. Origin type: Select Web Folder - HTTP (S)... etc.\n3. Base URL: enter your site's domain\n4. Save the setup\nA success message will appear, disregard and click on\nURL endpoints\nand then click on\nAdd New\n.\nAdd a name for endpoint, add a description, and click on\nAttach an existing origin\nhere click on the web folder created in the previous step, then make sure to save the changes.:\nCopy the endpoint URL:\nGo back to the brilliant directories admin backend, go back to the\nadvanced settings:\nFront-End Optimization: Use Content Delivery Network (CDN) For Images\nCopy the imagekit URL with the account ID as it.\nWith this setup, the site images will now be served from the imagekit platform, and the site will have optimized the image loading speed.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107970997/original/S5tvKCH1zgVbRNAhsbimgEosSpJBHVFBBw.png?1650576494",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107973775/original/dqpTko48_jAp_0jy4QHZJwlJtHcc-H10Ig.png?1650581259",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107973794/original/vjjumoOs104gDCEVeS37w4ZLLQrTWl59gg.png?1650581346",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107973964/original/xuGDRnzsTBV286pnxxcRN5xInNOP3gHmqw.png?1650581504",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107974063/original/kO4LAa-OpuIrMhqC8zTyv26EFy8oAMF2MQ.png?1650581580",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107974301/original/1s3eN-OSAXFurw23e4KE_VV404eg_5aSoQ.png?1650582048",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12108410164/original/0qVeyZU2wZr1bMayQEy5FEvfVjCd-YnJaQ.png?1651521510",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12108410491/original/U35fct-7qnr4Xp27fGmKf2hfE9L31_rP2g.png?1651521856",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107974532/original/4D-6vLfT0uLWe1tOqvPLrObfQ63JkUWreg.png?1650582644",
+      "alt": ""
+    }
+  ],
+  "content_hash": "f60523dedd5f22e74e704e5a47d8219d1cb17a3345b8378de04f6b14f9b4f020",
+  "fetched_at": "2026-10-19T01:46:17.049388+00:00"
+}

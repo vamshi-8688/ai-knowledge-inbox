@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000097951-limit-members-shown-on-the-streaming-members-section",
+  "title": "Limit Members Shown on the Streaming Members Section",
+  "text": "Limit Members Shown on the Streaming Members Section\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000097951\nThe\nStreaming Members\nsection on the homepage can be configured to display members from specific Membership Plans only.\nLimiting the Displayed Membership Plans\nLog in to the Admin Area.\nNavigate to\nSettings → Design Settings\n.\nOpen the\nHomepage\ntab.\nScroll to the\nSelect Content to Display\nsection and expand it.\nLocate the\nStreaming Members\nmodule and click\nEdit Settings\n.\nFind the\nLimit Members Shown to These Membership Plans\nsetting.\nSelect the Membership Plans whose members should appear in the\nStreaming Members\nsection.\nClick\nSave Changes\n.\nOnly members assigned to the selected Membership Plans will be displayed in the homepage's\nStreaming Members\nsection.",
+  "images": [],
+  "content_hash": "455c4ef45eb9e54ffd81f0d0cd1e1c4909075e5f4843f6dca04ffb76f1dd0e55",
+  "fetched_at": "2026-10-19T02:20:09.709133+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000077000-how-to-clone-a-menu",
+  "title": "How to Clone a Menu",
+  "text": "How to Clone a Menu\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000077000\nIn this article, cloning or copying a menu is explained.\nFirst, navigate to\nToolbox\n>>\nMenu Manager\n.\nThis area is divided into two sections: Custom Menus appear at the top, and Default Menus appear at the bottom. To clone a menu, a default menu must first be customized.\nAfter a default menu is customized, it will appear in the Custom Menus section. To clone this newly customized menu, click\nClone\nfrom the\nActions\ndropdown.\nA confirmation pop-up will appear.\nAfter confirmation, the newly cloned menu will appear in the Custom Menus section with a unique menu name and shortcode.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180238740/original/CoJMD_kXIuNs-nbBA0qSmLWXPo8JhcSBXg.png?1781150458",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180238821/original/d1q2R2ZDtRTEIMXJ49bOp1sHYeA5z0ZPsA.png?1781150496",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180238863/original/QOJ1l4FlZyzi-dt1qEvczRn3jH3COR55hA.png?1781150636",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180238865/original/zszc81UIQQGkzNp5BCpNNE1U_0g0qXHBJA.png?1781150668",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180238891/original/_ePZ2t1D1NNYaigETq_fy5cm1EqHeHVctg.png?1781150705",
+      "alt": ""
+    }
+  ],
+  "content_hash": "88ea3419a3e1b11e84f63b506d7d4d1565d9740fb25c1e0ef4eef0699d9c2964",
+  "fetched_at": "2026-10-19T01:40:49.702088+00:00"
+}

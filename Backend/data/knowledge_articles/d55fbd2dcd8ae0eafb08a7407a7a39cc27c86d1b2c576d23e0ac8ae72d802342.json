@@ -1,0 +1,57 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000001965-how-to-post-a-property",
+  "title": "How to Post a Property",
+  "text": "How to Post a Property\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000001965\nAccess the Member Dashboard, on the left sidebar find the Properties post type. Click on it to add a new post.\nIMPORTANT:\nIf the Properties option is not included in the member dashboard, the post needs to be enabled for the membership plan in the post publishing tab:\nFinance » Membership Plans - Post Publishing\nAdd some content to the post, for example, a title, description, status and more as explained below:\n1.\nPublish content on the site or save it as a draft.\n2.\nAdd the Title of the Property.\n3.\nSelect the Status of the Property \"For Sale\" or \"For Rent\".\n4.\nAdd the address of the Property.\n5.\nThe Complete address will be auto-populated by typing it in point #4.\n6.\nEnter the Price for the Property.\n7.\nChoose the Type of the Property (House, Condo, Commercial, etc.).\n8.\nChoose the number of Bedrooms.\n9.\nChoose the number of Bathrooms.\n10.\nEnter the Approx. Square Footage.\n11.\nEnter the Year the Property was built.\n12.\nAdd an External Link, if necessary.\n13.\nEnter the Description of the House.\nAfter all the details are saved, add the images to the Property post.\nUpload as many images as needed.\n1.\nAdd a Title to the Image.\n2.\nAdd a Description to the Image.\nHere the Photo Display Order can be arranged:\nSee how the images can be arranged in the following GIF and select the Cover Image for the new post:\nWhen editing the photos, it is also possible to save the changes and  the photo display order by clicking on the buttons located on top of the album:\nOnce the Property post has been created, it will display the current Status (Published, Draft, Expired). The number of views and Bookmarks will only show if the correspondent add ons are active on the site. Click\nHere\nto learn more.\nClick on the\nActions\nbutton to View, Edit, Upload Photos, Clone or Delete the post:\n* Keep in mind that the Clone option will only copy the post details, not the images.\nMember Dashboard Options\nDifferent options are available on this section. Please refer to the image and points shown below for more information\n1.\nProperties: Will show all the properties and display the amount of properties in the account.\n2.\nAdd a Property: Click to add a new property. It will not display if the limit of posts has been reached.\n3\n.\nEntries per page: Click on the dropdown to choose how many entries will show per page (5, 10, 25 or 50 entries).\n4.\nOrder of the Posts on the Page: Newest, Oldest, Updated (first), Updated (last), Start Date (first), Start Date (last).\n5.\nFilter by Status: Published, Draft or Expired.\n6\n. Filter by Keyword: Enter a desired keyword to display all the properties posts that contain it.\nLastly, all  Post Types have a designated search results page:\nEG:\nhttp://yourbrilliantdomain.directoryup.com\n/properties\nOnce published, this is how the Property posts display on the site:\nNote\n: To enable this post type on a membership plan go to\nFinance » Membership Plans - Post Publishing\n.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167327332/original/Shhubgbrw42WKKZDKe6QUnH2HDGH-qBDog.png?1757607924",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167327478/original/yTOctCa2v_7pQwIrDeR2Oviw0-Kkekg-qw.png?1757608085",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167327610/original/t6P-8KgD5qIl8YPMkk19qKH8g2JsC0zZwg.png?1757608165",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167327746/original/RSxd7xQJRnTOmJbfQGeBzq13-fyTb4DAKw.png?1757608300",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167327760/original/b9_TWcaju0QOiVN-MoR8omIuZBrU_dqDhQ.png?1757608340",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12072065342/original/6jfvLQB2MrgLRsvqKERLIk6z4K6CO1aXbQ.png?1578406974",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12072065351/original/5yOf5hCTTT-0-dBrgm0euqzP4mYB7Xytuw.gif?1578406997",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167327777/original/cuJyX_x4tPOaqHwU3nI5fk0lfNV2aPerjA.png?1757608374",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167327882/original/51CNLg465BpuWmcHBFsCK_DTZwCiey_bGA.png?1757608494",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167327834/original/giqDdzxBMfVee85pC9bJVcMqeNxa0FNvYg.png?1757608443",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167327912/original/2IKHzWfYf_hn5PvQn61Jiup0skMoi544ZA.png?1757608551",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12167327942/original/4Aeb2jtOkg7r9zosv_4Fsn7GhttVCiXIMw.png?1757608595",
+      "alt": ""
+    }
+  ],
+  "content_hash": "050c30319937b975c38217532ed2385cf21ecd57400580566c27a95eac2cb387",
+  "fetched_at": "2026-10-19T01:19:59.392147+00:00"
+}

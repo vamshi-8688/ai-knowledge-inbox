@@ -1,0 +1,25 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682670-how-to-edit-change-default-language-of-websites",
+  "title": "How To Edit/Change Default Language of Websites",
+  "text": "How To Edit/Change Default Language of Websites\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000682670\nUtilizing the Google Website Translator Add-On\nPlease note that for multi-lingual websites, we recommend using the \"\nGoogle Website Translator\n\" add-on. This tool allows visitors to seamlessly switch between different languages, providing a more user-friendly experience.\nChanging the Language via the Localization Settings\nWhen changing the Default Website Language under\nSettings » General Settings » Localization\n, if the\nUse same language for text labels and email templates option\nis checked, the system will automatically translate all the text labels and the email templates on the site to the selected language.\nNote\n: Changing the default language does not automatically translate every element on the website. Some content will require manual updates. For more details, refer to the section below.\nManually Updating Untranslated Elements\nWhile the system automates many translations like text labels and email templates, certain parts of the website—such as menus and post types must be updated manually. Below, we will go over the key areas that require manual translation and the best practices for ensuring a consistent multilingual experience.\nEdit Language via Menu Manager\nThere are a few wordings on the site that can be edited via Toolbox >> Menu Manager:\nTo learn more information regarding what these default menus are and how to customize them, please refer to the article below:\nMenu Manager Overview\nEdit Language via Post Settings\nEditing the names, URLs, H1 and H2s, and the categories of the Posts Types such as coupons, videos, photos, articles and more can be done through the My Content >> Edit Post Settings:\nTo learn more information on how to make these edits, refer to the article below:\nEdit Post Settings Overview",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12156828618/original/w918ejBtPt_pxrrdBUIwXP_q4w-2t3i-_g.png?1739319365",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12156800083/original/s1XEN3ldpp4OpivZF3NZWe5ZD3T2bDt0jw.png?1739290799",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12171374544/original/kcubuRK1C3FedVvaOn78q0CHcOwZ7lSJxw.png?1764711375",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12171374624/original/1WDn9mNjjofWlYAkFNWOJr-GnpDBoAvoBQ.png?1764711442",
+      "alt": ""
+    }
+  ],
+  "content_hash": "bb5b0b71c56dad368dcd2d19ee8fd1c12c3c45ab4d5604194492209b496c6363",
+  "fetched_at": "2026-10-19T01:19:17.857875+00:00"
+}

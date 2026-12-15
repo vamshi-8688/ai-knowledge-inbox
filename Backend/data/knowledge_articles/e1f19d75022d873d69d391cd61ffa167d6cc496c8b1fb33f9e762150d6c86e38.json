@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000039480-12-22-17-software-updates",
+  "title": "12/22/17 - Software Updates",
+  "text": "12/22/17 - Software Updates\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000039480\nWe made updates to several Default Widgets this week. If you have customized any of these widgets and would like to update your customized widget, you can find the latest code in the corresponding Default Widget. Please remember that if you have a custom version of any of these widgets, our latest updates have not been pushed to your website.\nUpdates:\nWe fixed an issue which was affecting the Last Login IP feature in the Admin Account Page on the Site Admin.\nNow the following Payment Gateways\n2Checkout\nand\nPayPal Standard\ncan be activated by Regular Admins on the Site Admin.\nWe fixed an issue which was affecting the Country and States dropdown on the signup pages when a site has the  United Kingdom as the main country\nWe refactored several core files the make the loading of all frontend pages of websites faster.\nWe fixed an issue which was affecting the flow save action when a site member tried to save a photo album post.",
+  "images": [],
+  "content_hash": "c0495fd5feb927e5572d334016d023d6cccf07ab27e4fe80ac836e8d378839f7",
+  "fetched_at": "2026-10-19T01:26:24.657382+00:00"
+}

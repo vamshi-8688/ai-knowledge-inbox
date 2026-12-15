@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000005723",
+  "title": "Image Settings | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nSection: Developer Hub\nImage Settings\nDeveloper Hub » Image Settings\nWhat are the Image Settings?     The Image Settings of the website determine the final size that images will be saved after being uploaded to the website b...\nDeveloper Hub » Image Settings » Profile Photos, Logos & Cover\nIMPORTANT NOTE: Unless the site has heavy customizations to the underlying code of the website's design, there is no need to touch these settings ...\nDeveloper Hub » Image Settings » Member Post Types - Single Photo\nIMPORTANT NOTE: Unless doing heavy customizations to the underlying code of a website's design, there is no need to touch these settings as they wil...\nDeveloper Hub » Image Settings » Member Post Types - Multiple Photos\nIMPORTANT NOTE: Unless doing heavy customizations to the underlying code of a website's design, there is no need to edit these settings as they alread...\nRecommended Image Sizes (Homepage Background Image, Profile Image, Logo Image)\nWhen adding an image to a site for styling factors or updating a profile image we many times ponder what the recommended image size should be. This most...\nDeveloper Hub » Image Settings » Froala Text Editor Images\nIMPORTANT NOTE: Unless doing heavy customizations to the underlying code of a website's design, there is no need to edit these settings as they already ...",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "fc7e07b5879d13293a2a0b907e8ffe8ccf79d7d36413bcb95f556bcd009aa3ab",
+  "fetched_at": "2026-10-19T01:13:58.827332+00:00"
+}

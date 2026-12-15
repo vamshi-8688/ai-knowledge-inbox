@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000073955-uploading-a-custom-member-badge",
+  "title": "Uploading A Custom Member Badge",
+  "text": "Uploading A Custom Member Badge\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000073955\nThe \"\nM\nember Badge\n\" is located on the member's dashboard. This badge uses a custom code that the member can then paste on their own website to advertise that they are a member of this directory website. This adds credibility to their own company, and helps promote the directory website at the same time.\nThis is how the default badge appears:\nEnable the Member Badge\nThe badge needs to be enabled for each plan, this is in\nFinance » Plan Settings » Member Dashboard\n.\nSearch for:\nShow Embeddable Member Badge Module\nSet to \"\nYes\n\":\nReplace the Default Member Badge\nTo replace the default member badge please follow these instructions:\nGo to SETTINGS >> GENERAL SETTINGS >> BRAND IMAGES\nClick on \"Replace Image\" for the Member Badge:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104989626/original/3kXicpvUfY3nRYQp5og2dfX5y4sKRMKN_w.png?1644789454",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12160949588/original/BAtVco6MJy_HkgFDVsh79hV0T7EAOWLdVg.png?1746590067",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104989684/original/jwfc4vrwayxBesvsSnac_b541SF8J2QyHw.png?1644789676",
+      "alt": ""
+    }
+  ],
+  "content_hash": "cfefd46f42f9da388750000dc1fba08a67ca91cd45066e5006084c1bd6e4baef",
+  "fetched_at": "2026-10-19T01:39:05.249830+00:00"
+}

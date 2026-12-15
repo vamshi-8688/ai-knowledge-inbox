@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000005700",
+  "title": "SEO Templates | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nSection: My Content\nSEO Templates\nSEO Settings - FAQ\nHere are some of the most commonly asked questions with regards to optimizing the SEO settings using the Brilliant Directories platform. Please note that th...\nHow To Edit The SEO Elements Of An Individual Member Profile Page\nSteps   Log in to the Admin Area.  Navigate to My Members > Search Members.  Locate the member profile to update.  Hover over the Actions menu for that ...\nHow To Edit The SEO Settings Of  Dynamic (Search Results) Pages\nOverview  Default on-page SEO is pre-configured for all pages of the site. Advanced configuration is available for the SEO settings of dynamic pages, primar...\nContent » SEO Templates\nOverview  SEO settings, variables, and related data can be managed across both dynamic and static features of the site. All SEO settings are optimized by de...\nSEO Variables List\nOverview  The following variables are available for use within SEO templates and the Web Page Builder.   NOTE: All variables below must be wrapped in percen...\nHow To Edit The SEO For Social Media Sharing for SEO Templates\nSteps   Navigate to My Content > SEO Templates.     Locate the relevant template and click Customize or Edit.       On the SEO Settings tab, scroll down ...\nEditing The SEO Of Member Search Results Pages\nWhat are Member Search Results Pages?    Member Search Results pages are what a visitor to the website will see when they search for members on the site. T...\nAdding SEO & Content To A Specific Member Search Results Page - Turn Dynamic Pages Into Static Pages\nOverview     The SEO data for all member search results pages in general, including how to add additional content to the body of all member search results p...\nUnderstanding SEO Variables\nOverview  SEO variable names are variables that appear between percent signs (%) and are pre-processed before being output to the web page. Several formatti...\nTurning Off Auto-Pluralization For SEO Templates (Adding An Extra \"S\")\nOverview  Automatic pluralization (the system adding an \"s\" within SEO templates) can be disabled for a site.     Steps   Navigate to Admin > S...\n« Previous\n1\n2\nNext »",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "238751e7424cfcd18b580592fcf8dc5eb2906363d36cb2a0c6cc9314a069fa16",
+  "fetched_at": "2026-10-19T01:13:32.688625+00:00"
+}

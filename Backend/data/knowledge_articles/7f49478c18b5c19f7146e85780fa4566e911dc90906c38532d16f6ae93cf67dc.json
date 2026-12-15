@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000002339-how-to-post-an-audio-track",
+  "title": "How to Post an Audio Track",
+  "text": "How to Post an Audio Track\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000002339\nAccess the Member Dashboard, on the left sidebar find the Soundcloud post type, click on it to make a new post.\nIMPORTANT:\nIf the Soundcloud option is not included in the member dashboard, the post needs to be enabled for the membership plan in the post publishing tab:\nFinance » Membership Plans - Post Publishing\nNote: Only Soundcloud links can be used for this post type\nAdd some content to the post, for example a title, description, image and more as explained below:\n1.\nPublish content on the site or save it as a draft.\n2.\nAdd the Title of the Audio Track.\n3.\nSelect the category for the Audio Track.\n4.\nEnter the link from\nhttps://soundcloud.com/\nExample:\nhttps://soundcloud.com/anton-liberant/bethoven-moonlight-sonata\n5.\nEnter keywords that apply. Separate with comma!.\n6.\nAdd a description to the Audio Track.\nOnce the audio post has been created, it will display the current Status (Published, Draft, Expired). The number of views and Bookmarks will only show if the correspondent add ons are active on the site. Click\nHere\nto learn more.\nClick on the\nActions\nButton to View, Edit, Upload Photos, Clone or Delete the post:\nMember Dashboard Options\nDifferent options are available on this section. For more information, please refer to the image and points shown below:\n1.\nSoundcloud: Will show all the audio posts and display the amount of audio posts in the account.\n2.\nAdd a New Soundcloud: Click to add a new audio post. It will not display if the limit of posts has been reached.\n3.\nEntries per page: Click on the dropdown to choose how many entries will show per page (5, 10, 25 or 50 entries).\n4.\nOrder of the Posts on the Page: Newest, Oldest, Updated (first), Updated (last), Start Date (first), Start Date (last).\n5.\nFilter by Status: Published, Draft or Expired.\n6.\nFilter by Keyword: Enter a desired keyword to display all audio posts that contain it.\nLastly, all Post Types have a designated search results page:\nEG\n:\nhttp://yourbrilliantdomain.directoryup.com\n/audio\nNote\n: To enable this post type on a membership plan go to\nFinance » Membership Plans - Post Publishing\n.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12081855715/original/wn_rIf_ur0MeQWyiGY3lac1zazC6w5Fn2A.png?1598965271",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12081855878/original/AuALcPISWx-ZPZRgokQJxBPUdabHp5XhDQ.png?1598965455",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12081856009/original/nzkfqmta7kJiequ_F0iR8v1OVEkgA-qI9Q.png?1598965553",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12073279425/original/5Y_N3vMFsZI_-OTB4XXVMj-EXGdA0YX79Q.png?1580419022",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12081869793/original/X6T8-uo4VXa0JAMKNcURdbVsY4efiFI63A.png?1598980392",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12073279513/original/JqrSeplBzJKwFYq-sz0nC-ZdUtVHLSVn0A.png?1580419165",
+      "alt": ""
+    }
+  ],
+  "content_hash": "c4850f69ff907f4911345c8499add93e004f55f1ceaa2f0face93b7c7df07056",
+  "fetched_at": "2026-10-19T01:20:09.339899+00:00"
+}

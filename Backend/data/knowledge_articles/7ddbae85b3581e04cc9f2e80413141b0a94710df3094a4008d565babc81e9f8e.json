@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000069993-get-parameter-rule-for-post-and-group-search-results-userid-",
+  "title": "GET parameter rule for $POST and $GROUP search results \"&userid=\"",
+  "text": "GET parameter rule for $POST and $GROUP search results \"&userid=\"\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000069993\nThe\nuserid\nURL parameter can be used to filter Post and Group search results by the member who created them.\nWhen a User ID is specified, the search results display only the posts created by that member.\nURL Format\nAppend the\nuserid\nparameter to a Post or Group search results URL.\nFor example:\nCopy\n/search/classifieds?userid=1\nReplace\n1\nwith the desired member's User ID.\nFind the Member's User ID\nTo locate a member's User ID, see:\nHow to View a Member's Unique ID Number in the Admin Area\nExample\nThe following example displays all\nClassifieds\nposts created by the member whose User ID is\n1\n.\nHow To View A Member's Unique ID Number In The Admin Area",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12076747396/original/EG_i2l5-17BAd_BBuCAnjUpQYimpTc762w.png?1588089524",
+      "alt": ""
+    }
+  ],
+  "content_hash": "8eefc73173d24904d8acf04f1315dcb5d1f47ad4e5a9c99627802dfea26afab3",
+  "fetched_at": "2026-10-19T01:37:43.465648+00:00"
+}

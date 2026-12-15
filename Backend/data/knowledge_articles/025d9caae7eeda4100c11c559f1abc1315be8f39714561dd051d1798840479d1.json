@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000017073",
+  "title": "Robots File | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nSection: Developer Hub\nRobots File\nDeveloper Hub » Robots File\nTo edit the default version of the Robots.txt file navigate to Developer Hub >> Robots File:           Default Rules  The default file includes the fo...\nAdd a Bot to the Robots.txt File (Ahrefs Example)\nA Robots.txt file controls which web crawlers are allowed to access a website. This article demonstrates how to allow a third-party crawler using Ahrefs as ...\nAllow the facebookexternalhit Bot in the Robots.txt File\nFacebook uses the facebookexternalhit crawler to retrieve website content when links are shared. To allow this crawler, add the following directives to the ...",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "50a785bb625427a29962e276fc2bb68a8f69ac0f206fe570b9e4bf18c2ee6730",
+  "fetched_at": "2026-10-19T01:16:25.275437+00:00"
+}

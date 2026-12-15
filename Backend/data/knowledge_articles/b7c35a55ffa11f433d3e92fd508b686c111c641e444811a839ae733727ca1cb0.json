@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000080325-set-up-the-www-or-non-www-version-of-the-domain",
+  "title": "Set Up The WWW or Non-WWW Version Of The Domain",
+  "text": "Set Up The WWW or Non-WWW Version Of The Domain\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000080325\nSet the WWW or Non-WWW Version of a Domain\nA live domain can display either\nwww.example.com\nor\nexample.com\nas its preferred public address. Visitors to the other version are redirected to the selected style.\nChange the Setting in Domain Manager\nOpen\nSettings > Domain Manager > Domain\n.\nFind\nWeb address style\n.\nSelect\nChange\n.\nChoose\nWith www.\nor\nWithout www.\n, then click\nSave this style\n. Links across the website are rewritten, and the website stays online throughout.\nWithout www.\ncan be saved only when the address without www (such as\nexample.com\n) already reaches the website. Until it does, Domain Manager explains what to point first and keeps the www version. A forwarding rule at the registrar does not meet this requirement, because it would send visitors back and forth between the two addresses; point the root domain itself at the website instead.\nThe connection wizard asks the same question during\nCheck It\n. On the\nA domain name I own\nroute,\nHow should your address appear?\nappears under the address box as soon as a root domain such as\nexample.com\nis typed, with or without www. The domain is always connected as\nwww.example.com\n; the choice decides which version visitors land on. If\nWithout www.\nis chosen but the root domain does not reach the website when the switch runs, the website stays on the www version and Domain Manager says so. A domain selected from a connected Cloudflare account uses its www address; change it here afterwards if needed. The choice is not shown for a true subdomain such as\nmembers.example.com\n.\nThe Web address style dialog offers the www and non-www versions of the connected domain.\nAlternative: URL Rules\nThe preferred version can also be changed from the existing URL Rules setting in Advanced Settings. Search for\nWWW or Non-WWW\nor the system variable\npreferred_domain\n, select the preferred style, save the change, and refresh the\nHTAccess File\nif that screen instructs it.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12185668553/original/qr_bi6JKSCavNb5NUERUDRh8hRs1HfGwFA.png?1790182306",
+      "alt": "The Web address style dialog, with Save this style marked"
+    }
+  ],
+  "content_hash": "2edf5d70d11cee7114d2fb04cc7113553040b61bc0e88afe5351abaae18296ee",
+  "fetched_at": "2026-10-19T01:43:36.326807+00:00"
+}

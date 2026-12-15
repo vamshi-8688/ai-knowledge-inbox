@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000099550-how-to-prevent-and-minimize-unwanted-spam-emails",
+  "title": "How to Prevent and Minimize Unwanted Spam Emails",
+  "text": "How to Prevent and Minimize Unwanted Spam Emails\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000099550\nUnfortunately, websites that have Contact Us forms are susceptible to unwanted spam form submissions, this is quite common on the internet.\nHere are a few recommendations to address this:\nBlock SPAM Keywords\nRead more\n:\nSpam Form Protector Add-On\nGo to\nSettings\nClick on\nGeneral Settings\nUse the\nIntegrations\ntab to access the\nSPAM Keyword Blocker\nUse these fields to add keywords, characters and email addresses that will be blocked from being submitted in forms on the site.\nBlock Individual IPs\nRead more\n:\nBlock An IP Address From The Website\nGo to\nEmails\nClick on\nForms Inbox\nThe\nIP\nwill be displayed in the\nInquiry Details\nBlock the IP of individual spammers if there is an influx of spam submissions from one IP Address.\nBlock Traffic by Country\nRead more\n:\nBlock Traffic By Country\nGo To\nSettings\nClick on\nGeneral Settings\nUse the\nLocalization\ntab to access the\nBlock Traffic by Country\nsetting\nEasily prevent visitors from specific countries from accessing the front-end of the website, this add-on identifies a visitor's country based on their IP address.\nThis prevents the submission of the forms on the site from users in the blocked countries.\nMembers-Only Pages\nRead more:\nMembers-Only Content\nThis add-on provides full control over who can access the website’s content by requiring designated “members” to log in before being able to view certain pages.\nIn this case the pages with the forms can be protected.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180649797/original/M1rUjYKfSSMRulDqyUSA64TTGrm-nsQB7Q.png?1781795131",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180649933/original/SyhjjsA8fr57SnejG8nsVeDSMEZmNG_fQg.png?1781795208",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180649983/original/JeBQwhBj93U5Yev9icx81AREsUHJSfeSZg.png?1781795265",
+      "alt": ""
+    }
+  ],
+  "content_hash": "5fc0fe3a018a65653591aff6d0f5c0d65bcbba0b8370162548d04d008144acd1",
+  "fetched_at": "2026-10-19T02:20:42.139891+00:00"
+}

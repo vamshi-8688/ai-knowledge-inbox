@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000034035-how-to-change-email-mx-records",
+  "title": "How To Change Email MX Records",
+  "text": "How To Change Email MX Records\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000034035\nHow to Change Email MX Records\nMX records determine where incoming email for a domain is delivered. The mail provider supplies the required destination and priority values.\nCreate mailboxes before changing MX.\nNew incoming messages begin routing to the new provider as soon as its MX record takes effect.\nDomain Manager Mailboxes\nWhen the Mailboxes tab offers provider changes for Brilliant Directories-hosted DNS or a connected Cloudflare zone, open\nSettings > Domain Manager > Mailboxes\n. Use the routing option in that area when the mailbox service must be changed. For the complete mailbox workflow, see\nManage Mailboxes and Email Routing\n. Keep a copy of the current MX, SPF (TXT), and autodiscover records from the\nDNS\ntab first. After the change, confirm in the\nDNS\ntab that only the new provider's MX records remain and that the SPF and autodiscover records are still present, and restore anything missing from the copy.\nThe Mailboxes tab offers the supported incoming-mail providers before the MX change is confirmed.\ncPanel Alternative\nIf the DNS zone is managed through the website's cPanel account:\nOpen\nDeveloper Hub > cPanel Dashboard\n.\nOpen\nZone Editor\nand select\nManage\nfor the domain.\nFilter the records by\nMX\n.\nEdit or replace the existing MX destination and priority with the values supplied by the new mail provider.\nRemove obsolete or conflicting MX records only after the new provider confirms the correct record set.\nIf the domain uses Cloudflare or another external DNS provider, change the MX records at that provider or through a supported connected Domain Manager workflow, rather than in cPanel.\nDNS changes often appear within a few hours but can take longer to update globally.\nAfter the change, recheck the mail provider in Domain Manager and send a test message to confirm that new mail reaches the intended mailbox.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12185668539/original/X_mzqGTAsl6kvQGKy0U-hkcRIHqw_bGFcA.png?1790182293",
+      "alt": "Change your email provider, with the four provider choices marked"
+    }
+  ],
+  "content_hash": "f512c0447c06ba49934e4dfb2f571c10f97b61f64c14f1eaa36e1d14aa3c6858",
+  "fetched_at": "2026-10-19T01:24:54.095367+00:00"
+}

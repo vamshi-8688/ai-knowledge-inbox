@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000102536-how-to-add-cookie-consent",
+  "title": "How to Add Cookie Consent",
+  "text": "How to Add Cookie Consent\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000102536\nImplementing cookie consent functionality is essential for ensuring compliance with data privacy regulations. This process typically involves integrating a third-party cookie consent solution into a website. Such tools streamline the process by providing pre-built scripts and customizable interfaces to manage user consent.\nSelect a Cookie Consent Tool\nChoose a reliable third-party provider that aligns with the website's privacy requirements. Popular options include Cookiebot, OneTrust, and\nOsano\n(\nclick for example\n). These tools offer comprehensive features, such as banner customization, consent tracking, and integration support.\nAdding Cookie Consent Code in Brilliant Directories\nTo integrate cookie consent functionality in a Brilliant Directories website, follow these steps:\nAccess the\nBrilliant Directories Admin Dashboard\n.\nBe sure to be logged into your admin dashboard.\nNavigate to the\nToolbox\nsection and select\nWidget Manager\n.\nLocate the \"Widget Manager\" option within the Toolbox menu to manage the website's widgets.\nSearch for the\nBootstrap Theme - Cookie Consent Code\nwidget.\nUse the search bar in the Widget Manager to find the specific widget dedicated to cookie consent.\nInsert the third-party snippet in the HTML editor.\nOpen the widget in the editor and paste the provided cookie consent code snippet into the appropriate section of the HTML.\nSave the changes.\nClick on\nSave Changes\nto finalize and implement the updates on the website.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153239469/original/HQE2Mp-PKTYpBXUZrbVqOu4y326qIXNoNQ.gif?1732808153",
+      "alt": ""
+    }
+  ],
+  "content_hash": "f3da523b6fdad96324083cd465838c2e8f45466e191f33046f3e73e26ee7b487",
+  "fetched_at": "2026-10-19T02:22:26.137816+00:00"
+}

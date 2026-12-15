@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000091596-how-to-add-a-second-quotation-mark-to-the-slogan-motto-on-profile-pages",
+  "title": "How To Add A Second Quotation Mark To The Slogan/Motto on Profile Pages",
+  "text": "How To Add A Second Quotation Mark To The Slogan/Motto on Profile Pages\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000091596\nBy default, the slogan only has one quotation mark at the beginning. However, there are some website owners that would like to add a quotation mark here:\nIn order to add it, please go to Settings >> Design Settings >> Custom CSS >> and paste the code below:\n.quote_box::after {\ncontent: \"\";\nbackground-image: url(/images/icon-quote.png);\nposition: absolute;\nwidth: 45px;\nheight: 35px;\nbackground-repeat: no-repeat;\ntransform: rotate(1800deg) scaleX(-1);\nmargin-left: 10px;\n}\nIt should look like this:\nThe second quote mark will show up on all member profiles:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12119750123/original/K9k1OT7Q8-MHgwNRoTTBqbYfffAiZ9jHyQ.png?1673499905",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12171375731/original/n-3W2xidqugwhLd4_6RGGx0pTy2Z1Gg4Rg.png?1764712460",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12119750111/original/Iqj2me_GtaVk-jI2vmtPdLq_Xiz488GcZw.png?1673499867",
+      "alt": ""
+    }
+  ],
+  "content_hash": "87afe5dac1e2226622d0eaab146b2099c23243b16319c4350499eea1af3456f8",
+  "fetched_at": "2026-10-19T02:06:15.109597+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000108539-noindex-review-connect-pages",
+  "title": "Noindex Review & Connect Pages",
+  "text": "Noindex Review & Connect Pages\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000108539\nThe\nNoindex Review & Connect Pages\nsetting controls whether member review and contact action pages are included in search engine indexes.\nThese pages include URLs such as\n/writeareview\nand\n/connect\n, as well as custom URL variants (for example,\n/leave-a-review\nor\n/contact-now\n).\nThese pages are generally intended to support actions rather than provide unique content and often contain little or no standalone information. Because of this, search engines may interpret them as thin-content pages, which is not ideal for SEO.\nWhen this setting is enabled, search engine crawlers are instructed not to index these action pages directly. Instead, they are guided to focus on the associated member profile page content, helping consolidate indexing toward the primary profile page and reducing the likelihood of low-value pages appearing in search results.\nHow to Access It\nTo access this setting, navigate to\nSettings > Design Settings\n,\nthen search for\n\"Noindex Review & Connect Pages\":\nHow to Configure It\nIf set to\nON\n, member\n/writeareview\nand\n/connect\npages (including custom-slug variants such as\n/leave-a-review\nor\n/contact-now\n) will emit the following meta tag:\n<meta name=\"robots\" content=\"noindex, follow\">\nThis instructs search engines not to include these pages in search results while still allowing crawlers to follow links found on those pages and continue indexing the relevant website content.\nIf set to\nOFF\n, these pages may be eligible for search engine indexing based on the crawler’s evaluation and standard indexing behavior.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12179221029/original/6WHdbKoGteYD3IXhPPbf-sHTfBEeX2zlLA.png?1779381785",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12179221057/original/5Txkx8F-wNOLyLWqNsZQMTJo4BB3FU9m9g.png?1779381835",
+      "alt": ""
+    }
+  ],
+  "content_hash": "552e28046c33ad04a4cab9600781765e8b8716310f9af4c047140d0b36bcaf83",
+  "fetched_at": "2026-10-19T02:26:41.776464+00:00"
+}

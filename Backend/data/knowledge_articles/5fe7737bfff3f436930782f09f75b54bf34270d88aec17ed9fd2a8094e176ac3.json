@@ -1,0 +1,25 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000065866-what-is-the-purpose-of-the-general-user-membership-plan",
+  "title": "What is the Purpose of the “General User” Membership Plan",
+  "text": "What is the Purpose of the “General User” Membership Plan\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000065866\nWebsite admins are encouraged to create their own membership plans to match their website goals.\nNewly launched websites include several default membership plans, including the “General User” membership plan.\nThe General User membership plan is intended for visitors and individuals who want to be part of the directory to:\nSearch for members because the site may offer members-only access.\nIndividuals who want access to benefits available only to directory members.\nUse the Favorites Add-on functionality to save posts and member profiles that are searchable on the website.\nBy default, this profile type is non-searchable and cannot create posts. However, the admin can update the settings to make these profiles searchable and allow them to publish content.\nIf the settings need to be updated, go to\nFinance » Membership Plans » General User » Edit:\nThe following articles explain how to make these profiles searchable and allow content posting:\nFinance » Membership Plans - Search Visibility\nFinance » Membership Plans - Post Publishing\nAnother important difference is that this plan collects less information during registration.\nThis plan uses the\n‘Listing - Contact Details - General User’\ncontact details form:\nThis form contains fewer fields than the\nListing - Contact Details - Member\nform. The Additional Details section is also disabled by default:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12172829989/original/O2dA70ymdYQYY3yLaZCbiZOSiAo_w6V3qw.png?1767706175",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12172830209/original/EDS5OQDg9zVRlMO8x-z4FTvAVWb3XWjosg.png?1767706442",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12172830287/original/IRcxiUuR9gp99HCyXSiwjWGIy95liI36VQ.png?1767706507",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12172830326/original/dzXhW8fF7kbPR0PXS-E9SxFPkTHHflQKVQ.png?1767706572",
+      "alt": ""
+    }
+  ],
+  "content_hash": "fdf896929f9a2597a06fc3a0747e6d0aa29880b12e01b67dc56b8680251156d6",
+  "fetched_at": "2026-10-19T01:35:57.775403+00:00"
+}

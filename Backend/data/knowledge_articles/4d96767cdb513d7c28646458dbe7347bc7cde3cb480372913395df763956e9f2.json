@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000031120-06-16-17-software-updates",
+  "title": "06/16/17 - Software Updates",
+  "text": "06/16/17 - Software Updates\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000031120\nWe made updates to several Default Widgets this week. If you have customized any of these widgets and would like to update your customized widget, you can find the latest code in the corresponding Default Widget. Please remember that if you have a custom version of any of these widgets, our latest updates have not been pushed to your website.\nWe added the functionality to send a confirmation email when a visitor signs up for the Newsletter on a site.  All new sites launched from today on will have this option activated by default.  If your license was purchased before this week, you can activate it by following these instructions:\nNavigate to the site Admin >> Toolbox >> Form Manager\nSearch for the Newsletter Form >> Edit Form Settings\nActivate Email Settings\nUse this email template: newsletter-signup-user\nForms Involved:\nWebsite - Newsletter Footer\nWebsite - Newsletter Sidebar\nWidgets Involved:\nBootstrap Theme - Module - Newsletter Actions\nThe \"Send Verification Email\" Box is now based on text labels.\nForms Involved:\nBootstrap Theme Framework\nThe Account Notification Manger as now based on a text label.\nWidgets Involved:\nBootstrap Theme - Account - Status Notifications",
+  "images": [],
+  "content_hash": "346697a355f564ff49343d9729c1e7a558f23d7ee2af07c4759112435f77aa44",
+  "fetched_at": "2026-10-19T01:24:17.383298+00:00"
+}

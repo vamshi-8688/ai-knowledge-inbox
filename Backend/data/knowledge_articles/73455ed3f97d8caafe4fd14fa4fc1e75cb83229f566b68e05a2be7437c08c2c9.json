@@ -1,0 +1,181 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000075521-community-comments",
+  "title": "Community Comments",
+  "text": "Community Comments\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000075521\nThis is a Free Add-On and Enabled on All Websites\nOverview\nWith the Community Comments Add-On, enable comments on all of the Post Type detail pages by logged\n-\nin members.\nAdd native comment functionality to the website. Logged-in, active members will be able to leave comments on the website’s content and reply to other members’ comments.\nThis website add-on eliminates the need to use a third-party solution, such as Disqus, and provides a seamless user experience.\nEnabling the Add-On\nGo to\nInteractions » Post Comments\nIn the next page click on\n\"Comment Settings\"\n:\nWithin Comment Settings, select \"\nYes\n\" to enable the functionality:\nSelect the post types that will allow comments, keep in mind it's possible to filter by keyword:\nAdd the\nDefault Title Text for Comments Section\nand the\nMaximum Character Limit of Each Comment\n(1000 characters is the maximum limit):\nAfter selecting the post types that allow comments,  a list of settings will appear to configure the functionality per post type, click on each tab to review them:\nIn-Depth Look at the Post Comment Settings\n1.\nUse an alternate title for this Comment Section\nThis option allows admins to use a different title per post type, instead of the default one. This is what the title will look like:\n2.\nModerate Comments Before Being Published\nThese comments can be approved/declined in the backend Admin dashboard explained in the section below.\nText Label Variable:\ncomments_pending_approval\n3.\nDisplay Comments Count In Search Results Pages\nYes:\n4. Display \"Follow Comment\" button\nThis allows users to \"\nFollow Comments\n\", meaning, if a comment is left on the post, the user will receive a simple email notification linking to the new comment (similar to private chat emails notifications)\nThe last option \"\nCANCEL\n\" will allow the user to Turn Off notifications after they've already opted to follow the post in the first place.\n5.\nDisplay Comments Count on Post Details Page\nYes - Above Post\nYes - Above Comment Section\nYes - Above Post and Comment Section\n6. Enable Star Rating with Initial Comment\nIf enabled, users can select a 1-5 star rating with their initial comment.\nFor a better explanation, please refer to\nStar Ratings For Posts\n7. Allow Users to Edit Their Comments\nWhen enabled the option to edit the comment submitted will be available.\nThe option to give a Max. Days to Edit the submitted comment is available as well.\n8. Allow Users to Delete Their Comments\nWhen enabled, the option to delete the comment submitted will be available.\nThe option to give a Max. Days to Delete the submitted comment is available as well.\nShowing Member Badges on Post Comments\nIf the Member\nBadges Add-on\nis enabled on the website, the badges will display once a comment is submitted:\nFilter Post Comments via Keyword Search\nEnter any word to filter comments by keyword.\nAvailable Sort Order Options for Comments\nFilter by sort options: Oldest First, Newest First, or Most Replies.\nBackend/Admin Functionality\nThere are several filter options available on the backend for comments.\nBulk Change Status\nBulk Change Status to Accepted, Pending, Declined, and Delete.\nPost Type\nComments can be filtered by post type.\nFilter Status\nComments can be filtered by status: Accepted, Pending, or Declined.\nOverall Rating\nIf the AddOn\nStar Ratings For Posts\nis enabled on the website, the filter by overal rating will be available.\nMember Name or ID\nComments can be filtered by name or ID.\nKeyword or Post Title\nComments can be filtered by keyword or post title.\nIndividual Actions within each Comment\nIndividual actions can be taken for each submitted comment.\nActions Drop-down\nFrom here, the comment on the post can be viewed or deleted.\nMember Information\nInformation about the member who submitted the comment can be accessed.\nIndividual Status Change\nIndividual comments can be changed by status: Accepted, Pending, or Declined.\nPost Title Link\nAn option is available to click the link of the post where the comment was submitted.\n\"View All Comments\"\nAn option is available to view all the comments submitted from the same post.\nEdit the comment\nThe submitted comment can be edited.\nNOTE: Members must be active in order to be able to post a comment. If a not active member attempts to comment a post an error message will display letting them know their account must be active:\n\"Follow\" Comments Notifications\nUsers will have 3 options to receive an email notification:\nAny New Comments\nOnly Replies to My Comments\nCancel - Stop Following Comments\nHaving the \"\nFollow Post\n\" button will be the indication that any user wants to receive notifications when comments are left on a specific post.\nThe System Email that is sent out is found in:\nEmails\nClick on\nEmail Templates\nSearch for\npost-comment-reply-notification\nMore information:\nHow to Edit Email Templates",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175508352/original/4mwepHb3N3Vxsy3HdDqiR6PL8m-p3OMShg.png?1772639409",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175508412/original/Wq4kL5D2GmEfrB4Cxgr3e1Bkq1tnnZs00g.png?1772639460",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12131526798/original/u8tzQNUinaodY5pOqOmpmLK_M14JHtT1WQ.png?1695129174",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12131527483/original/tMu3XpAchOjBW2U7Xq7RXqYpmmmz-uIRKw.png?1695129783",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12131527660/original/FKM-YcLQN427JkXb9UTyFvCtGPL-FPvOFA.png?1695129960",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12131528320/original/SiDEuvOE7Rlcd6m3Bd1UV6REOXVQIHS9jQ.png?1695130480",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175508626/original/x2XqmFks9QTo0qz5DsVoYit-70TGfTrnyg.png?1772639621",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175746402/original/hbE1FMRC5N7KBP24TzpgenmsrpgD4J-nEQ.png?1773095397",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105392961/original/9Q5JdrMXclU69sKpJpezfsSQDBcs_0t6pg.png?1645500447",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105392372/original/oszhOQl1kGfWYMUjXCA1TMPt1chEldhQFg.png?1645498133",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104084023/original/J5LqGYuiDsMcDEiO04FbuXayZ9gSBUajJQ.png?1643054633",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104084457/original/7vEHfW0GU10QNFBMlGqXIUQjBMdvDKX1Pw.png?1643055180",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12144791222/original/ShsazqJZBs61QQGTwL8Fv2xxIxZjW87AMQ.png?1718296636",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12144792076/original/4bWTlq203K1JsVZyvwgW5EzVu1TIawkvug.png?1718297167",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105392436/original/u6Pg_-DbL7ZLUavbjOph4kqAfky-UTVcKw.png?1645498467",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105392401/original/fgH2TBk5RzMkD196ZIQXihpP3Ln1sn54Pw.png?1645498279",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105392415/original/BCk-9Ymc4M_sn6VfZK_sIstUfmTQwEaNrA.png?1645498368",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175576040/original/176HkTST0DXckwj_ZGv2sAZNrOq9XJiGOA.png?1772732621",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175576090/original/ZbB-60LyLU8YKZa0V3sbyUS437u_x1PqBg.png?1772732696",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105392513/original/3V_H6DJrjPRbw4mUtWdH_NIHSkTX2C0xHA.png?1645498748",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105392794/original/frZgZw6Ct-N99m9fFtLtCk0_4a1xZSwA9Q.gif?1645499862",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105392850/original/Pz4RLtqbXy5qIe4p_xjk-TtDL4ojtLbCFA.png?1645500029",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175576318/original/MrTVbA-2KCAJhUi6hRQlnEvINLYak7afLg.png?1772732992",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175576353/original/0_4PmTnT4v7N0JGztjWQa04vZk7mmPtIMQ.png?1772733033",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175576493/original/XP0zYtB-ixXe90M4BCneXUOEEk0jXgDADg.png?1772733172",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175576505/original/LHcd5Xwg7Qbpff_BEASCLcacnIM7Xf-1WA.png?1772733208",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175576593/original/2qMU9EJ9g2pIxpHLqBRIqztURjaHgrIvaw.png?1772733285",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175576657/original/44oi3_Y2xJ760zh62MrImBqMJB5yVl9l8g.png?1772733339",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175576694/original/n-h6-OiKP70OS6aukgwWFS9dpbtTyVILUw.png?1772733411",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175576725/original/G3qTyEltBwu9_ngMXu1n0ubswhZarXK2JQ.png?1772733451",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175576762/original/dDMRPczk6-bobA4injsnI6eDvMtRlVxM7Q.png?1772733477",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175576797/original/M1wEYaNdiTrdOq-F3MMBhoDWourrA9snbA.png?1772733497",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12084592363/original/If__vqhvaQ6DpVXGFdLo9_VRFAhhy002VA.png?1604607980",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12084592367/original/75U8Yzy9YMOMSDzfUW5_kE31iPPBQqA6Qw.png?1604607985",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175576828/original/7yrkh6y9sACMdTmWzYGp-vuUJFcve7YnjQ.png?1772733522",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175576838/original/0CLYQTGZIX30Hiw16Q6hgbBAZssrDca5ZA.png?1772733534",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175576861/original/VDo-zBDhtzHFEOZGO8sajenq-MTTlH4kRw.png?1772733584",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175576879/original/9h6NemO3ESnGVp8CFV5Izek38g2jb2pi9w.png?1772733615",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12106666799/original/cFwrbnjy_P85lBrMl1h1OQg6MCiVJnI_CA.png?1647987201",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12144792048/original/XqqjRKx2Aeza4bIVcebwy4M6vtJ27FmDQg.png?1718297136",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12144792049/original/29cjyWcYkiVOmP84GMORtNh653nCsYhfCA.png?1718297143",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12144792052/original/09i-h9VwYT67Meq-5Hx8mYauEI4uOyAFDQ.png?1718297149",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12144792835/original/g5baXhFOE2ZUQxkTg0dNHcIeyZwXhV0xPg.png?1718297800",
+      "alt": ""
+    }
+  ],
+  "content_hash": "856570fde905c52b9cd32f302db1ef8868fa27590b146b77f8411d97ce3e2467",
+  "fetched_at": "2026-10-19T01:39:43.384721+00:00"
+}

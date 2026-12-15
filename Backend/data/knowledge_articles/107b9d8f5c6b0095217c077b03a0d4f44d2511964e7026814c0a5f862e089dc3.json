@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000044048-05-04-18-software-updates",
+  "title": "05/04/18 - Software Updates",
+  "text": "05/04/18 - Software Updates\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000044048\nWe made updates to several Default Widgets this week. If you have customized any of these widgets and would like to update your customized widget, you can find the latest code in the corresponding Default Widget. Please remember that if you have a custom version of any of these widgets, our latest updates have not been pushed to your website.\nUpdates:\nWe made an update to the Coupons search results functionality to prevent expired coupon posts from displaying in some cases.\nWidget Involved:\nSearch - Post - Search Query\nWe released a security update to the File Manger and Sitemap Generator functionality in the Admin area, implementing more restrictive permissions to the related directories and files when they are edited.\nWe made an update to the Google Sitemap Generator Add-On to resolve an issue related to URLs containing special characters returning 404 errors.\nThe new Payfast payment gateway functionality was updated to fix an issue with subscriptions that were manually generated through the Admin area.\nWe made an update to the Member Profile Analytics Add-On in order to properly track clicks when a visitor clicks on the Map View Option on the Member Search Results pages.\nWidgets Involved:\nBootstrap Theme - Google Pins Locations\nBootstrap Theme - Search Results Map",
+  "images": [],
+  "content_hash": "063a57f4b8a416a8e39a5ab61cf2aec269c86ededa4f54006594a2db9d675d8f",
+  "fetched_at": "2026-10-19T01:27:37.923770+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000095514-member-login-session-active-minutes",
+  "title": "Member Login Session: Active Minutes",
+  "text": "Member Login Session: Active Minutes\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000095514\nA login session is the period of time between a user logging in and logging out of the website.\nSometimes the users end the session on their own by logging out manually but there is an advanced setting to enter the number of minutes (without commas) a session will stay active for a member when they are logged into the website.\nAfter this number of minutes, the member will be asked to log in again.\nMember Login Session: Active Minutes\nSystem Variable:\nmember_login_session_active_minutes\nThe default is\n7 Days\nwhich is 10080 minutes.\nDays\nMinutes\n7\n10080\n15\n21600\n30\n43200\nIf a number is not set or the setting is set to 0, it will default to 7 days.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12164647654/original/4yGY03P9x_JmXppxjpUZE7Y08PVus6CRlw.png?1753162172",
+      "alt": ""
+    }
+  ],
+  "content_hash": "9bf9a7e0de5f2b600ca9b2061221abffc3c3b898203585938bd41c909718e1a2",
+  "fetched_at": "2026-10-19T02:19:12.923590+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000674169-how-to-download-invoices",
+  "title": "How To Download Invoices",
+  "text": "How To Download Invoices\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000674169\nWe have an add-on called \"Downloadable PDF Invoices\" that allows all members to view or download their invoices from their accounts.\nTo check if this functionality was installed on the website, follow these steps:\n1. Go to admin and click on \"\nMy Members >> Search Members\n\"\n2. Click on \"\nActions\n\"\n3. Click on \"\nLogin as a member\n\"\n4. Go to the \"\nBilling Information\n\" section:\n5. Within the Billing Details tab, the credit card module will display the last 4 digits of the credit card on file or the \"\nAdd Credit Card\n\" button.\nWhen a member updates their credit card or billing information, the system will send a notification to the email addresses specified in this advanced setting: \"Send Email Notification When Member Updates Billing Details\".\nEnter a single email address or a comma-separated list of email addresses to send a copy of the email to multiple addresses.\n6.  Also, there is the \"\nBilling Address\n\" button. This address will be reflected on their invoices only; it won't modify the listing address.\n7. Below that section is the Subscription History, where the member can see the open and cancelled subscriptions (Orders).\n8. The \"Payments History\" section will show all the paid invoices. To view or download them, click on \"Actions\".\n9. They can View or Download the invoice.\nAdditional Information\nThe section's titles shown in the image above: Billing Information, Subscription History, and Payment History are Text Labels and this text can be edited.\nTo edit them, go to the admin and navigate to Settings >> Text Labels >> Type the name of the text label, for example: \"Subscription History\". Then type the new title and click on Save Changes:\nIf the site needs to have services tax (GST/VAT) or any percentage tax on the invoice, there's an add-on that will apply it to the invoice.\nHere is the documentation about it:\nTax & VAT Manager Add-On\nTo learn how to modify the invoice information, read this article:\nModifying Invoices",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105101332/original/mYuJoeqb6dm7zK8AWYiwA9A0Fo1GYlysDw.png?1644964270",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089795847/original/rFhltyW_AEwYfpr-eN8Vbr6J8Z1BuoNmpw.png?1615343742",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089795859/original/o6u88r5AplpW62I-rbYYAA_13tKiAd-S6Q.png?1615343785",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12096970715/original/mHlbkoswBenohi3KY0ezwOgUZUUk1FiqOw.png?1629214916",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089795872/original/2g37w1Xc-jkXV2hqQLk0MlGsbW9B7RlUUg.png?1615343818",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089795886/original/EuDoAFZkIyoDpncM9WKNi-54P6x_Gab3CA.png?1615343847",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089795917/original/i8X1ACtmP1QE_lCF6IcOtwzdKneTsO5etg.png?1615343974",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089796057/original/6QVnWGjByXYABmIs98kUEuVLQzlPTrn6bw.png?1615344328",
+      "alt": ""
+    }
+  ],
+  "content_hash": "6d288573a2d64da64556b904c9fdb4c0f630ed261b06b4513447d0db2b787fef",
+  "fetched_at": "2026-10-19T01:18:29.892310+00:00"
+}

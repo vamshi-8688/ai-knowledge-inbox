@@ -1,0 +1,53 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000078954-design-settings-homepage-search-box-design",
+  "title": "Design Settings » Homepage » Search Box Design",
+  "text": "Design Settings » Homepage » Search Box Design\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000078954\nSearch Box Design\nThese settings control the main search module, in the first fold, of the website's homepage. The search module selected here will determine what the visitor of the website is going to be able to search for, as soon as they visit the website.\nTo edit the Search Box Design navigate to:\nSettings\nDesign Settings\nHomepage Tab\nVisual Guide of the Search Box Design\n1. Search Box Background\nThis setting controls the background color for the search module.\n2. Background Visibility\nThis setting controls the transparency of the background color for the search module, 0 being invisible and 10 being fully visible.\n3. Search Box Font Color\nThis setting controls the color of the font in the search module.\n4. \"Search\" Button Background\nThis setting controls the color of the button in the search module.\n5. \"Search\" Button Font Color\nThis setting controls the color of the font in the button in the search module.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136504875/original/FxfX3k3JHinw2QUabPVp4ihinWDtRlex4w.png?1703885809",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136504969/original/Ru1LGS7S870IIT7GrZDvE7IRYzWg9KQE_g.png?1703885994",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136505013/original/eNbkTOG9XOlAmFNqeG0FH47AVtenPxkYRw.png?1703886044",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136505105/original/kcuy9tvMpAWbyACc4CEHPnhcX4UfcuBRZw.png?1703886158",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136505117/original/MjN6aTQudTw-XJlMLJjh_Utnc1Yg5iL98A.png?1703886188",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136505155/original/RDFLrzNAJAJm5gA4thMlbouvdEy2pgrlVQ.png?1703886294",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136505161/original/RvIBdyQEiYZHD3B36GsQI3uItcbuQjrdbw.png?1703886319",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136505184/original/-GeAORUKqucjtJn1QztRs0nFS-jWtfQmPw.png?1703886381",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136505407/original/rlGWmWJAo1Wrw6xuwYx0iLzN98cM9gwJBQ.png?1703886648",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136505321/original/6uR4rcABnr8ptp5m8M_rTCRcU5OBANhWig.png?1703886503",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12136505338/original/BUGKOShZ0OGGemEkWVvKGH8CKit4yzE-Vg.png?1703886530",
+      "alt": ""
+    }
+  ],
+  "content_hash": "b67c7791120d9bb62e17aafe4def5614a7ec6d40351286a02bb768defc9d8c07",
+  "fetched_at": "2026-10-19T01:42:41.886612+00:00"
+}

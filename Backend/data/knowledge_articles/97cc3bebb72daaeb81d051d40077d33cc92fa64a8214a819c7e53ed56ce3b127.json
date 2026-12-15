@@ -1,0 +1,45 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000095504-how-to-add-location-fields-to-post-types-like-blog-and-community-articles",
+  "title": "How to Add Location Fields to Post Types Like Blog and Community Articles",
+  "text": "How to Add Location Fields to Post Types Like Blog and Community Articles\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000095504\nIn this article, we will be going over the steps on how to add location and map fields to post types like blog and community articles.\nEditing the Form\nThe first step is to navigate to\nToolbox\n>>\nForm Manager\nand click\nCustomize\nor\nEdit\non the preferred feature form. In the example below, we used the Blog Article:\nNext, add 4 new form fields in the preferred place:\nThese 4 new fields should look like the following:\n1) Location Map widget\nType of Field:\nCustom HTML\nField Label:\n[widget=Bootstrap Theme  - Form - Member Google Location]\nDatabase Variable:\nnot important\n2) Latitude Field\nType of Field:\nHidden Field\nField Label:\nblank\nDatabase Variable:\nlat\n3) Longitude Field\nType of Field:\nHidden Field\nField Label:\nblank\nDatabase Variable:\nlon\n4) Address Field\nType of Field:\nTextarea - Paragraph\nField Label:\n%%%location_label%%%\nDatabase Variable:\npost_location\nAddtl. Field CSS Class:\nform-control\nSave changes and the location fields will start appearing when publishing/editing the post in the member dashboard area:\nFront End Display\nOnce the information is saved and the\nBootstrap Theme - Module - Post Location Map\nwidget is added to the sidebar, the map will display in the details page of the post:\nUsing the Members Location for Posts\nIf the post form\ndoes not include\nlocation fields (lat, lon, etc.), there is a system-level setting called\noverride_post_location\nthat can automatically use the\nmember’s geocoded location\nfor the post.\nImportant Notes About This Setting:\nThis is a\nSuper Admin-only setting\nand is\nnot accessible\nfrom the regular admin panel.\nIf\nenabled\n, and the post form\ndoes not contain lat/lon fields\n, the system will automatically assign the\nmember’s geocoded values\n(lat, lon, country, state) to the post.\nThis setting\ndoes not populate\nthe\npost_location\nstring used by the location map widget. Therefore, a map or location may not display on the post details page unless the proper fields are present in the form.\nIf the form\ndoes include\nlat/lon fields, this setting is\nignored\n.\nThis setting was originally created to ease the transition to location-based post search and is not currently being expanded.\nIf the admin of the website needs to test this setting or have it enabled or disabled, please contact the Brilliant Directories support team.\nSet to ON to save the lat and lon (geocode) of a member with their post if the post's form does not have lat and lon fields. Set to OFF to only save a lat and lon for a post if the fields exist in the post's form.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180231408/original/0SQ0HMU0DjoB78mw6mdihfLvC7ay8o06QQ.png?1781132103",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180233435/original/Jrr8wYqA_w5PS6sKwAhzS_c1BrOScvwQSw.png?1781135201",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180233465/original/E2LHujMLAKk9eURNKirX90oPSkGRloRF1Q.png?1781135292",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180233475/original/20brCUauIGDmPATsi-YheqNJcQzLOcMbTQ.png?1781135338",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180233510/original/_5zqvCBy2NwWKhpL7TcU3Jg8F16hzfAPlQ.png?1781135379",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180233650/original/uXQfvbF1DH2q2zfSQ8bxsZXaWF3_7344-g.png?1781135431",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12130406657/original/buS6JgUl7G0QjrrvyYYUW21v8qSIZJTkTg.png?1692990007",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12130406685/original/1SslsAmg9x0PUXy0gGHaFzzmyKC1pN0CkA.png?1692990065",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161691176/original/T4o8msAMERPiihWa5dsTpEbBtwmAD9LHfA.jpeg?1747866560",
+      "alt": ""
+    }
+  ],
+  "content_hash": "7ce6af0daf7a7cd6e4330082741b692607e03055553092bca5dda97fdc619ef4",
+  "fetched_at": "2026-10-19T02:19:11.865820+00:00"
+}

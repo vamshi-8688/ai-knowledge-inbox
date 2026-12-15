@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000681841-how-to-send-emails-through-a-gmail-account",
+  "title": "How To Send Emails Through A Gmail Account",
+  "text": "How To Send Emails Through A Gmail Account\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000681841\nIn order to setup Gmail to send email from these accounts, please follow these instructions:\nOn the Gmail account click the gear in the top right\n.\nSelect\nSee All\nSettings\n.\nClick the\nAccounts and Import\ntab.\nUnder Send mail as, click\nAdd another email address\n.\nIn the 'Email address' field, enter the name and alternate email addresses needed.\nEnter the SMTP server (e.g. smtp.domain.com), username on that domain, and the password for the account. The port setting or SSL setting might need to be updated (talk to the ISP if this information is needed).\nClick\nAdd account >>\nOpen your other account and either click the link in the message Gmail sent or enter the confirmation code in the Accounts and Import section of your Gmail settings.\nIf unable to view Gmail's verification email, try checking the Spam or Bulk Mail folders for a message from account-verification-noreply@google.com",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180160886/original/li3kowZJggsMAoaw-huBd76HzfDVqVezhw.png?1781042363",
+      "alt": ""
+    },
+    {
+      "url": "https://www.google.com/help/hc/images/mail/mail_gear.png",
+      "alt": ""
+    }
+  ],
+  "content_hash": "42faaca153e1a81a3606ea6e3ec1f3f5be9976720542df7aedf9c362de4dad54",
+  "fetched_at": "2026-10-19T01:18:42.998434+00:00"
+}

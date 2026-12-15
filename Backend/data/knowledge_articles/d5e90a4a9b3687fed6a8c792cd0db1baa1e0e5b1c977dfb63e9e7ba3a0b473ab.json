@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000040190-how-to-add-an-ads-txt-file",
+  "title": "How To Add An ads.txt File",
+  "text": "How To Add An ads.txt File\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000040190\nWhat is an ads.txt file?\nThe use of ads.txt files is an initiative from the Interactive Advertising Bureau Tech Lab (IAB) to improve transparency in advertising.  This initiative has been adopted by many of the large advertisement platforms, including Google Adsense.\nInstalling an ads.txt file is as simple as uploading a file named ads.txt to the root of the website containing information provided by the banner / advertisement platform of choice (EG: Google Adsense).\nFor more detailed information about the ads.txt specification, please see this page on the IAB website:\nhttps://iabtechlab.com/ads-txt/\nHow to add an ads.txt file\nNavigate to\nSettings\n»\nDesign Settings » Banner Ads »\nEnter\nAds.txt\ncontent\n:\nAdd the required ads.txt content for this field and please allow up to 24 hours for Google and other networks to reflect this change. Once the update has been propagated the content will now be accessible at\nhttp://www.YourDomain.com/ads.txt",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12097174858/original/vj3sVFTPu9slJ94U1-fWk3rXYT72XgYZog.png?1629661049",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12097174862/original/_Mq2GhYzjo5_Vejy7PDApVErq-8XYeV6kA.png?1629661057",
+      "alt": ""
+    }
+  ],
+  "content_hash": "3753b9c3fdfd0489e57376b2bec0747a088939a21d8738ee3bc8f7f921542990",
+  "fetched_at": "2026-10-19T01:26:37.813876+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000074407-choose-which-types-of-sub-sub-sub-categories-display-on-member-profiles",
+  "title": "Choose Which Types of Sub & Sub-Sub Categories Display on Member Profiles",
+  "text": "Choose Which Types of Sub & Sub-Sub Categories Display on Member Profiles\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000074407\nBy default sub and sub-sub categories will display on member's profiles, once these have been selected by the member in the Additional Details form:\nSelect Sub & Sub-sub Category Displa\ny\nIn order to display only the sub-sub categories navigate to Settings >> Advanced Settings:\nShow Only Sub-Sub Categories On Member Profiles\nSystem Variable:\nshow_subs_member_profile\nThe available options are\nSubs only\n,\nSub and sub-subs\nand\nsub-sub only\n:\nSub-subs Only\nIf the\nSub-subs only\noption has been selected, only\nSub-Sub categories\nwill show up in the\nSpecialties\ntab:\nSubs Only\nIf the\nSubs only\noption has been selected, only\nSub categories\nwill show up in the\nSpecialties\ntab:\nSub and Sub-subs\nIf the\nSub and sub-subs\noption have been selected, both Sub Categories and Sub-Sub Categories\nwill show up in the\nSpecialties\ntab:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105280618/original/lZEVhhuDmQWGvKXennXVXNAGlNGf8-o9-w.png?1645318575",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12164647394/original/mrZsclyOLPVOrzK9V199-bxBjm4ax4tc9Q.png?1753161214",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12164647397/original/z5-gDdNpn2k12n9OulAByEHGGW-cvVmehg.png?1753161232",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105280634/original/7xvHaXC0qb0JAKHQ0ESosvmlVxF0qBBw8g.png?1645318716",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12112329527/original/HTEozPfPjukFnxsiKwexgNyiAxpCamK28Q.png?1659023296",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12112329579/original/2L4WvxOwjBgzqWqdWBZklZKGcnpvo8pvAA.png?1659023361",
+      "alt": ""
+    }
+  ],
+  "content_hash": "fdacb7acb193288f19e59ef923d51f4c0846bd70d4243535b1f9f3bbe11b6b19",
+  "fetched_at": "2026-10-19T01:39:18.464997+00:00"
+}

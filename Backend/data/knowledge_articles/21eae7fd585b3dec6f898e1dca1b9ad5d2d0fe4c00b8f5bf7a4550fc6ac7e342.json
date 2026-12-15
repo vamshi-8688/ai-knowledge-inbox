@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000075702-express-member-registration",
+  "title": "Express Member Registration",
+  "text": "Express Member Registration\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000075702\nOverview\nMany websites have enabled features exclusively for their logged-in members. But what happens if a new user doesn’t have an account on the website?\nInstead of directing new users to the registration page, they can now instantly create a free account directly from the login pop-up. This eliminates hurdles by making it easier and faster for new users to join the community!\nThis is a Free Add-On and Enabled on All Websites\nEnabling the Add-On\nTo enable this the admin will need to go to\nSetting - General Settings\n. Scroll down until this option is visible to enable it or search for it:\nExpress Sign Up Membership Plan\nThe options given to the admin in the drop down will vary depending on how many FREE membership plans there are and which one the admin chooses for the members to express sign up to.\nImportant\nIn order for this add-on to be enable the directory must have an\nSSL certificate\ninstalled!\nStart with Express Registration Tab Selected\nThe \"\nStart with Express Registration Tab Selected\n\" setting will display the Signup form before the default Login form.\nOnce enabled, any unregistered users can sign up from the login form:\nRedirect Login Rules\nThe admin has access to an advanced setting to select where the redirect from the login pages go to.\nThe admin will need to enter a comma-separated list of pages (/login,/about,etc) where if a member logs in from those pages, they will always be redirected to the page defined in their membership level setting.\nOtherwise, after logging in from any other pages, the current page will refresh after logging in so that the member remains on the current page. TIP: Leave empty for all logins to always redirect to the membership level redirect page. Use \"/login\" to ALWAYS redirect a login from the /login page, but after logging in from another page, it will refresh that page.\nSocial Login Compatibility\nThe Express Member Registration Add-On is fully compatible with the\nFacebook Login Add-On\nand the\nGoogle Login Add-On.\nIf either of these add-ons is enabled, new members can also create an account by signing in with their Facebook or Google account directly from the Express Member Registration form, providing an even faster registration experience.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182542474/original/s-WTwIbr7hD_M_PxHmntoQsNNgJ3heUOjA.png?1784846952",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182542515/original/bJxHVPhjWX2y227blqbVn-D7VUhH3BtP9w.png?1784847020",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12182874485/original/wN41rriCO1H5l1oDekTQJGYc1z0Pe-SnSQ.png?1785425466",
+      "alt": ""
+    }
+  ],
+  "content_hash": "e242f003e8029e18584c627c9b83d19ac96f4e0c5324dd2c72aaf36f201f6af3",
+  "fetched_at": "2026-10-19T01:39:55.179949+00:00"
+}

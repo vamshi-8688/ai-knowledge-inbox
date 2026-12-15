@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000107802-how-to-get-member-subscriptions-through-the-api",
+  "title": "How to Get Member Subscriptions Through the API",
+  "text": "How to Get Member Subscriptions Through the API\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000107802\nIn this article, we will go over how to use the Subscriptions API to retrieve subscription information for a single member.\nHow to get member subscriptions\nThe Subscriptions API leverages a single parameter (User ID or Client ID) to retrieve  all the transactions data.\n/api/v2/user/subscriptions\nParameters\nOnly one parameter is required to run the API. It can be either the\nUser ID\nor the\nClient ID\n(the ID from the\ntblclients\ntable in the billing database).\nExample with Postman\nSending the user ID as the parameters:\nThe results will show all subscriptions from that particular member in a Json Array format:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175570914/original/BCGHdMTcS_KqjOJ5YfjTd7xirk2oRrsxlg.png?1772727706",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175571763/original/Vs_gwgWIB8iX_0j-XP_FhbqobYUA7bpM1g.png?1772728439",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175571834/original/PmyT5pZP1b87mHtdTjD1FDr3D8ZLk2zOEg.png?1772728556",
+      "alt": ""
+    }
+  ],
+  "content_hash": "4b73e9bc64196727ca552f0e5ad17d8fb4ce6c9ca9aadbfb6ce003cb27b4985c",
+  "fetched_at": "2026-10-19T02:24:43.579225+00:00"
+}

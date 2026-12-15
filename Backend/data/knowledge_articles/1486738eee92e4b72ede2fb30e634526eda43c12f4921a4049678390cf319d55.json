@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000071552-how-to-turn-posts-and-post-categories-search-results-pages-into-static-pages",
+  "title": "How to Turn Posts and Post Categories Search Results Pages into Static Pages",
+  "text": "How to Turn Posts and Post Categories Search Results Pages into Static Pages\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000071552\nThis functionality allows editing and adding custom elements on post search results pages (general and for specific post categories) by turning them into static pages. In order to achieve this follow these steps:\nAccess the Admin Dashboard and navigate to My Content >> Web Page Builder >> Click on\n\"New Web Page +\"\n:\nOnce the new page has been created, edit it accordingly. Please see the following points mentioned on the images shown below:\nSelect the Page Type as \"\nPost Search Results\n\"\nChoose the\nLinked Post Type\nAdd a Title\nAdd a Sub title\nTarget Category\nSelect the Target Category: Choose either\nMain Page\nwhich will display\nall the published posts from that post type\nor\npick one category\nto display the published posts listed under a specific category.\nImportant Note:\nWhen linking the page to the Post Type\nProperties\n, the only available option to choose from the Target Category is\nMain Page\n.\nLearn more:\nAdding Or Editing Categories To Post Types\n.\nPage Options\nAdjust the Page options to include sidebars, hide elements and apply specific rules to the page.\nMore information\nWebpage Builder: Page Details Tab & Page Options Tab\nAdditional Web Page Tabs\nThese additional tabs control the hero section, additional seo fields and the \"Advanced\" tab is for adding custom code to a web page.\nMore Information\nHow To Add A Hero Section To Static Pages\nEdit The SEO & Social Media Settings\nWeb Pages: Advanced Tab\nExample Page\nThis is an example of a Static Page created for \"\nJob Openings\n\" showing the results for\nSample Category 1\n:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181972374/original/EZ-LnsZ9kOzS37DWHx8xN5pyFJy2DnOi2A.png?1783980787",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181972549/original/UyoOJ3cm-epUYrTUAGXOnRwDb2-byFa18A.png?1783980942",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181972567/original/gBD7V77U6HIOG1CA71s3hrOoaL9A6Sm-Fw.png?1783980983",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181972570/original/-m59Spqj1RtaPN6pF5uQBF5RCMIovqiXIg.png?1783981006",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181972573/original/tUlKDEaD0-tTrTyKk527ar_htFDPeHqejw.png?1783981022",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12166425636/original/b9MRyoFa6-zSWI9QkjpBPLHfg_YrvrRmAQ.png?1756170839",
+      "alt": ""
+    }
+  ],
+  "content_hash": "979fcd1b9750945491bd2b12f15e7481b80d0395415d6829b3ea3e061d4d2db1",
+  "fetched_at": "2026-10-19T01:38:14.754527+00:00"
+}

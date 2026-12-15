@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000011547",
+  "title": "Member Categories | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nSection: My Members\nMember Categories\nMy Members » Member Categories » Front & Back End Overview\nBy default, all sites come with a categories page that can be accessed using the /categories  URL and through the Footer Menu link on the Homepage:         ...\nMy Members » Member Categories\nAn essential part of the directory's search experience is the ability to filter results by categories. Below, we will provide an overview of this modul...\nHow To Export Member Categories\nExisting member categories can be exported as a CSV file under My Members >> Member Categories >> Member Category Actions dropdown >> Expo...\nHow To Import Categories Via CSV File\nTo import a category structure via CSV file (useful for quickly importing large category structures), please follow the steps below for creating the file.  ...\nHow To Edit Specialties Tab Code on Member Profiles\nThe Specialties tab must be enabled for the specific Membership Plan to appear on live profiles. This setting is located under Finance » Membership Plans » ...\nHow To Add Categories Manually From The Admin\nIn this article, we will show how to add Top, Sub and Sub-Sub Level categories manually via the admin.     If the preference is to import categories via a C...\nHow To Select Categories as a Member\nIn this article, we will cover how to select categories as a member and how to enable sub category selection for the members inside the admin.     The form ...\nDisplaying Top-Level and Sub-Level Categories On The Homepage\nThis guide demonstrates the setup utilizing the Streaming Top Categories widget. For displaying lower-tier categories on the homepage, select the Streaming...\nWorkaround: Members Selecting Multiple Top Level Categories\nThe way that the software is designed, all members can only select one Top Level Category. There is a workaround however that will allow members to select M...\nHow To Place Top & Sub Categories on One Member Form\nThe default workflow members use to select their Top and Sub Categories is described here:      How To Select Categories As A Member     The default workflo...",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "1a62397f17d7eea4d649538cd5c1722eea6b00cd63c4b39b818637273a7a4c99",
+  "fetched_at": "2026-10-19T01:14:22.381705+00:00"
+}

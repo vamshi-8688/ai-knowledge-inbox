@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000078436-how-to-delete-a-widget",
+  "title": "How To Delete a Widget",
+  "text": "How To Delete a Widget\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000078436\nDeleting a custom widget permanently removes it from a website. This can't be undone, so be sure the widget can be removed completely before continuing.\nDisabling a custom widget may be a better option if the goal is to deactivate the widget while keeping it available for future use. To learn how, refer to\nHow To Disable a Widget\nKeep in mind that only custom or brand-new widgets can be deleted — this option does not apply to default widgets. If the deleted widget is a customized copy of a default widget, the default version automatically takes over on the live site again, bringing back default functionality.\nTo delete a widget, navigate to\nToolbox >> Widget Manager\nand click\nDelete\nin the\nActions\ndropdown:\nOnce clicked, a confirmation pop-up will appear:\nOnce confirmed, the widget is removed from the website\npermanently\n.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184958627/original/TK3KFqdddkhQ6dAr1SFcYMt70OnFZfaXsQ.png?1789005979",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184958635/original/_J4cv_Wi9DkmKzbFV0ngjZeA0yC7zPPoUQ.png?1789006004",
+      "alt": ""
+    }
+  ],
+  "content_hash": "4c8ed9b48540e8666afa5266c2b4d20ed4381ee57954934b1268ae359876f086",
+  "fetched_at": "2026-10-19T01:41:57.914355+00:00"
+}

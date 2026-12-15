@@ -1,0 +1,61 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000051614-how-to-embed-3rd-party-code-x-facebook-youtube-",
+  "title": "How to Embed 3rd Party Code (X , Facebook, Youtube)",
+  "text": "How to Embed 3rd Party Code (X , Facebook, Youtube)\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000051614\n3rd party Social Media Feeds from X (formerly Twitter) and Facebook can be embedded on the site:\nYoutube\nTo embed videos from YouTube, follow the guide:\nHow To Add Videos On Web Pages\n.\nFacebook\nAll Facebook Instructions can be found here:\nhttps://developers.facebook.com/docs/plugins/page-plugin/\nOn the Facebook Page above, enter the URL of the Facebook Page and click on \"Get Code\":\nCopy the code into a custom widget:\nCall the custom widget on the page where you would like it to display, following the guide:\nHow To Call A Widget On A Custom Page\nX (Formerly Twitter)\nAll the X embeds can be accessed through:\nTwitter Publish\nWhat Can I Embed From X?\nX offers a lot of new tools that can be embedded on the website. View these options by simply using the dropdown:\nPlease note:\nThe\nMember Twitter Feed\nembed is no longer supported on the platform. This is due to recent changes made by X, which have affected the ability to display individual user timelines through third-party tools. Use the tools available at\nTwitter Publish\nto explore other embed options that continue to be supported.\nThe Process\nAfter deciding what kind of feature will be embedded, simply paste its URL to the text box.\nChoose the preferred display option, and the embed code will be generated on the fly!\nThe only thing left here is to copy the embed code for future usage:\nWhere Can I Embed This?\nNow we copied our embed code, let's create a new widget with it so we can call this on the preferred pages.\nCreating The Widget\nIn the admin, navigate to\nToolbox\n»\nWidget Manager\n» Click on the \"\nNew Widget\n\" button:\nName\nthe widget, paste the copied code in the\nHTML\ntab and copy the\nSHORT CODE\nof the widget for future usage and click \"\nSave Changes\n\".\nCreating The Web Page\nNavigate to\nContent\n»\nEdit Web Pages\n»\nClick on \"\nNew Web Page\n\" button OR click \"\nEdit\n\" on the preferred existing page:\nPaste the shortcode of the widget in the highlighted area below and click the \"\nSave Web Page\n\" button, and the new web page will be created on the fly!\n>>\nHow To Call A Widget On A Custom Page\nLooking good!\nNOTE: We updated the X Activity Feed widgets to display the content from this 3rd party site after the rest of the page loads to improve page load times and page speed scores.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127472095/original/SQkJt6WICBxPnKhPKHCjzYDED6gILhWkBw.jpeg?1687800295",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127472169/original/v_iS0kM8yOR_vL1XMm2XAn2YwMNetUQjIg.jpeg?1687800374",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127472563/original/AZdxPG-SKHYH7b613n9D3YpPMXafcFmRqQ.jpeg?1687800849",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127472760/original/nnRBzff7AxHLUFgncuwnlawCgtAjgHeiNA.png?1687801095",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12127472747/original/bmBY5KsDgJLPXVOYorFGRQ7asXtVQhiZXg.png?1687801071",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12116087958/original/FD8TDZjkq6X3AwclLpnjV63Y8cDjEYgQxw.png?1666107790",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12043531283/original/SJo_tmTyGzl7WmwXyhXS1Zp8SF0d1yKR8Q.gif?1542723029",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12043531453/original/W-TVaViUDtfVEVT3Twxvu8S4dj10z7OiSg.gif?1542723212",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12043531622/original/8UbrakibxPWnkTwKQf7jd59iiZ70vAODeg.gif?1542723315",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12073538437/original/3PCUUZYX15g31et6_q4ZEk8F9JIYhiaBXQ.png?1580941632",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12116255731/original/BcYZbnJp1g2xd0cVrTt1d2zFzqiRpincvw.png?1666385702",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12116255845/original/TfYUxoQRWDUluVG6Ojm9fOXKvIY-Bdq7kQ.png?1666385914",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12116692352/original/YMI3-kpT-pqaTtJ9LfQS6vvrdkSOw_C7NA.png?1667338975",
+      "alt": ""
+    }
+  ],
+  "content_hash": "055331a853b08c3107be12293a9d06a70d19f15c0faa2df217b8c92aa61ee075",
+  "fetched_at": "2026-10-19T01:31:29.068170+00:00"
+}

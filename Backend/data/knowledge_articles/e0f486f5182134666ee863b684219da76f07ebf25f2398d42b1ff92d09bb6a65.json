@@ -1,0 +1,61 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000079810-how-to-edit-specialties-tab-code-on-member-profiles",
+  "title": "How To Edit Specialties Tab Code on Member Profiles",
+  "text": "How To Edit Specialties Tab Code on Member Profiles\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000079810\nThe Specialties tab must be enabled for the specific Membership Plan to appear on live profiles.\nThis setting is located under\nFinance » Membership Plans » Edit » Profile Page » Show \"Specialties\" Tab\n.\nSome aspects of this section can be edited by navigating to\nMy Members\n>>\nMember Categories\n>>\nEdit Specialities Tab Code\nunder the\nMember Category Actions\ndropdown:\nClicking on this will display a pop-up where\nPost Type Name\ncan be edited:\nThe value entered into the\nPost Type Name\nfield automatically applies a plural format on the profile page.\nTo use a specific custom title or control the exact phrasing without automatic pluralization, utilize the\nProfile Page Tab Title\nfield instead.\nProfile Page Tab Order\noption controls the display order of tabs in search results and other section where multiple data categories are displayed.\nSite owner can decide on how many categories will be displayed by changing the value in\nNumber of Posts Displayed in Tab\nsetting:\nWhen clicked on\nClick to View/Edit Code\nbutton:\nThe system will display the default version of the code down below where it can be customized if needed.\nWe would not recommend making any changes in the sections shown above to avoid any technical issues.\nIf changes are made to the sections above, it is possible to restore the code to its default version anytime by selecting\nMember Specialities\noption and clicking on\nRestore\nbutton after:\nThis will display a pop-up for further confirmation:\nAfter the confirmation, make sure to click on\nSave Changes\n:\nIMPORTANT NOTE\n: Restoring the Default Code will replace all of the code above with the most recent default code, and any customizations to the code will be lost. Once this change has been saved, it cannot be reverted.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180115359/original/pIUSklp7BRmqe3DzBllPJe9BSyoqPJtR0g.png?1781005584",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093193014/original/3lKbCuI3p4OmY9CM5pU9vaz3cNn_EkwQwA.png?1622054077",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12171252796/original/JrC-0hGhegf5VY45jw8Dptt1pETFa2sggw.png?1764552534",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094430744/original/DVnwDxOd3VILzFj_5qdR-RZ74nABlhyi2w.png?1624363120",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093193438/original/aSk0HgR6uK2Tl_TvHrdKdJRdzil6BxbJQw.png?1622054752",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094430773/original/rWYxygp74hX2sEcd9aysnyRrSMYIyPZAGw.png?1624363141",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094430785/original/z4t3Qe2WyctUpmfNd2XkPUTLHB7Sk2zhlg.png?1624363153",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094430793/original/JW7HHp4EvpXI81JWurlA1e8CS-HgOBe-xw.png?1624363164",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094430815/original/Y61Uj4CfzOlqyYjrQMAHUruSFJJMlTEuaw.png?1624363191",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094776819/original/6TBrrfVFTs8QaQ8q7FJgzOuq5ww9v5hYPA.png?1624972636",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094789559/original/4zlwNW0s7MImniGyJGX0ZTkeeWK9BsjiVg.png?1624984933",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093193818/original/-jDLfHgh5OI3NQmNkwb1tP9g9K0GE2LqWA.png?1622055408",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12094789596/original/4BuCq_KrLSi9Kz1sqztSZJw--qlofLWeqg.png?1624985034",
+      "alt": ""
+    }
+  ],
+  "content_hash": "1dba5e7e72ad39dd4ff02a23ce92b06dbb340f455f4f94bde948ea5279105ab9",
+  "fetched_at": "2026-10-19T01:43:17.228820+00:00"
+}

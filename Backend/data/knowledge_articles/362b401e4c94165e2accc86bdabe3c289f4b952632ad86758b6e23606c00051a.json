@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000082920-how-to-access-mysql-database",
+  "title": "How to Access MySQL Database",
+  "text": "How to Access MySQL Database\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000082920\nHow to Access the MySQL Database\nThis article explains how to access the MySQL database through the\nDeveloper Hub\nand identifies the primary table used to store member information.\nImportant\nChanges made directly to the database are permanent in most cases. Before executing any SQL statement, create a complete database backup and verify that the query targets the intended records.\nAccess the Database\nNavigate to\nDeveloper Hub\n.\nSelect\nMySQL Database Manager\n.\nSelect the\nsite_directory\ndatabase from the left navigation panel.\nLocate the list of database tables and select the\nusers_data\ntable.\nThe\nusers_data\ntable stores the primary member records, including account information, profile details, and membership settings.\nOnce the\nusers_data\ntable is selected, the database is ready for browsing records or executing SQL queries using the available database management tools.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181048179/original/2UWWecm92b5w0Gal1U0EmIc07Q0xyEkesA.png?1782418975",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181048181/original/C3SDkatGeqA27lZVAXd6ZVjjWwEak-WPNA.png?1782418980",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181048187/original/OeXCMc5bJCsAbxczWcXUgW599wvccjF1iA.png?1782418987",
+      "alt": ""
+    }
+  ],
+  "content_hash": "7ee595128f1e19d36be565cb8a626302a86d2cee9b981ad85bb7db06fe5be217",
+  "fetched_at": "2026-10-19T01:44:29.867850+00:00"
+}

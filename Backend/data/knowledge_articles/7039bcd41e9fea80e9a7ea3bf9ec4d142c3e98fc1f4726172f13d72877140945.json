@@ -1,0 +1,25 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000101601-how-to-remove-the-post-publish-date",
+  "title": "How to Remove the Post Publish Date",
+  "text": "How to Remove the Post Publish Date\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000101601\nEvery post is published with the Post Date visible on the website:\nRemove Date Sitewide\nThe \"\nPosted\n\" date can be removed site wide by adding this Custom CSS code in Design Settings.\n.posted-by-snippet-date {\n  display: none;\n}\nAdd the code in the Design Settings:\nGo to\nSettings\n.\nClick on\nDesign Settings\n.\nHead to the\nCustom CSS / HEAD tab\n.\nAdd the code in the\nAdditional CSS\nspace.\nRemove Date Individual Post Types\nTo remove the date for a specific post type add it in the Post Settings.\nGo to:\nGo to\nMy Content.\nClick on\nEdit Post Settings.\nFind to the\nPost Type\n.\nHead to the\nDetail Page Design\ntab.\nAdd the code in the\nInsert Additional Code\nspace.\nWith this one, add the style tags as well:\n<style>\n    .posted-by-snippet-date {\n        display: none;\n    }\n</style>\nDate Removed\nOnce the code has been saved, the date is removed:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149897343/original/sV_zEeYZS3-Ak3fR7aBMc2TPWna9DeqkHw.png?1727139420",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149896508/original/QQw_1VySvsBXasAw7NgRAARm_Mq_tNcBVg.png?1727137106",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149883369/original/h81U3TQ2p64GpXOiImsL-yftYjda3uVGTA.png?1727120506",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12149897346/original/MqlSZ4dVFZNl9AnAQMkg-IOrVTd6eddEfA.png?1727139450",
+      "alt": ""
+    }
+  ],
+  "content_hash": "efb824037c168fffab92b65fab09ffb1ddd14bee0ae3240ab5cfba8b58947e7e",
+  "fetched_at": "2026-10-19T02:22:06.819276+00:00"
+}

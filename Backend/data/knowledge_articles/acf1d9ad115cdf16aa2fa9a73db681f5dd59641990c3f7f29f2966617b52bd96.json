@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000021788-displaying-top-level-and-sub-level-categories-on-the-homepage",
+  "title": "Displaying Top-Level and Sub-Level Categories On The Homepage",
+  "text": "Displaying Top-Level and Sub-Level Categories On The Homepage\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000021788\nThis guide demonstrates the setup utilizing the\nStreaming Top Categories\nwidget. For displaying lower-tier categories on the homepage, select the\nStreaming Sub Level Categories\nwidget instead. The configuration steps for both options remain identical.\nTo display Top-Level Categories on the homepage, navigate to\nSettings\n>>\nDesign Settings\n>>\nHomepage\ntab >> Select\nStreaming Top Categories\noption under\nSelect Content to Display\nsection:\nClicking on\nEdit Settings\nwill display a module where this widget can be edited further:\nThe next step would be adding related images to each categories.\nNavigation Path:\nMy Members » Member Categories\nImage Requirement:\nUpload a specific image to each category row.\nRecommended Image Dimensions:\n400px by 200px.\nInside the\nEdit Settings\nmodule for the streaming widget, the visibility of the categories is determined by the following rule:\nEnabled (\"Only Show Categories with Photos\"):\nThe homepage widget will automatically hide any category that lacks an uploaded image.\nDisabled (\"Only Show Categories with Photos\"):\nAll selected categories will display on the homepage, regardless of whether a placeholder image has been uploaded.\nAdditional Information:\nHomepage Section Order Streaming Widgets Gallery",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090675822/original/64oL48sAC_D4vEl_rP0L86a4gJafdjMFaw.png?1617115357",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090676021/original/3qYxyCt2H6vLajHsGy-xdI-WED2ojvdejw.png?1617115505",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090676049/original/GijjW8-zh9vwrjC5BVC64rHMj0EEGiCiXw.png?1617115528",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093196356/original/Pa7Y3ieiYY_rl2UuZscYlQjOH-N6AqsuAg.png?1622058779",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090676373/original/Gp0F3K-s7pkusXnlEz_gt92nN8OtYKZVYA.png?1617115830",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090676436/original/2cIXQ2DCm6DCDu7UoDVEJ-EhUmK5q6yn6A.png?1617115898",
+      "alt": ""
+    }
+  ],
+  "content_hash": "39a81e576f9ff99a4a8827f57532bfddf50574da48d6e0cab170ab176704de64",
+  "fetched_at": "2026-10-19T01:22:43.401135+00:00"
+}

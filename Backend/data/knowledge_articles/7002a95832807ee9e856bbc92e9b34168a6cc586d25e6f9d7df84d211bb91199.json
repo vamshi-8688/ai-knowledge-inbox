@@ -1,0 +1,29 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000057688-google-maps-issues-billing-errors",
+  "title": "Google Maps Issues: Billing Errors",
+  "text": "Google Maps Issues: Billing Errors\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000057688\nBilling problem shown in the admin.\nWhen billing is not active on the Google Cloud project, the\nGoogle Maps API Status\ncard on the dashboard shows a red\nBilling problem on your Google project\nfor the affected key, and the red\nGoogle Maps Error\nbutton appears at the top of admin pages. Clicking either opens a details window with the billing fix steps. After billing is active, click\nTest key\nin that window to clear the alert. See\nGoogle Maps Issues: Index\nfor how the alert works.\nCHECK ERROR CODE:\nGoogle Maps Issues: Index\nIf Google Maps locations aren't loading on the homepage or search modules even though the Initial Set Up Steps have been completed, it's most likely because the site is missing the billing information.\nThis can be easily fixed by logging into the Google API Console:\n>>\nhttps://console.cloud.google.com/apis\nNext Steps:\n1. Once logged in, in the dashboard, click on the \"Navigation Menu\":\n2. From there select \"Billing\":\n3. Now either edit or add a payment method:\nIf there is a valid card on file, the account may need to be \"\nActivated\n\":\nOther important things to check:\nYou may have multiple projects in your Google Cloud account. Make sure that the billing is enabled for the project that has the Google Maps API key that was added on your site:\nhttps://cloud.google.com/billing/docs/how-to/modify-project\n.\nTo make sure that the billing is enabled on this project go to:\nhttps://console.cloud.google.com/billing\nOn the sidebar menu, scroll down and click on\nManage Account\n, here all the projects in this Google Cloud account appear, make sure all have the billing enabled by clicking on the 3 dots next to each project:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12073724718/original/sJZrPjNmIF-yYKnBWWJJWfo6UQkpUtqvPA.png?1581203345",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12073724732/original/fsHcpJ1ICsPcSt9gE3BkeoHHD3Rw58L6Tg.png?1581203406",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12073724735/original/OdpPWktBbaNG4eeXumzfbnqXVfyro5gCBg.png?1581203463",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12095180803/original/GdjMeCXZjBUM2Z0IXTcJlMeSL_SD7MUMvQ.png?1625689724",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12137377343/original/iM5EotfK4IWRWBrvTZIurfXXr5LuLBRbyw.png?1705538896",
+      "alt": ""
+    }
+  ],
+  "content_hash": "e31ad4ff3c84a00d3632f44e11be5dd9ece5a8f78bc8ec5d136aacb0cd773eca",
+  "fetched_at": "2026-10-19T01:33:33.394644+00:00"
+}

@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000097946-qr-code-for-member-s-dashboard",
+  "title": "QR Code for Member's Dashboard",
+  "text": "QR Code for Member's Dashboard\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000097946\nA QR code can be displayed in the Member Dashboard by enabling the appropriate setting in the Membership Plan.\nEnabling the QR Code Module\nLog in to the Admin Area.\nNavigate to\nFinance → Membership Plans\n.\nEdit the Membership Plan where the QR code should be displayed.\nOpen the\nMember's Dashboard\ntab.\nLocate the\nShow QR Code Module\nsetting. The keyword filter can be used to find it quickly.\nSet the option to\nYes\n.\nClick\nSave Changes\n.\nNote:\nThe QR code is only displayed for members whose profiles are searchable.\nFor additional information about the\nShow QR Code Module\nsetting, refer to:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000049066-finance-membership-plans-member-dashboard#section-3-dashboard-display-settings",
+  "images": [],
+  "content_hash": "fd8b2d5a140652afc1995b9f78dcee7008065b850c83ed4cae05f3ff5ab4e8ef",
+  "fetched_at": "2026-10-19T02:20:08.725245+00:00"
+}

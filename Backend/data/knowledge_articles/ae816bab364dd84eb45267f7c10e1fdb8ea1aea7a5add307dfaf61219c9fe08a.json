@@ -1,0 +1,41 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000681822-how-to-setup-sidebars-for-post-types",
+  "title": "How To Setup Sidebars For Post Types",
+  "text": "How To Setup Sidebars For Post Types\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000681822\nEssentially every Post Type has two main pages,\nthe search results\npage where all the results for that feature show up:\nAnd\nthe details page\nwhere the details of every single post from that feature show up.:\nAn example of a feature search result page can be seen on the link down below:\nThe Jobs Feature Search Result Page\nAn example of a feature detail page can be seen on the link down below:\nThe Job Feature Post Details Page\nOur software will allow users to add/remove/edit specific sidebars to each of these pages specified.\nHow to Add/Remove Widgets From the Sidebars\nBefore we can add or remove any widgets from these sidebars, first we have to identify which Sidebars that we will be making these edits on.\nHow to Identify Which Sidebar to Edit\nTo identify which Post Type using which sidebar on which page, navigate to\nContent >>\nEdit Post Settings\n>> Click \"\nEdit\n\" on preferred Post Type:\nIn its edit view,\nSearch Results Design\nand\nDetail Page Design\nare the tabs we will be using:\nWhen on the\nSearch Results Design\ntab, scroll down and identify the sidebar under\nSidebar To Use\nsection:\nWhen on the\nDetail Page Design\ntab, scroll down and identify the sidebar under\nSidebar To Use\nsection:\nAnother way to identify which sidebar is being used on what page is to utilize the\nAdmin Bar\ntool on the front end and click on the\nShow Widgets\nbutton:\nNot only will this display the names of the widgets being used on the page but it will also display the sidebars being used on the page:\nImportant Note\nPost Type sidebars come with a set of pre-defined filters and fields, which can’t be expanded through the standard settings. To add custom filter types to post type sidebars, this would require a customization.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090374446/original/-sTWuMBRL8wrPw69iDB16zdNWKxf6oNZqw.png?1616511960",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090374403/original/eiP10Lg-0HLpCSkbuAN2XvNNpCuB45bwAA.png?1616511914",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12088606483/original/NtadhPf56n1mWraCL5Z48lKjaW2vmnwzng.png?1612908023",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090374610/original/yh1IRucwijBAsXFwUFmjzLlFVImY6iT0_g.png?1616512142",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12052033724/original/p021T2DiZMtFPlLlS3mmRLjQf20wIzMcHA.png?1560351637",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12052033800/original/WC9Eevdpd_IX1xLHOXLvViESnuOISOR1rw.png?1560351698",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090374534/original/2HnqVXd3rudEN4Y-vYESpUqcGy2uQA3HvQ.png?1616512032",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12052035485/original/WA-Wf4hkJftPmmLIpXyhIE7JWd83i7_eFg.png?1560353334",
+      "alt": ""
+    }
+  ],
+  "content_hash": "80e7fb03a10bd90887566d321840c728442beae648057a29456298d4b4904f94",
+  "fetched_at": "2026-10-19T01:18:39.689710+00:00"
+}

@@ -1,0 +1,81 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000059410-how-to-embed-sharethis-share-buttons",
+  "title": "How to Embed sharethis Share Buttons",
+  "text": "How to Embed sharethis Share Buttons\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000059410\nThis article covers how to embed third-party ShareThis social media share buttons.\nHow to Receive the Code\nTo embed ShareThis share buttons on web pages, first navigate to\nhttps://sharethis.com/\n.\nThen click on\nStart with Share Buttons\n:\nChoose from the sharing button options and click on\nNext\n:\nImportant Note: Before clicking Next, customize the share buttons further by clicking \"Customize your share buttons\":\nDrag and order these buttons:\nAdd or remove buttons:\nIt is also possible to further customize the design and settings:\nAfter customizing the buttons, click\nNext\n. When asked to specify the platform, choose the\nHTML\noption and click\nNext\n:\nLog in or sign up to receive the code, then click\nGet The Code\n:\nThis displays the installation guide for HTML:\nHow to Embed the Code On Static Pages\nTo embed the code on static pages, copy the first code:\nPaste it into the website's\nAdditional HEAD Code\nsection, under\nSettings >> Design Settings >> Custom CSS/HEAD\n:\nThen copy the second code:\nNavigate to\nToolbox >> Widget Manager\nand click\nNew Widget\n:\nCreate the new widget with the second code:\nCopy the new widget's\nShortcode\n:\nWith the widget's shortcode, call these buttons on any page. Navigate to\nMy\nContent >> Web Page Builder\nthen click\nEdit\non an existing page or click\nNew Web Page\nto create a new one:\nAnd simply paste the code in the text editor section:\nThe buttons will appear on the front-end page immediately:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104315720/original/YisF5la20KzYXctoUcvIqOGWfK4_zQzHfg.png?1643412211",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104315719/original/TSPe1dAvT1ryVFo7HkOdXOUn0Psstn0aGA.png?1643412199",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104315731/original/-5ndkDbvW-cVfhjAPUt-I6z7mkHvqVdubg.png?1643412261",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104411099/original/8-NDI5f9eAXkLDZoiRpFolzg-7VU8aogKA.gif?1643674407",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104411171/original/K9uCaYH9BG5Kyb4H87zZiAV2IzT04egQeA.gif?1643674558",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104413006/original/3khSZ6NHv0S5VKPPJnoL7Lbtvxd5aoerdw.png?1643680073",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104412327/original/avEJHqWI6Ozhvcwl2Sqcz86Gw4pSOGDjFw.png?1643677974",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104413052/original/ezAuGbg8GXvdERtHM2R97GuLlS90V6v_bw.png?1643680265",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104412570/original/fv1X-Kw5bl0nt_vDfp-laRW0T7-yY_DEuQ.png?1643678461",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104411958/original/MqdUrRUsvIqoi7PKzy_WOkvmTPqLc5Du6g.png?1643676818",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104411930/original/c2FgmeiR0WhrTGd9tPFFxBzxR3g7yJcyTg.png?1643676790",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104411924/original/m7cpKCXi4I5a37DYmR7wajqeS15cOu3Ddw.png?1643676769",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104411283/original/EehGSibgb4KKLgPZJO--FLMyKWALVoYhxg.png?1643675132",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104411289/original/dd-fgOSLsNsbUUuDnOdzdkzydH7EdH0UOg.png?1643675144",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104411303/original/xMHGaTLkn26qtfkxmugDAN7oyzRd4lFJFg.png?1643675192",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104411595/original/ix50AcZ-ujwDPVj7vD9fOUZpy5dnPt901Q.png?1643676052",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12104411677/original/zw_FDVnX9h_qtsb-re-KU36ybatKxORwTQ.png?1643676239",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12079372572/original/OHZ5Wzvrma6lLvqLvTdatouMF3EYz4zRQw.png?1593528290",
+      "alt": ""
+    }
+  ],
+  "content_hash": "34bebc258e8a819e92af800b2db24763d574272bbadbd1200f58c220b4d7e759",
+  "fetched_at": "2026-10-19T01:34:22.014224+00:00"
+}

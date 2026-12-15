@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000005716",
+  "title": "Domain Manager | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nSection: Settings\nDomain Manager\nSettings » Domain Manager\nThe Domain Manager brings together the website address, domain connection, SSL certificate, email authentication, DNS records, and hosting information. Open...\nHow to Connect a Domain to a Brilliant Directories Website\nConnect a custom domain, a subdomain, or a free directoryup.com address from Settings > Domain Manager. The connection flow checks the proposed address a...\nSettings » Domain Manager » SSL\nThe SSL tab in Settings > Domain Manager checks the website's security certificate and HTTPS connection. It also provides the available installation,...\nSettings » Domain Manager » Emails and Sender Authentication\nThe Emails tab in Settings > Domain Manager checks the website's outgoing email identity and sender authentication. These checks help receiving mail ...\nSettings » Domain Manager » Usage and Storage Cleanup\nThe Usage tab in Settings > Domain Manager shows how much of the website's plan is in use and provides a storage breakdown and cleanup tools.  Before...\nChecklist when Changing the Domain of a Live Website\nChanging an existing website's domain affects its address, email identity, and services that authorize a specific domain. Use this checklist before and ...\nMoving Your Website to a New Server (Site Transfer Wizard)\nFrom time to time Brilliant Directories moves websites to newer, faster servers. When your website is scheduled for a move, a guided transfer wizard appears...\nHow to Migrate a Domain Connection from A Record to CNAME\nA CNAME connection uses the site's unique directoryup.com target instead of tying a hostname to a server IP. This allows the connection to follow the we...\nSettings » Domain Manager » DNS Records\nThe DNS tab in Settings > Domain Manager shows the records used by the website domain. Depending on where DNS is hosted, this tab is either an editor for...\nSettings » Domain Manager » Cloudflare Connection and Settings\nThe Cloudflare tab connects a Cloudflare-managed domain to Domain Manager. A connected account can support website pointing, DNS record management, email-au...\n« Previous\n1\n2\nNext »",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "3c04545f61702b247cbb59adc2799c9cc7c8dfa6b2bc0c45bc2d4ea4048f7996",
+  "fetched_at": "2026-10-19T01:13:52.275015+00:00"
+}

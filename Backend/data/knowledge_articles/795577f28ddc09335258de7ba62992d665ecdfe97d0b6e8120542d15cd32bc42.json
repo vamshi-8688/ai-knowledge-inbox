@@ -1,0 +1,29 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000037629-how-to-make-a-landing-page-for-member-sign-ups",
+  "title": "How To Make A Landing Page For Member Sign-Ups",
+  "text": "How To Make A Landing Page For Member Sign-Ups\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000037629\nCreating a landing page has never been easier! Using the\nPre-Made Elements\non statics pages allows admins and designers to create multiple signup pages.\nPlease follow the instructions below to learn how to create a landing page for member sign-ups that looks like this:\n1. Open an existing static page or create a new one. For more information, see:\nHow to Create a New Static Page\n.\n2. Add a single row using the table option in the Froala Editor. Add background color and text as desired:\nFroala Editor\n.\n3. Drag and drop the pre-made element “Text With Image Left” into the static page, and add the text and image accordingly.\n4. Edit the button text and update the link to the desired destination page.\n5. Click on save changes:\nTake advantage of\nBD Butler\n, our built-in AI, to help you design this page.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12092699054/original/w5gAj2e-aDnSXUIA1dxyJncjZA9mNDjuqQ.png?1621186075",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181731152/original/2QEeNhCOMzgirvGHSpLg_C4h9emszVon7A.png?1783553189",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181731357/original/LcsiWZDJyNiMwgSAKzUP7tmY_8MIV8pAQg.png?1783553529",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181731378/original/kflkjaXAfh6ywhrYm16xtYIloID9ClF0Tg.png?1783553566",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181731380/original/y1hQBEdVsP81dL0LPVmgKrUjNxFHhhlb3w.png?1783553588",
+      "alt": ""
+    }
+  ],
+  "content_hash": "c7482432b498c570082a49a8772ff55e3313cccd924f34b14bb129e0b5e3599f",
+  "fetched_at": "2026-10-19T01:26:03.223135+00:00"
+}

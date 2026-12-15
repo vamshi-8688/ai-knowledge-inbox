@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000002791-how-to-add-a-sidebar-to-a-static-page",
+  "title": "How to Add a Sidebar to a Static Page",
+  "text": "How to Add a Sidebar to a Static Page\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000002791\nTo add a sidebar to a static page, navigate to\nMy Content » Web Page Builder\nand click \"\nEdit\n\" for an existing page, or click the\nNew Web Page\nbutton to create a new one.\nHow to Create a New Static Page\nThe sidebar options are under the\nDisplay Options\ntab:\nTwo settings on this tab control the sidebar:\n1. Show Sidebar\n- Select which sidebar this page will use:\n2. Sidebar Position\n- Determines which side of the page the sidebar appears on:\nThe Display Options tab also contains settings unrelated to sidebars, such as the breadcrumb trail and options to hide the header, footer, or banner ads.\nThis is how the page looks before adding the sidebar:\nThis is how the page looks after saving the new sidebar display settings:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180357262/original/sC8myGrVHsl9XyjF7LSF0ZaYGX8IHtg7lQ.png?1781309312",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180357302/original/I4j7yPnG7ANQUNtQ02VZ_1dqn-mGkHgJ4w.png?1781309368",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180357330/original/e8SIP58uAP8-iRIJsf9zeQB1tgtSRXkHSg.png?1781309438",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180357334/original/pzWEVgyGa7F53Ff5m3rUhzL2Lh4YFOCPLA.png?1781309496",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180357362/original/bTHljMCth8DEFRWwdHj--6elGjkciIXT_A.png?1781309600",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180357372/original/MxyO2I8MeBM1V7kscbQbUdW5cDb60CofBg.png?1781309707",
+      "alt": ""
+    }
+  ],
+  "content_hash": "2397ee1efef62a790d195da4d831d198400637da12f9b13ad8555981a2e91827",
+  "fetched_at": "2026-10-19T01:20:20.654354+00:00"
+}

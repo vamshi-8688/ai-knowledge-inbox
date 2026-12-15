@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000057694-05-17-19-software-updates",
+  "title": "05/17/19 - Software Updates",
+  "text": "05/17/19 - Software Updates\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000057694\nWe made updates to several Default Widgets this week. If you have customized any of these widgets and would like to update your customized widget, you can find the latest code in the corresponding Default Widget. Please remember that if you have a custom version of any of these widgets, our latest updates have not been pushed to your website.\nWe made an update so that an Admin will be redirected to the Member Categories page after importing Member Categories in the Admin.  Previously it was redirecting the user back to the Member Category Import Tool instead.\nWe implemented a speed enhancement by only calling of the Facebook SDK on the frontend of websites on pages where it is required.\nWidget Involved:\nBootstrap Theme Framework\nWe released the Sell Digital Downloads Add-On. Click\nhere\nfor more information.\nWidgets Involved:\nBootstrap Theme - Account - Member Dashboard\nBootstrap Theme - Account - Sidebar\nBootstrap Theme - Group Post Form Patch\nBootstrap Theme - Success Page - Lead Purchase\nWe updated the aesthetics of the Member Reviews, Send Newsletter, Manage Leads, Email Templates Preview, Import Member Categories, and View Contacts pages in the Admin.",
+  "images": [],
+  "content_hash": "cb58a068f7f6af4ef20160c6b018a3f1445f53c0519c9737f83d914530ec17fd",
+  "fetched_at": "2026-10-19T01:33:35.824029+00:00"
+}

@@ -1,0 +1,37 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000078437-bulk-actions-for-widgets",
+  "title": "Bulk Actions for Widgets",
+  "text": "Bulk Actions for Widgets\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000078437\nA set of bulk actions is available for custom or brand-new widgets under\nToolbox >> Widget Manager\n. These actions are not available for default widgets.\nThe available bulk actions are\nDelete\n,\nEnable\n, and\nDisable\n:\nNOTE:\nBulk\nDelete\npermanently removes the selected widgets and cannot be undone. If the goal is to deactivate widgets while keeping them available for future use, use\nDisable\ninstead — see\nHow To Disable a Widget\n.\nTo perform a bulk action on widgets:\n1.\nSelect all widgets using the select-all checkbox shown below:\nOr select the widgets individually:\n2.\nSelect one of the available bulk actions and click\nApply\n:\n3.\nOnce clicked, a confirmation pop-up will appear:\n4.\nOnce confirmed, the selected bulk action is applied to the selected widgets:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180346810/original/aVi4EoKGQ-5-fIjmNsGntlgoNhH0NyHm2A.png?1781292197",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180346734/original/w8StXTxDYFUHKz3yrhMXBr8bLYncsRnb2Q.png?1781292165",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180346895/original/XzAZJhEIsYqc6Ak-lbClpecCd9xGAkCS5w.png?1781292238",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180346944/original/qnKfYo5FKO70iI7GbiIJQBEXt8cXQXeMuw.png?1781292270",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180347007/original/UdtJLg4CevUEe1EKIu02ARbHV5lWGJJ5QA.png?1781292311",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180347043/original/gtf8zjKPYtAc4e1jiXeSQYxQh1dnjeOKvQ.png?1781292331",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180347105/original/q76EzhJ4zh9fM68dHpWUV48uRG8W6QPZ4w.png?1781292364",
+      "alt": ""
+    }
+  ],
+  "content_hash": "d7c970b4399f921c066bdc8552df1c7e784799f079ef99ec5c422cf13ae03964",
+  "fetched_at": "2026-10-19T01:42:00.195232+00:00"
+}

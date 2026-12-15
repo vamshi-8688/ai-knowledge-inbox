@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000097494-how-to-replace-blue-twitter-bird-icon-logo-with-x-icon",
+  "title": "How to Replace Blue Twitter Bird Icon/Logo with X Icon",
+  "text": "How to Replace Blue Twitter Bird Icon/Logo with X Icon\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000097494\nFollow these steps to replace the Twitter bird icon with the X icon for the website social media links as well as for the members overview tab.\n1. Copy the following snippet of code:\n<script>\n  $(document).ready(function() {\n    // Select and update <a> tags with specific <i> class\n    $(\"a:has(> i.fa.fa-twitter)\").html('<img loading=\"lazy\" class=\"talign img-circle\" width=\"75\" height=\"75\" alt=\"TwitterX\" src=\"/images/twitterX.png\">')\n      .addClass('image-icon')\n      .css('background', '#000');\n  });\n</script>\n2. Go to Settings - Design settings - Custom CSS/HEAD tab and paste the code in the Additional Footer Code section:\nThe icon will then be reflected on the website:\nAs well as in member profiles:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12135534501/original/TeNUX39vG2jTi6ZabCOF4gvyR7-EHrI5XQ.png?1701953014",
+      "alt": "image"
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12135534528/original/aw22YurYIoYFHx3oChstK0m-dCZrmcRjNw.png?1701953047",
+      "alt": "image"
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12135534542/original/qhfevXFot-uKonNZ1WWOjIxK2l2-d4_M1A.png?1701953087",
+      "alt": "image"
+    }
+  ],
+  "content_hash": "6e5968cf844476a452e5520bb12e556b30b2d0de360632eaa3d9cc4443cc222e",
+  "fetched_at": "2026-10-19T02:19:51.046113+00:00"
+}

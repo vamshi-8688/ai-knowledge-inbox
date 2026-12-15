@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000087005-troubleshooting-listing-is-not-public-or-active",
+  "title": "Troubleshooting: Listing is not Public or Active",
+  "text": "Troubleshooting: Listing is not Public or Active\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000087005\nIn this article, we will be going over the message that displays on member profiles in specific scenarios with the default wording \"\nSorry, this Listing is not Public or Active\n\" and how to troubleshoot it:\nIf the message above displays on the member profile, this may be due to a couple of reasons:\n1) Member Is Not In Active Status\nThe first thing to check when this message is seen would be the member's status. Under\nMy Members\n>>\nSearch Members\n, the status of the member can be seen on its dedicated column:\nMember's status can be changed directly under\nActions\n>>\nQuick Edit\n:\nTo active status:\n2) The Member Is In a Non-Searchable Membership Plan\nIt is important to check the\nFinance » Membership Plans - Search Visibility\nsettings to see if the member is in a membership plan that is searchable:\nThere may be two different scenarios related to the settings above:\n- Like in the screenshot above, if the\nAre These Members Searchable on the Website?\nsetting is set to \"\nNo\n\", the member's profiles will not be visible and the error message will display.\n- If the\nAre These Members Searchable on the Website?\nsetting is set to \"\nYes\n\" but the\nCan Unregistered Visitors View These Members in Search Results?\nsetting set to \"\nNo\n\", the member profile will not be visible to the public but will be visible to other members. In this scenario, it is best to log in as a member that is allowed to see these membership plan members (more information about this can be found in the next step).\n3) Admin Is Logged In As A Member That Is Not Allowed To Search For This Member\nLet's assume the following scenario:\nThe admin of the site is logged in as a member that is in the\nFeatured\nmembership plan and trying to view the profile of a member that is in the\nPremium\nplan. In this scenario, it is best to check the\nFinance » Membership Plans - Search Visibility\nsettings of the membership plan named\nFeatured\n.\nTo make sure if the\nPremium\nplan is checked under\nHidden Member Profile Settings\n:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107842770/original/1FHVFFJ-JIGEJve1fUOwB3F2by4TYKTtTA.png?1650384682",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107842945/original/u9o2xk1ZNYL4MuhNwJmZQfRe98dR1SstaA.png?1650384928",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107843007/original/8ReBK7lPbq5nPAQD3PjdSLTt5K2UQwOAdA.png?1650384976",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107843040/original/lWqKavaEQoGgWxf56JA2_G1jpzYj779Ufw.png?1650385013",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107843361/original/6SLjjOdQ0SD9YjVpsysLchtm3XHL4bfUbQ.png?1650385327",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12107844404/original/KH3sU9xdA3J7I2Tdvdj83n17CwIEs_5Evw.png?1650386445",
+      "alt": ""
+    }
+  ],
+  "content_hash": "9c53698707d1947061b14ea4a328dd9e24741f8649656a12bff4623ab4a2d871",
+  "fetched_at": "2026-10-19T01:46:12.887319+00:00"
+}

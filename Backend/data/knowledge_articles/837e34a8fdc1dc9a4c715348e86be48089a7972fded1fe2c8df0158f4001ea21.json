@@ -1,0 +1,37 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000045583-adblock-detector",
+  "title": "AdBlock Detector",
+  "text": "AdBlock Detector\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000045583\nOverview\nDetect, notify and optionally lock out website visitors who are using ad blocking software.\nMany directory website owners heavily rely on generating revenue from ads. But with over 500 million devices using ad blocking tools, this prevents directories from generating ad revenue.\nAnd until now, there was nothing a directory website could do about this. The AdBlock Detector add-on will detect, notify and optionally lock out visitors who are using ad blocking software against your directory or membership software website.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nAdBlock Detector Add-On\nEnabling the Add-On\nGo to\nSettings\n>\nDesign Settings\n>\nBanner Ads.\nScroll down until the option\nAdBlocker Message\nappears:\nAdBlock Detector Settings\nExpand to see more options.\nTitle\nMessage\nNotification Mode\nIf\nNotification Mode\nis enabled, it will only show the notification and not prevent the users from browsing the website.\nBlock Content Mode\nIf\nBlock Content Mode\nis enabled, the members will not be able to browse the website unless they whitelist the site with the ad block tool.\nAdBlock Message Example",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174859700/original/brUpXAuyQdDfRFJ_2RvNMf-BsBOTYRo0LQ.png?1771429009",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174859814/original/OqsdWnBKZlDa9dY-L9P76L5KtuiVI4Iqsw.png?1771429059",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174859954/original/xBErCm4pugaKD-2k6jQskAUgmS8ZE6Z4Cw.png?1771429166",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174860022/original/qOLuLCzjgvffLXmG38QJKC2plnKXdhW2Vw.png?1771429177",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089348097/original/pf0S-Ao29DlC4OrxXJOL4kXgERG7cZGELA.png?1614383759",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089348134/original/2LhR2EsOD2wt13ItIDKDZ1u4_O9bhE_TBg.png?1614383854",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089348162/original/jQ6xH5HffwYLCXPYtdgfYeHdGXFVLNQjYw.png?1614383940",
+      "alt": ""
+    }
+  ],
+  "content_hash": "c856299aaaea673377051241cb8b93a36024baa8b9fcbd4b453952e7a3746803",
+  "fetched_at": "2026-10-19T01:28:25.252867+00:00"
+}

@@ -1,0 +1,65 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000081342-admin-bar",
+  "title": "Admin Bar",
+  "text": "Admin Bar\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000081342\nThe Admin Bar is a tool that helps the website administrator to easily make updates on the front end of the site. It is also useful to pinpoint important elements like forms, widgets, SEO Templates and sidebars and text labels.\nTo locate the Admin Bar, login into the admin and click on the\n\"Visit Website\"\nbutton:\nThis will redirect the admin to the Homepage and the admin bar will show:\nClick on the dropdown button to make the bar wider:\nAvailable Tools\nThe available tools in the bar are described below:\n1. Website Dashboard\nBy clicking on this option, the admin will be redirected to the back-end dashboard:\n2. Go To Widget Manager\nThis option will open up the widget manager section.\nMore information is available in the following article:\nToolbox » Widget Manager Overview\n3. Edit Static P\nage / Add Custom Content\nThe third option in the Admin Bar changes based on the type of page currently active.\nStatic Pages - Edit Static Page\nOn a\nStatic Page\n, select “Edit Static Page” to modify the page that’s currently displayed.\nDynamic Pages - Add Custom Content\nWhen viewing a dynamic page like a member search results page or a post  search results page, the Admin Bar will display the option to add custom content to  to the search results page and an option to edit it. This option only appears for dynamic pages, such as search results.\nBy selecting the option to Add custom content the\nQuick Create Wizard - Create Web Page\nstarts.\nMore information is available in the following articles:\nAdding SEO & Content To A Specific Member Search Results Page - Turn Dynamic Pages Into Static Pages\nHow to Turn Posts and Post Categories Search Results Pages into Static Pages\n4.\nS\nhow Widgets\nClick on the magnifying glass icon to see all the widgets that are being used on the current page. This view will also include text labels, forms, menus and sidebars. Default widgets will be highlighted in red and Custom items will appear in blue. Click on awidget to open it on the Widget Manager.\nMore information is available in the following article:\nHow to Locate Widgets, Sidebars, Menus, and Forms Via Admin Bar\n5. Show Text Labels\nThis option will highlight the text labels and allow the admin to edit them.\nMore information is available in the following article:\nHow to Locate Text Labels on the Front End of a Website\n6. Design View\nThis tool allows to make edits on the go! With this new tool make design changes and see them right away!\nMore information is available in the following article:\nFront End Live Design Tool\n7. Edit Listing\nWhile looking a member profile, the admin can choose this option and it will be redirect to the member dashboard.\n8. Refresh Live Website\nUse this option to make sure that recent changes that have been made to widgets, forms, and other elements of the website through the Admin Area are reflected in the website's cache.\nMore information is available in the following article:\nRefresh Live Website: How To Refresh The Cache Of The Website\n9. Exit Admin View\nSelect this to close the admin bar.\n10. Edit Post\nWhen viewing a post details page, the admin bar displays an additional option to \"\nEdit Post\n\".\nThis button redirects the admin to the member’s profile, landing directly on the post form for quicker access.\nAdmin Role Permissions\nRole Permissions\nwill be reflected when using the Admin Bar. This applies for all Admin Bar options, the permission needs to be enabled in order to access/see the button.\nIn this example the\nWeb Page\n,\nSEO Template\n,\nText Labels\nand\nDesign Settings\noptions are missing.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180811792/original/-0BDyeVgcnr6DnlrI3_BX-4T7-vOuV4I4A.png?1782136501",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12096605738/original/Cb2Go7Wr8QhNOOVlTp0fgy3QDswjzSbXZA.png?1628519745",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12096605671/original/rlwPcqzFLG4G46dDg6xuneUi2N3heedOJg.gif?1628519671",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161349713/original/otwD2aV8VobnwSQZgP8SG1KjyhYgMFLEJg.png?1747277685",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180811816/original/M89_LRWXZx6sVT1wVwCdEcH4Lnb15Eb_kg.png?1782136551",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12166484162/original/HNRhkFd7wVfKJuLOrjoHvXBasaNUKDJHNQ.png?1756239228",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12152282550/original/HWufxnv0tlDVwpqp6RU24j5VqsXA_Xw5MQ.png?1731168865",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12170033088/original/MpyRspIWKmEiBoZXUq7OQhv4Bk285_KnnQ.png?1762283788",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12152282602/original/2OyJG7b9Ek5dzLc2Of2nQ8oqVDAvUxGa5Q.png?1731169052",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12096609064/original/dl4_f6IMJUJVpqXZhPQe0y8bxtaQs0wNgQ.png?1628522657",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105692046/original/2IWpPMSNEHgxb1rBoavQbbnSnlGcegeBTg.jpeg?1646105811",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12096609104/original/e0itTyvXNHNZU48BMUQIklf7nNNs9Vnx5A.gif?1628522708",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161350286/original/2j66EzI3-bTu9o-eGEcajJQAWPZ1LhqHyg.png?1747279672",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105692163/original/LOF9_oBGYcE7UN24BNcVJMNEcf3QPVKwog.png?1646106178",
+      "alt": ""
+    }
+  ],
+  "content_hash": "ed531b1135644bcd837518853c7780c9df7263322666aeba20f2831380af69f4",
+  "fetched_at": "2026-10-19T01:43:52.206780+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000005718",
+  "title": "Text Labels | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nSection: Settings\nText Labels\nSettings » Text Labels\nOverview     Customizing the text used throughout a site is useful, but it can become a long process when the same text must be changed repeatedly across ma...\nHow to Locate Text Labels on the Front End of a Website\nFirst, access the website from the admin backend in order to display the Admin Bar.     Once the Admin Bar is active, click on the \"Show Text Labels&qu...\nHow to Export/Import Text Labels via Database\nThis article covers how to import and export text labels from one site to another using the database. This can be a good workaround for site owners with mul...",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "81f2fe856a27fc89b09c73b458b722c78501393d9eb2bcb35b592a8796d17d8c",
+  "fetched_at": "2026-10-19T01:13:55.413348+00:00"
+}

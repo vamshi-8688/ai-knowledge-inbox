@@ -1,0 +1,61 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000052777-grid-view-search-results",
+  "title": "Grid View Search Results",
+  "text": "Grid View Search Results\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000052777\nOverview\nThe Grid View Search Results add-on will allow the admin to have search results on the front-end of the website be displayed in a mobile-responsive, mosaic grid view.\nBy default the website displays search results for members, posts and more in a list layout. With this add-on the admin can choose to display these search results as a grid instead of as a list.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nGrid View Search Results Add-On\nEnabling the Add-On\nGo to Settings - Design Settings.\nWithin the General tab, scroll down until the Search Results Pages option shows up.\nExpand the Search Results Pages and scroll down for 2 options.\nMember Search Layout & Post Search Layout\nThe search results display can be set sitewide for members and posts with these two options:\nMember Search Layout\nPost Search Layout\nIndividual Post Type Grid View\nThe admin will be able to fully control from each post type as well how they wish for the results to show, please follow these steps:\nGo to My Content - Edit Post Settings:\nSelect the feature you wish to change the results view to:\nGo to the Search Results tab:\nScroll down until you see the\nAdditional Settings\n:\nKeep scrolling down until you select a new option here:\nGrid View Layout\nThere are 2 options to select how the Grid View will display:\nMasonry View\nStructured View\nSidebar Grid View Layout\nSidebars will also affect the way the grid is laid out in the search results.\nSidebar on Page\nThis will display 3 in a row if a sidebar is present:\nNo Sidebar on Page\nIf no sidebar is present it will display 4 in a row:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090377492/original/DnSALMRWrM0TrbmRRkiAq8uVVmUPzJka9Q.png?1616514171",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090377543/original/prafrvfVSBaoSebkyPQBGR2dPH2JE1pvTw.png?1616514218",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090377625/original/gLZOSpl3xF5ENeDZ_96kBeZSwAVD3Zc35g.png?1616514286",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12092496498/original/2KC5rVzwyxCStjQqjT4DFzIgRFXsEslQmA.png?1620748659",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12092496592/original/1EqaHKhyk0UaD_ZFeYR27uZS71z_GiQO6w.png?1620748763",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12092496701/original/f21CLsnPJ79SKuDCA28FaXEok0AtqLCi4A.png?1620748840",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12092496768/original/0TwsKecgq3IyrsSHneFyhevZvfUf2PQ9iA.png?1620748894",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12092496793/original/jQODIbgm1AnttKHSsk6aB2TEagoWEh3LDg.png?1620748934",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090377675/original/KNgGt4NRM_xvpnpsPamD5KXCaLMHF96wUA.png?1616514322",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090678665/original/hvISxKFwEzAFhqDNz3_7Zfy0833XoXpNOA.png?1617117961",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090678199/original/ebsdzfbSMcCIEFoLVx59q_9uBzA77rWbrQ.png?1617117528",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090378081/original/v5eSDPvFq5oE95Lu4C1o4LpwOCXTcisRYg.png?1616514646",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090678021/original/2DG-S3GbxgzhM4RurPdWPJLeo_XqrxObdg.png?1617117348",
+      "alt": ""
+    }
+  ],
+  "content_hash": "ba03a39fa1f829f8554b49c297adc878668beafc6296f409dc54f222c24440b3",
+  "fetched_at": "2026-10-19T01:31:53.238075+00:00"
+}

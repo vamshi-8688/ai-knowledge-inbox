@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000005726",
+  "title": "cPanel Dashboard | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nSection: Developer Hub\ncPanel Dashboard\nHow To Enable Remote MySQL Access\nAdvanced users with experience in databases, programming, and security may want to enable remote MySQL access for reasons such as faster development, easi...\nHow To Send Emails Through A Gmail Account\nIn order to setup Gmail to send email from these accounts, please follow these instructions:               On the Gmail account click the gear in the top ri...\nDeveloper Hub » cPanel Dashboard » Zone Editor (A Records, CNAME, TXT and More)\nDeveloper Hub » cPanel Dashboard » Zone Editor  The cPanel Zone Editor manages DNS records for domains whose live DNS is hosted through the website's cP...\nVerification For A G Suite Account (Gmail) For Email\nG Suite is our recommended solution for 3rd party email platforms.      Note that Google changes their workflow and design often, so the steps below may no...\nHow To Connect A Subdomain\nHow to Connect a Subdomain  A subdomain is an address such as members.example.com. It can be used as the primary address of another Brilliant Directories we...\nBlock An IP Address From The Website\nTo block an IP from the website, follow these steps:      Access the cPanel dashboard by navigating to Developer Hub - cPanel Dashboard:  **Important Note...\nHow To Enable Hotlink Protection\nUnderstanding Hotlink Protection  Hotlinking occurs when another website displays files that are hosted on your website, such as images, by directly linking...\nInstall 3rd Party SSL\nInstalling a Third-Party SSL Certificate  A third-party SSL certificate can be installed through cPanel and then enabled in Brilliant Directories. The certi...\nQuarterly cPanel Updates\ncPanel Updates     cPanel updates include a variety of security, bug and feature updates to the server software and the cPanel interface. These updates gene...\nGenerating a CSR for an SSL certificate in cPanel\nGenerate a Certificate Signing Request (CSR)     A Certificate Signing Request (CSR) is required when purchasing an SSL certificate from a third-party provi...",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "ee15e7f32819386b7dc8bfe6c387668197557b0c89cf727f96a22a7f4d39f6c3",
+  "fetched_at": "2026-10-19T01:14:03.501677+00:00"
+}

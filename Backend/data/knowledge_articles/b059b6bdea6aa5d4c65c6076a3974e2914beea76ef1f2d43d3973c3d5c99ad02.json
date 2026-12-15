@@ -1,0 +1,53 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000045050-design-settings-sidebar-alignment-options",
+  "title": "Design Settings » Sidebar Alignment Options",
+  "text": "Design Settings » Sidebar Alignment Options\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000045050\nSidebar Alignment Options\nThis article reviews the settings available to edit the Sidebars across the website. A sidebar is referred to a widget-ready area to display information, custom created widgets can be placed on this area. It is a vertical column on the side of webpages inside the website.\nAdditional Information:\nToolbox » Sidebar Manager\nTo edit these settings navigate to:\nSettings\nDesign Settings\nAdditional Components\nSidebar Alignment Options\nVisual Guide of the Sidebar Alignment Options\nThese are the default Sidebars on the site:\nMember Search Results\nMember Profile Pages\nPost Search Results\nPost Detail Pages\nGlobal Website Search Add-on\nPersonal Post Feed Add-on\nCheckout Pages (Sign-Up Page Sidebar Position)\nThere are 5 available options within each drop down:\nLeft Slim\nLeft Wide\nRight Slim\nRight Wide\nDo Not Display\n1. Left Slim on the Member Search Results:\n2. Right Wide on the Member Profile Pages:\n3. Do Not Display on the Post Search Results:\n4. Left Wide on the Post Details Page:\n5. Global Website Search sidebar:\nUse the link to see examples of the\nGlobal Website Search Add-on\n6. Personal Post Feed Search sidebar:\nUse the link to see examples of the\nPersonal Post Feed Add-on\n7.  Do Not Display on the Checkout Pages :",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134788083/original/fJbdRwGT_BTk6Ku_ABjUUkUnSoOzvXYWoA.png?1700606747",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134788182/original/0yHYS_Pu4lvMxa8N8o5qB_wy3b5RTwe6UQ.png?1700606886",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134788185/original/NzLwQAs8N7iGUYm6rZSU7ADDW9e9OD3ejw.jpeg?1700606891",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134788215/original/XxmhQHRjj6RlcP6PTtIjvPQ0g6BeZZos5A.png?1700606939",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134788217/original/LvuctzSVUt1SnWIeDzia2rUbCDV9YJ1eVQ.jpeg?1700606944",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134788247/original/1-xOhYRS1l-0ErZAinhl3c5jmf9u59ZgKg.png?1700607022",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134788249/original/Vc1rSNHQ5zZiwW97VwQD40_p8fWmuUNbPw.jpeg?1700607027",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134788265/original/VHtgd33JImp5lhwezj0z9t5ZO2aoSz1Zzg.png?1700607059",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134788298/original/P9djSHJUUPtvV2hHXvz2JQQJEOxVl6qMPg.jpeg?1700607065",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134788459/original/_4wfcr8eeWy94mBehliQNU53U6lxgIwehg.png?1700607490",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134788451/original/XSMFdwigRcfrEFKfaUMRdy357mfqJj4RZA.png?1700607472",
+      "alt": ""
+    }
+  ],
+  "content_hash": "6eba67a458f917d91bb0848437972bc49f74865b714714995662c2d6bb4f7c75",
+  "fetched_at": "2026-10-19T01:28:07.928325+00:00"
+}

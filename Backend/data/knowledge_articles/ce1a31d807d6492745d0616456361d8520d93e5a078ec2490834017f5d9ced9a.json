@@ -1,0 +1,29 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682654-content-seo-templates",
+  "title": "Content » SEO Templates",
+  "text": "Content » SEO Templates\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000682654\nOverview\nSEO settings, variables, and related data can be managed across both dynamic and static features of the site. All SEO settings are optimized by default, but the system supports customization at multiple levels to adapt SEO behavior to specific needs.\nNot all SEO variables apply to every page, some are only available on specific page types (e.g., content pages, category pages, profile pages), since availability depends on the page type. Because of this, tracking which variables apply to which pages, membership features, content pages, or profiles can be complex. This article outlines the three levels at which SEO can be managed.\nThe Three Levels of SEO Management\nNOTE — Priority order:\nWhen settings overlap, more specific levels override more general ones.\nMember SEO\nsettings take priority over\nPage SEO\nsettings, and\nPage SEO\nsettings take priority over the\nSEO Template\n.\n1st Level: SEO Template\nThe broadest level. Changes made here affect the overall SEO template for all members, categories, pages, and other dynamic content system-wide.\nFurther detail is available in the \"\nHow To Edit The SEO Settings Of Dynamic (Search Results) Pages\n\" article.\n2nd Level: SEO Pages (Web Page SEO Settings)\nAffects the SEO of a specific static page and its contents.\nWeb Page SEO settings have higher priority than the SEO Template.\nFurther detail is available in the \"\nHow To Edit The SEO & Social Media Elements Of A Static Web Page\n\" article.\n3rd Level: SEO Members (Member SEO Settings)\nAffects only the specified member — for example, how a profile page displays, which SEO settings are enabled or disabled for that profile, and the member's custom URL.\nMember SEO settings have higher priority than both Page SEO and the SEO Template.\nTo access these settings:\nNavigate to\nMy Members\n>\nSearch Members\n.\nLocate the member.\nHover over\nActions\n, then click\nQuick Edit\n.\nFurther detail is available in the \"\nHow To Edit The SEO & Social Media Elements Of A Member's Profile Page\n\" article.\nTroubleshooting: Changes Not Taking Effect\nIf changes do not appear to work correctly after being made, clearing the site cache is recommended:\nHow To Refresh The Cache Of The Website\nSEO Variable Syntax\nCRITICAL:\nAll SEO variables must be wrapped in percent signs. A variable written as\n%variable_name%\nis read correctly by the system. The same text written as\nvariable_name\n, without the percent signs, is treated as plain text and will not function as a variable.\nPercent signs are reserved exclusively for SEO variables. Custom text that is not a variable should not be wrapped in percent signs.\nRelated Reading\nAdditional detail on available variables is covered in the \"\nUnderstanding SEO Variables\n\" article.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184632272/original/-x2Mdfp0o0FOCGb9R58YsIN_pm2IxRbjpg.jpeg?1788428140",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184632286/original/xctz7ZOQHv7Hyg9hBiXDzvFryH3v5xlDHQ.jpeg?1788428156",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184632340/original/pntY18JDYxwJ0himhtKKo-UcaL2VVItZNg.jpeg?1788428224",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184632352/original/8CcsNtGQNpemAdXuzJoB5zssXtWf5gflIA.jpeg?1788428235",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184632420/original/rvYveDs2o1X8zNSseJYbOxja_qDkJZcajA.jpeg?1788428288",
+      "alt": ""
+    }
+  ],
+  "content_hash": "5edb12d45751f21fa6c781b51d74e65ade64a2e17cad214647a2d0c36570cfb9",
+  "fetched_at": "2026-10-19T01:19:00.134241+00:00"
+}

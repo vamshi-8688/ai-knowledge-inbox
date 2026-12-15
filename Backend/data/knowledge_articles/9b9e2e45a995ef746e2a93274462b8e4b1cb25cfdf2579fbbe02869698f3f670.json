@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000050089-managed-ssl-https-security-certificate",
+  "title": "Managed SSL/HTTPS Security Certificate",
+  "text": "Managed SSL/HTTPS Security Certificate\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000050089\nManaged SSL/HTTPS Security Certificate\nSSL encrypts traffic between the website and its visitors and allows the public website and payment pages to use HTTPS on the connected domain.\nHow to Get Managed SSL\nManaged SSL is included with qualifying add-on packages and can also be purchased as the\nManaged SSL Security Add-On\n.\nConnect the Domain First\nThe live domain must point to the website before a certificate can be issued. See\nHow to Connect a Domain to a Brilliant Directories Website\n.\nInstallation and Status\nWhen managed SSL is already active, Domain Manager requests a new certificate as part of\nSwitch Over\n. Open\nSettings > Domain Manager > SSL\nto review its status and select\nCheck again\nafter DNS changes.\nIf managed SSL is purchased after the domain is connected, open the\nSSL\ntab and use the installation action shown there. Issuance can take time while the domain and DNS are verified.\nExample certificate status on a directoryup.com website. Custom-domain certificate details and available actions depend on the website configuration.\nCustom HTAccess rules:\nSSL activation can regenerate the HTAccess file. Back up any custom rules before installation and confirm them afterward.\nA manually installed third-party certificate follows a different renewal process. See\nInstall 3rd Party SSL\n.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12185668544/original/exn3eP_KrlYJ3lqhpEgS0XapNr_9Mho9EA.png?1790182300",
+      "alt": "SSL tab on a free directoryup.com address, with the Managed SSL card marked"
+    }
+  ],
+  "content_hash": "da5d6a9d67a56d629d08b9bd6a7176da65c14bd79118722c8adbd48983ff8a4f",
+  "fetched_at": "2026-10-19T01:30:52.407645+00:00"
+}

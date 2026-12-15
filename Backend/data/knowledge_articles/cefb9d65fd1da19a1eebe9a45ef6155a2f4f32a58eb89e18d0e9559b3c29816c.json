@@ -1,0 +1,21 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000020138-add-custom-tabs-to-member-profile-pages-using-html",
+  "title": "Add Custom Tabs to Member Profile Pages Using HTML",
+  "text": "Add Custom Tabs to Member Profile Pages Using HTML\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000020138\nImportant\nThis article is intended for developers.\nThis method only works when at least one default navigation tab is already displayed on the member profile page. If no default tabs are available, additional custom development is required to create custom tabs.\nTo add a custom tab, edit the following widget:\nBootstrap Theme - Member Profile - Member Tabs Lazyload\nStep 1: Add the Navigation Tab\nThe following example adds a new\nFacebook\ntab when the member has a Facebook URL.\nCopy\n<?php\nif\n(\n$user\n[\n'facebook'\n]\n!=\n\"\"\n) {\n?>\n<li>\n<a\ndata-toggle\n=\n\"tab\"\nrole\n=\n\"tab\"\nhref\n=\n\"#35\"\nrel\n=\n\"nofollow\"\naria-controls\n=\n\"t35\"\n>\nFacebook\n</a>\n</li>\n<?php\n}\n?>\nStep 2: Add the Tab Content\nNext, add the content that will be displayed when the custom tab is selected.\nCopy\n<div\nid\n=\n\"35\"\nclass\n=\n\"tab-pane\"\nrole\n=\n\"tabpanel\"\n>\n<div\nid\n=\n\"my_id\"\nstyle\n=\n\"\ndisplay:\ninline\n;padding:\n0\n;\n\"\n>\n<?php\necho\n$user\n[\n'facebook'\n];\n?>\n</div>\n</div>\nThe content inside the\n<div>\ncan be replaced with any custom HTML, PHP, widgets, or other supported content.\nThe value used in the\nhref\nattribute of the navigation tab (\n#35\n) must match the\nid\nattribute of the corresponding content container (\nid=\"35\"\n).\nSummary\nCreating a custom profile tab requires two components:\nA navigation tab added to the member profile tabs.\nA matching content container with the same ID.\nOnce both components use the same identifier, selecting the tab displays the associated content.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089141830/original/jSSY-4-XVA7J08qkGPnOZghVrD6IR8lhAQ.png?1614031933",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12129062442/original/xwAKAI5nRKiWmBZ1ASW-viqh_J5c2S9QFw.png?1690561449",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12129062444/original/6ylMCkK5FZTmZsSKtB2iIaZI_fk34q0vYg.png?1690561456",
+      "alt": ""
+    }
+  ],
+  "content_hash": "bf974948e02782814cb158bce82a57d1ea3a06632f0cac2cd20b79ff91919da5",
+  "fetched_at": "2026-10-19T01:22:31.164183+00:00"
+}

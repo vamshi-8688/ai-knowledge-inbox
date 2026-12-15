@@ -1,0 +1,101 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000046949-my-members-member-categories",
+  "title": "My Members » Member Categories",
+  "text": "My Members » Member Categories\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000046949\nAn essential part of the directory's search experience is the ability to filter results by categories. Below, we will provide an overview of this module.\nFor a full explanation of how categories behave on the front-end and back-end, see the\nMember Categories Overview\narticle.\nTo access member categories, navigate to\nMy Members\n>>\nMember Categories\n:\nThis section is divided into three tabs to display\nTop\n,\nSub\n, and\nSub-Sub Categories\non the site:\nEach of these tabs will have identical functionality, where categories can be searched by keyword or ID:\nAnd can be sorted by the following options:\nKeep in mind\nthat these sort order options will only apply to the Member Categories view in admin, it will not apply to how categories will display in the front-end.\nCategory Image\nIf needed, an image can be uploaded or removed to each category, which will be used on a streaming widget on the homepage. These images are exclusively for the homepage streaming widget and do not affect individual member profile styling.\nThese images are used\nwhen the categories are set to display\non the homepage:\nDisplaying Top-Level and Sub-Level Categories On The Homepage\nManually Add Categories\nOne of the options to add categories is to do it manually via the\nAdd Top Level Categories\nbutton:\nMore information about this process:\nHow To Add Categories Manually From The Admin\nMember Category Actions\nThis dropdown includes actions like importing, exporting, and editing the code used when displaying the categories on the profile pages.\nImport Categories\nAnother option to add member categories is via importing a CSV file:\nMore information about this process:\nHow To Import Categories Via CSV File\nExport Categories\nThe existing member categories can be exported via the Member Category Actions dropdown:\nMore information about this process:\nHow To Export Member Categories\nEdit Specialties Tab Code\nAnd the Specialities tab of member profiles can be edited via the Edit Specialities Tab Code:\nMore information about this process:\nHow To Edit Specialities Tab Code in Member Profiles\nCategory Name and URL\nEach of the category tabs will have the same display, with additional options to further edit them. The category name can be edited under the\nName\nsection:\nIts live URL can be edited under the\nLink URL\nsection:\nKeep in mind\nthat if there are two categories with the same name, the system will assign a unique URL to one of them as can be seen in the image below:\nTip:\nWhile the system automatically prevents URL conflicts, we recommend keeping your category names unique to ensure clean SEO patterns and a better search experience for your visitors.\nSort Order\nThe\nSort Order\noption will determine categories' position in the Homepage streaming widget:\nDisplaying Top-Level Categories On The Homepage\nThis category sort order can also be selected for category searches and drop-downs.\nSettings > General Settings > Search Settings >\nDefault Category Sort Order:\nLead Price by Category\nIf the\nLead Price By Category\nadd-on is active on-site, the price can be set under the\nLead Price\nsection:\nCategory Related Keywords\nIf the\nKeywords For Categories\nadd-on is active on-site, related keywords can be added under the\nRelated Keywords\nsection:\nTotal Members per Category\nUnder the\nActions\ncolumn, the total number of members in each category can be seen:\nIf clicked on this section, the system will display the members that are in that category under the Search Members section:\nCategory Live Page\nUnder the Actions dropdown, the live page of the selected categories search results can be found:\nDelete Category\nThe selected category can be deleted if needed. Clicking the Delete option will open a module showing an overview of the category, including any members assigned to it and any child categories it contains.\nBulk Delete Categories\nAll category tabs come with the option to delete categories in bulk. Select multiple categories manually or select all at once.\nNote: Selecting “All” does not select every category in the system, only the categories visible on the current page. For example, if a category list spans 3 pages, using “Select All” and then deleting will only affect the categories shown on the first page, not those on subsequent pages.\nParent Category\nUnder the Sub and Sub-Sub Level Categories tab, an additional search filter called\nParent Category\ncan be found:\nReassigning Structures\nCurrently, admins can’t reassign the category structure directly through the system settings. To make changes, the best approach is to create a CSV file with the new structure and upload it.\nMembers assigned to the old categories will be unassigned after the update and will need to be recategorized. Admins can bulk-assign members to a\nTop\n-\nLevel\nCategory, but not to subcategories.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12160405151/original/Dfgc1OxBNXQA1Ur1XEjKdRyiPaSyyMHztA.png?1745548624",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12160405162/original/YG3_MYBok8NQMvjzuowJuk7QVqNcAQC9tw.png?1745548667",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12160405176/original/2lKWnAWwU451zOfwzmuUGhQu6cJ97crjUw.png?1745548713",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12179811824/original/seIgdfZnG0okQDWioDtVTmPaYmGZ_bzbjg.png?1780482771",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12160405184/original/yBYbpn0sP8Yry7pVE2SOaP7pi7-3b6CnlQ.png?1745548813",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12160405197/original/qM4sYPSBb-GIlvsnld8uU3X0qQlU2mKb1g.png?1745548940",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093192676/original/DNsfjgwYQjHXntk7Q4YsAwqIa7wIrmY3PQ.png?1622053485",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093192728/original/BYrQiWlMQyb8oAaxnh2pzZAQivZ_m6Y72Q.png?1622053556",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093192770/original/p8r2xFnt0UTiZ51AlRWripTVbYM-5rGusA.png?1622053638",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093194242/original/aFATrQezxR0iksnEBK0dM8MdKx9BGQcj0A.png?1622055920",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093194257/original/XEZ9DQnn7pyy_DPm8_Tx6KD2gB8_Zqz6tQ.png?1622055931",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093194289/original/8L_dZ_icdmCa3Kh6GbIKV19gKAIUTzu9DA.png?1622055979",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093194302/original/INoDXeONGXJbsKnHB0ewNF959po7kW-Upg.png?1622056002",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12141890989/original/phJCMkL1bikYfrTc5UHuGkiBN9a7N_zvuA.png?1713371263",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093194309/original/D5tVc25PnBStMHPhiS138RJWjaD7ROfX4A.png?1622056016",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093194321/original/CuYq2S818wnGQ0uUoKAGsAxeiOOCOwDwjg.png?1622056029",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093194331/original/jV1HC2o8H8lxb6a1oHJdY7nwxBBOI6Lr3A.png?1622056041",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12160421185/original/v-eQ85on0lARgQynLNngLXoWGiWtjE13-w.png?1745583620",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093194363/original/ngxg-u6D0V9izX9HUVpTvAv-UD2mCePttg.png?1622056103",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161116672/original/3jYWiLocE9Bgp9SasRyhaYridI8ZpTbxOQ.png?1746834865",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090681993/original/LV-_MPsfrx6DLWK1RMeEcOYv98Ate2guYw.png?1617122440",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12161151107/original/m96vEC507JDdm1XldW_FWC-SBeBOITVD8A.png?1746989887",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090682118/original/6sAbVSaR53TW4z-zPJOqZY1rAnYBpeZhXA.png?1617122598",
+      "alt": ""
+    }
+  ],
+  "content_hash": "90d441ac0721d3a0e2e60cbb0e1bba9ac4eb7c9014c8b5db4284fb841318b12e",
+  "fetched_at": "2026-10-19T01:29:03.932681+00:00"
+}

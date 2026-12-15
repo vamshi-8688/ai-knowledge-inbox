@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000059945-type-of-links-that-are-supported-on-menu-builder",
+  "title": "Type Of Links That Are Supported on Menu Builder",
+  "text": "Type Of Links That Are Supported on Menu Builder\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000059945\nThis article outlines all supported link types accepted by the Menu Builder. Links are entered in the URL field when editing a menu item under\nToolbox >> Menu Manager\n:\nRelative links\n(e.g.,\n/join\n) — Recommended for pages on the same website. Because they don't include the domain, they keep working even if the site's domain changes.\nExternal links to secure pages\n(e.g.,\nhttps://example.com\n) — Full URLs pointing to other websites over HTTPS.\nExternal links to non-secure pages\n(e.g.,\nhttp://example.com\n) — Supported, but not recommended; modern browsers flag HTTP destinations as \"not secure.\"\nAnchor links\n(e.g.,\n#section2\n) — Jump to a specific section of a page. The target page must contain an element with a matching ID for the link to work.\nEmail links\n(e.g.,\nmailto:someone@example.com\n) — Open the visitor's default email application with the address pre-filled.\nMobile call links\n(e.g.,\ntel:+4733378901\n) — Open the phone dialer on mobile devices.\nFor more information about different link types, refer to the following article:\nhttps://www.w3schools.com/tags/tag_a.asp",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180239128/original/5JqZpgmGV0rITYvuytUZZ6wpIzLSYiYo_w.png?1781151096",
+      "alt": ""
+    }
+  ],
+  "content_hash": "2d52fe43bc845378cf6506dc5561a0193bc214e8950dcab37b158754ea063077",
+  "fetched_at": "2026-10-19T01:34:32.885082+00:00"
+}

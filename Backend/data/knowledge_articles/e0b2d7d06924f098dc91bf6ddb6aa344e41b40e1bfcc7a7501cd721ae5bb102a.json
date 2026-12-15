@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000049983-media-manager-lazy-load",
+  "title": "Media Manager Lazy Load",
+  "text": "Media Manager Lazy Load\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000049983\nWhen the Media Manager holds a large number of images, a lazy-load option appears within the manager. Two controls are available:\nLoad More\nLoads an additional 10 images per click, allowing fast browsing through the folder.\nLoad All\nLoads every image in the folder at once.\nNOTE:\nSelecting\nLoad All\nmay take several seconds to several minutes to complete, depending on how many images the folder contains.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12134919867/original/vqLivbhYa1R9jjgRRJfTmo9DWN1lHLsXHw.png?1700856680",
+      "alt": ""
+    }
+  ],
+  "content_hash": "ac7d009ce9d8fe474f19b0a91832f920bdb3962aafd6bf142aee9cf3c4129925",
+  "fetched_at": "2026-10-19T01:30:45.754688+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000090120-url-forwarding-or-redirects-using-cloudflare-rules",
+  "title": "URL Forwarding or Redirects using Cloudflare Rules",
+  "text": "URL Forwarding or Redirects using Cloudflare Rules\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000090120\nDomain forwarding\nis a technique for making all of the URLs of a primary domain available from additional domains by redirecting all of the requests made to the additional domains to the same URL on the primary domain.\nUnlike other techniques such as\ndomain\nmasking,\nwhich causes the content of a primary domain appear to also be present on additional domains,\ndomain forwarding\nredirects all traffic to the primary domain, avoiding duplicate content penalties that can negatively impact the SEO of the primary domain.\nFor example, implementing\ndomain forwarding\nfrom olddmain.com to newdomain.com will cause the following URLs:\nhttps://www.olddomain.com\nhttps://www.olddomain.com/members\nhttps://www.olddomain.com/join\nTo redirect to:\nhttps://www.newdomain.com\nhttps://www.newdomain.com/members\nhttps://www.newdomain.com/join\nOne easy and free way to accomplish this is using Cloudflare's Page Rules tool.\nFor the remaining of this guide, we will refer to the URL that is being redirected as the\nOld Domain\nand the destination URL as the\nNew Domain.\n1.\nFirst, connect the old domain to Cloudflare by following the steps in this guide\n.\n2. Navigate to the Cloudflare account for the domain the URL forwarding is going to be set up.\n3. Make sure the old root domain has a\nvalid A Record\nand\ncreate a CNAME record\nthat points the www subdomain to olddomain.com. Also, make sure that these records are listed as \"Proxied\" in the \"Proxy status\" column:\n4. Navigate to Rules > Page Rules:\n5. Under Page Rules, click \"Create Page Rule\":\n6. Enter the old domain, followed by /*. By using the asterisk (/*) character, the rule will impact\nall URLs of the domain\n, such as\n/members,\n/ join\n, and all others:\n7. Select \"Forwarding URL\" from the \"Pick a Setting\" drop-down menu, and choose between \"301 - Permanent Redirect\" or \"302 - Temporary Redirect\".  The vast majority of users will want to select the \"#10 - Permanent Redirect\" option:\n8. Enter the destination URL, followed by\n/$1\n.\nThe /$1 is necessary for the new domain to receive the URL that was entered for the old domain. For example, if a user requested olddomain.com/members, they would be redirected to\nnewdomain.com/members\n.  If the /$1 was not present,\nolddomain.com/members\nwould simply be redirected to newdomain.com:\nIn order to successfully cover both the www version and the non-www version of your Old Domain, please create two separate rules - the WWW version and the non-WWW version.\nWWW Version:\nNON-WWW Version:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12115415568/original/dG5vZAHGVROJzGstkb1N8g9s-VUh5BEDbw.png?1664821312",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12128257289/original/xddUfvruoot2vPcqS2P__VvXiPsp9XMItQ.jpeg?1689174289",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12128257304/original/TqWcrDPtwwqLr2SrEeqn4dCI0jk5INrqWQ.png?1689174302",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12128257321/original/5-6mQ2sgYwCwMJJ6HEeepI1aeZjGXESEWQ.jpeg?1689174319",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12115415954/original/jL-T3Lk_OwXkcojBVw1uUQntj1w1V0a2ZA.png?1664821781",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12128257347/original/yZzK7wjSkgaxMhmq4HUmLIDp5TSMydTVJQ.jpeg?1689174337",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12128257354/original/vkoAiaNQz_GjUEe6h1tpDcB_-2EsB6CtUA.png?1689174352",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12128257370/original/USTOjKPKnBr_OTahIcOQItyqQTazqjo0Pw.png?1689174365",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12128257394/original/X_yDt__zeCqmngx9s3n3vk9v0AggrIjdPg.png?1689174380",
+      "alt": ""
+    }
+  ],
+  "content_hash": "9420f77bcbd53c4206dcef546d55461087987d57e125aed9c90e9790b0234e93",
+  "fetched_at": "2026-10-19T01:47:46.037790+00:00"
+}

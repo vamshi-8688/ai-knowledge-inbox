@@ -1,0 +1,37 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000009583-default-lead-action-creating-new-lead-actions",
+  "title": "Default Lead Action & Creating New Lead Actions",
+  "text": "Default Lead Action & Creating New Lead Actions\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000009583\nThis documentation is exclusively for the \"\nAdvanced Leads Package\n\":\n»\nAutomatic Lead Matching Add-On\nTo learn about what a \"Lead Action\" is, please\nclick here\n.\nThe following articles covers the \"\nDefault Action\n\" as well as how to create a custom \"\nLead Action\n\".\nThe Default Lead Action\nEvery Brilliant Directories website is launched with the Default Lead Action. This action can't be deleted, and is applied to all of the membership levels.\nAccess the \"\nMain Action (\nDefault\nAction)\n\" by going to Leads » Lead Settings\n»\nAuto-Match Workflows\n:\nCreating A Custom Lead Action\nCreate an exemption for a specific membership level by creating a custom Lead Action.\nTo create a custom lead action please follow one of these 2 steps:\nGo to\nLeads » Lead Settings » +Create New Workflow\n:\nOr click on \"\nAdd Another Action +\n\" inside the\nAuto-Match Workflows\nscreen:\nA pop-up will appear, now fill out the New Action. Specifically the following three things:\nAction Name\nIs this Action Active?\nApply Action To Membership Plans\nNow the\nNew Action\nwill appear within the Lead Settings:\nIt is also possible to delete an unwanted Action within the \"\nActions\n\" drop-down:\nAvailable Settings within these Actions\nBoth the default and custom actions have the same settings detailed below.\nForm Settings\n»\nLeads » Lead Settings » General Settings » Form Settings\nReceiving Direct Leads\n»\nLeads » Lead Settings » Receiving Direct Leads Settings\nReceiving Indirect Leads\n»\nLead Settings » Receiving Indirect Leads (Automatic Lead Matching)\nAdditional Notifications\n»\nLeads » Lead Settings » Additional Notifications Settings\nEdit Advanced Lead Settings\n»\nHow Does Auto-Matching Work? (Edit Advanced Lead Settings)",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12162150059/original/jmzfUsztmoIM7edvi84OfqqtttyY7HEMoA.png?1748743366",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12162150062/original/XOX3_tiLvIdeCAqsH7wt-8aNlARu5znlTA.png?1748743376",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12087039304/original/hSUtS3B_aVbBRPiOdJf6bOpTLfSPCVXWRg.png?1609857810",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12162150810/original/Ubc4-okxyeHwlgHO28fTSHGNMJviIGo07A.png?1748746968",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12162150845/original/49GGODPMWtEQLuzUYOupy2TFmsvz2urgSw.png?1748747025",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12162150875/original/lRLWu_dioRIuXYOxCJgdkHAnm7hCNPZk7A.png?1748747101",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12087039494/original/pVKDDfYImCpP-nJAQmpTRC-gcT-ZRUOh5A.png?1609858025",
+      "alt": ""
+    }
+  ],
+  "content_hash": "40555faecc90882fe55475c373244e6a033d39b23e14270215216866c43866b6",
+  "fetched_at": "2026-10-19T01:21:32.470996+00:00"
+}

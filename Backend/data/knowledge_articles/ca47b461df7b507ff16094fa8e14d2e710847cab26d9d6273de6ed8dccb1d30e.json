@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000071183-google-maps-verify-domain",
+  "title": "Google Maps: Verify Domain",
+  "text": "Google Maps: Verify Domain\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000071183\nAccording to Google guidelines:\n\"If you already own a domain name (such as example.com), and you want to use this domain name as the name of your Cloud Endpoints service, you must prove that you are authorized to use the domain.\"\nLogin here to get these keys:\nhttps://console.cloud.google.com/apis\nFor additional support regarding these verification keys and setting this up in your console contact Google Support:\nMaps API Google Support\nWe recommend using the Meta Tag option -\nTo add the Meta Tag go to:\nSettings » Design Settings » Custom CSS/HEAD »\nAdd it inside the\nAdditional Head Code",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12078036459/original/LnG1qm_t5xwILWO4ZidEaZAT2PFfkfJwPA.png?1591114488",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105619829/original/VLjOCQlPcvM_bKn9CNp4lFLaEAtCiBacng.png?1645925393",
+      "alt": ""
+    }
+  ],
+  "content_hash": "810085e7aea9ce6b14c345a1090f0366540af642292d6ecdb679253f7a5dc7ee",
+  "fetched_at": "2026-10-19T01:38:08.190056+00:00"
+}

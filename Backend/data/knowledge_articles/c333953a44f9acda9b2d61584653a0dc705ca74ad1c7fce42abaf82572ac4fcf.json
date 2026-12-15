@@ -1,0 +1,37 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000681551-search-layouts-the-difference-between-list-grid-and-map-view",
+  "title": "Search Layouts - The Difference Between List, Grid And Map View",
+  "text": "Search Layouts - The Difference Between List, Grid And Map View\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000681551\nIt is possible to control whether the member search result pages, and post types pages display results in list, grid or map view. This is done to personalize the website and to provide better user experience.\nHere are the different type of views visitors can select:\n-List View\n-\nGrid View\n(\nGrid View Search Results\n)\n-\nMap View\n(\nGoogle Map Search Results Add-on\n)\nList View\nGrid View\nMap View\nHow To Change The Default Search View?\nTo change the search results view for the members and/or post types simply go to the design settings of the website and f\nollow these steps:\nNavigate to\nSettings\n>>\nDesign Settings >> General >> Search Results Pages\nIn this section there are 2 settings:\nMember Search Layout\nThis setting applies to Member Search Results. There are 3 options:\nStarts in List View\nStarts in Grid View\nStarts in Map View Add-on\nPost Search Layout\nThis setting applies to Post Types Search Results. There are 2 options:\nStarts in List View\nStarts in Grid View",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12036130540/original/6GUkRQRtTGRejUMo3Sv9tu5Ilt-tUTHRqw?1530196452",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12036130560/original/0XHXwv4DlcI6dWms3cBU8rAqHuyaP-3Pgw?1530196476",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12036130604/original/jpPA2Wo89hvjqqrpUv-RG9_uS5lSNP3gLg?1530196502",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089358167/original/kmEhRWdKelIkAE832ZKbEVOqsNOW_xbAgQ.png?1614435528",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089358182/original/AKcbca_VP_hgC6BLQZ416TE87wAcwM0NyQ.png?1614435593",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089358199/original/q4hUB4SnEGEtyHz-6i6rsJHayLNwQ1-ghg.png?1614435635",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089358206/original/VpH6iYSqsKW8RLo8EKfRbM-u0JtJ8HLW4g.png?1614435698",
+      "alt": ""
+    }
+  ],
+  "content_hash": "11c81f7c67a8e5e36633ca9c293e31356d5ab05101bf3612a6f02f1d843c21e0",
+  "fetched_at": "2026-10-19T01:18:33.168782+00:00"
+}

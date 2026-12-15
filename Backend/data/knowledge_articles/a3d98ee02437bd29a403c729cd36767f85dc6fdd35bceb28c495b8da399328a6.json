@@ -1,0 +1,41 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000002087-simple-events-calendar",
+  "title": "Simple Events Calendar",
+  "text": "Simple Events Calendar\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000002087\nDisplay the website’s published upcoming events in a calendar format rather than in the standard list of search results.\nAll of the published events on the website will automatically and dynamically be arranged on an interactive calendar. This calendar widget can be placed on any webpage or in any sidebar.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nSimple Events Calendar Add-On\nUsing the Add-On\nGo to My Content - Web Page Builder:\nCreate a\nNew Web Page\nor click\nEdit\non one of the existing pages:\nOnce on the page,  add the following widget to the page content:\n[widget=Bootstrap Theme - Display - Events Calendar]\nHere is an example of a new web page named calendar, displaying the events calendar:\nAdding the Calendar to a sidebar:\nGo to Toolbox - Sidebar Manager and Edit the sidebar where the widget will be placed:\nAdd the widget to the sidebar, to learn more about sidebars,\nclick here\n:\nThis will display accordingly in the sidebar:\nChanging the Days Labels:\nBy default, the events calendar will use the default website language. But the admin may want the days to display in a particular manner, so in order to change these labels go to:\nSettings > Text Labels > search for \"events calendar -\"\nThis is the list of calendar day labels:\nsunday_events_calendar_day\nmonday_events_calendar_day\ntuesday_events_calendar_day\nwednesday_events_calendar_day\nthursday_events_calendar_day\nfriday_events_calendar_day\nsaturday_events_calendar_day",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180540746/original/ouWRn99PNHi6bb1aJSM2vaYui1xu9FFcsw.png?1781641191",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180540776/original/i1dPGUEp1Y70EFDUCU05eOJDIDWaxgngnA.png?1781641237",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180540796/original/tDYrudNfX3_TyazltTctSPM8vtFmHYLG8w.png?1781641288",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090907821/original/LRl0gLsKCqHPrxd7tiwPgdu1sS3jIbSe0Q.png?1617651359",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180540908/original/wPvP98B_FUrdMoC4iyP-dcbtlOm4ZfXP7A.png?1781641342",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180540945/original/HKwBtph1NLUozuE_JVv0rPErjZkIXIRsfA.png?1781641415",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090907932/original/XDNo2dgdXQ4cc5BVXpWxtf7aS05bKP5QWg.png?1617651513",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180541073/original/LLO85BJoduejLyzvdrSMXz-aA8lkUOpOEQ.png?1781641590",
+      "alt": ""
+    }
+  ],
+  "content_hash": "ef8f8415e508ef221a2fd10026c181b01724c60591865381bd09e08c1d5f6150",
+  "fetched_at": "2026-10-19T01:20:02.750128+00:00"
+}

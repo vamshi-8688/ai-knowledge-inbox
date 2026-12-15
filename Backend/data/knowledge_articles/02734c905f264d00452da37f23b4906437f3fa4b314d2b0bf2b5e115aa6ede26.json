@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000016580",
+  "title": "Side-by-Side Pricing Plans | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nAdd-On Documentation\nSide-by-Side Pricing Plans\nSide-by-Side Pricing Plans: How to Display on Web Pages\nWebsites powered by Brilliant Directories have a default pricing page that utilizes the basic webpage text editor to display membership plans in a modern, v...\nSide-by-Side Pricing Plans: How to Link Membership Plans to the Price Matrix\n1. Go to the admin and navigate to Toolbox >> Menu Manager:               2. To add additional membership plans or edit the existing ones on the /join...\nSide-by-Side Pricing Plans: How to Control the Width of Each Pricing Column\nIn this article learn how to align the pricing tables into one line using simple CSS classes that can be applied to the Pricing Menu located in the Menu Man...\nSide-by-Side Pricing Plans: Simple Style Guide for Elements\nIn this article, the styling Classes of the Pricing Page menu will be outlined:                  The Pricing Page modules consists of:      1. Title  2. Pri...\nSide-by-Side Pricing Plans: Design Ideas for Pricing Page\nDesigning Side-By-Side Pricing Table Pages:     Text and Images can be added inside the Text Editor and the content will appear on the Join Page:        Add...\nSide-by-Side Pricing Plans: How to Add a Second Pricing Page\nTo create an additional pricing page that has a different side-by-side pricing table, than the one currently being used, here are the steps:     1. Clone Th...",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "8518951f49e76cd5b5eb726dfedb0363bc8d65d78ab98ddccb74dcfeb064760e",
+  "fetched_at": "2026-10-19T01:16:07.139184+00:00"
+}

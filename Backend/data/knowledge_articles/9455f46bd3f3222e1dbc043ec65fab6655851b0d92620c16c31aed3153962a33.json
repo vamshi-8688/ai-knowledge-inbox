@@ -1,0 +1,45 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000047120-content-web-page-builder",
+  "title": "Content » Web Page Builder",
+  "text": "Content » Web Page Builder\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000047120\nA Static Page is a page that does not have any dynamic content. The website only comes with a few default static pages since the majority of the web pages are Dynamic Pages (search result pages, profile pages, and post content).\nSome of the most common default Static Pages include:\nHomepage - Can only be one Homepage\nLogin Page\nPricing Page\nHow It Works\nContact Us Page\nPrivacy Policy\nTerms of Use\nSearch By Location\nSearch By Category\nGet Matched\nPassword Retrieval\nIt is possible to\nlocate the existing Static Pages by going to Content > Web Page Builder:\nEdit Existing Pages\nTo edit the pages, click the\nEdit\nbutton.\nEdit the Homepage\nThe Homepage cannot be edited through the WebPage Builder; instead, it has a specific section in the Design Settings where it can be managed. To learn how to edit the Homepage, refer to this article:\nHomepage » Front & Back End Overview\nActions Dropdown\nTo view, clone, or delete an existing static page, hover over\nActions\nand select accordingly:\nView Page\nRedirects the admin to the page on the front end. It shows how members and visitors see the page.\nClone Page\nThis action will clone the page exactly how it is. The admin will be required to change the Permalink since two pages cannot have the same one.\nDelete\nClick here to permanently delete the page, it cannot be recovered unless a backup is done to the site.\nKeyword Search\nUse the search field to search all web pages by keyword.\nSort Options\nThe Web Page Builder comes with a set of sort options to arrange the pages according to the selected filter.\nSort by:\nPage ID Low - High\nPage ID High - Low\nName A - Z\nName Z - A\nLast Update - Ascending\nLast Update - Descending\nURL A - Z\nURL Z -A\nFilter by Access\nThe Web Page Builder comes with a set of filter by Access options to arrange the pages according to the selected filter.\nFilter by Access:\nAny Access Level\nPublic For Everyone\nOnly Allow Members\nDigital Products Buyers\nFilter by Type\nThe Web Page Builder comes with a set of filter by Type options to arrange the pages according to the selected filter.\nFilter by Type:\nAny Page Type\nHome Page\nSingle Web Page\nPost Search Results\nMember Search Results\nCustom Widget as Web Page\nPassword Retrieval Page\nUnsubscribed Page\nCreate a New Web Page\nTo learn how to create a new Static Page, click the link below:\nHow to Create a New Static Page\nHide Web Pages\nTo hide a web page, change the URL to something only the site administrator would know to visit:\n/join_DRAFT\nThis essentially marks the page as \"\nunpublished\n\" from the website.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169316966/original/AkGWMiQ2hvexgxGX3-CGionifyd-ijQ5MA.png?1761061681",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169317447/original/y2FEHJLiQLq6-KbiK1P2xad-pkA1B4M4bg.png?1761062076",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169317488/original/T5znnb1DAIj8Z5gMuibYmlU1amH65HrsJg.png?1761062122",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169317711/original/Hi_CAoLm7Bx0krpGUxkVjL_v3PzzuqvS7g.png?1761062322",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169317859/original/aszZswirJKeYFpocJjEj9dG7yIQ1VXdt9g.png?1761062457",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169318834/original/t8K70QhLguJ6jiwjP0o5IyHrpBSNNu14PQ.png?1761063209",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169318844/original/65x7-htsw0IS1yWbR7BPYj9j19wK9VI9jQ.png?1761063226",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169317570/original/48n7cjOmGee56d6F13VSLmv15wHB80y0Ig.png?1761062200",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169319438/original/J7QAzISXdZCaovPFNvqT4iPfQPD2KAoYog.png?1761063627",
+      "alt": ""
+    }
+  ],
+  "content_hash": "da86bd10803fe25c77f28f514f8d67005a07ef5cc05ef8e64fb98751c991337e",
+  "fetched_at": "2026-10-19T01:29:12.774347+00:00"
+}

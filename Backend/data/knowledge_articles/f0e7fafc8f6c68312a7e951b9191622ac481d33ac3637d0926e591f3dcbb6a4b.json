@@ -1,0 +1,37 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000033973-how-to-add-a-video-in-a-sidebar",
+  "title": "How to Add a Video in a Sidebar",
+  "text": "How to Add a Video in a Sidebar\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000033973\nThis article describes the steps necessary for adding a video to any website sidebar.\nFor this example, the site is a Real Estate/Property site, and the video we will add is of a house. The video we are adding is to promote a new house, recently put on the market.\nThis can be used to sell promotional ad space for existing profiles and external companies.\nResults:\nStep 1 - Create A New Widget:\nIn the HTML tab, add the\nEMBED\ncode for the video below the \"<div style=...>\":\n<div style=\"margin: 10px 0px 10px 0px;\">\nINSERT EMBED CODE HERE\n</div>\nIt is also possible to add\ntext\nand\nlinks\nto the sidebar:\n<h3>\nNew Property on the Market - Sold by <a href=\"LINK URL HERE\"><b>John Doe</b></a>\n</h3>\nAdditional Information:\n»\nToolbox » Widget Manager\nStep 2 - Find the Sidebar to Display the New Video Widget\nGo to Toolbox » Sidebar Manager » Select the Sidebar, click\nEdit\nor\nCustomize\n:\nFor this example, we are using the\nPosts Search Result\nSidebar. Inside the Sidebar, find the name of the new widget and drag-and-drop the widget:\nNow click on\nSave Changes\n.\nExternal Resources:\n» CSS Margin\n» HTML YouTube Videos",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12079594453/original/XNpfmBLGOjahSPyRMaKfDwMNJr27DoxMwQ.png?1594043032",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093126657/original/u5Mgbwnhq323_SwNYcF-dMZbWmNRlhVDLQ.png?1621958008",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12079594780/original/26Qc8C_OPj2f8CwpVsbZ_7huHcs0mLp42w.png?1594043376",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12079595518/original/ZtpZY01RzHg8DpuB8SW8thVtqiUXMPa5Lg.png?1594044046",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12079594880/original/C_emdJLDm6OEeGtFc1D6bUtbsGvmqPRU1A.png?1594043486",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12093126792/original/0QKJQw3gF3yXrlnpANAUCOnaVvxd46UMhw.png?1621958125",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12095917127/original/ihS-5yobIjFjIG-DtzsbJfVMihCBFTXX4Q.png?1627064515",
+      "alt": ""
+    }
+  ],
+  "content_hash": "daf6ef913e5e4b562cc0ef56d5824eafe700d4864da4902d4298c0c46ff2f734",
+  "fetched_at": "2026-10-19T01:24:49.947744+00:00"
+}

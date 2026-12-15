@@ -1,0 +1,45 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000091511-finance-search-subscriptions",
+  "title": "Finance » Search Subscriptions",
+  "text": "Finance » Search Subscriptions\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000091511\nThe Search Subscriptions page provides the admin with a set of filters to search and edit subscriptions for all site members.\nThis page can be found by navigating to Finance » Search Subscriptions (1) in the admin area of a site. The filters (2) are at the top of the page.\nThese are the available filters to search for subscriptions:\nSearch by Member Name or Member ID\nMember Email\nDate Created\nNext Due Date\nSubscription Date Ended\nSubscription ID\nInvoice ID\nMembership Plan (Product)\nMember Status\nSubscription Status\nBilling Cycle*\nCoupon Code Used\nWhen searching by billing cycles, the admin can select more than one option here:\nIn the results, hovering over the member's name (1) will display information about the member along with several links to take actions on the member (2):\nAccount Details:\nLinks to the member's Account Details page, which contains an overview of information about the specific member.\nQuick Edit:\nEdit several attributes of the member without logging into their account.\nCompose Email:\nSend an email to the member. Use an existing email template or send a custom email.\nUpdate Credit Card:\nUpdate the payment method associated with this member.\nView Live Profile:\nView the live profile of the member as seen by visitors to the website.\nLogin as Member:\nLogin to the member's dashboard as if they logged in to their account.\nPayment History:\nSee the complete billing history of this member.\nChange Password:\nAssign a new password for the member.\nClicking the ID (1) will show all transactions related to this subscription:\nThe\nNext Payment\n(1) and\nSubscription\n(2) columns will display important information about the next due date and the current membership plan. An ended subscription shows\nNone\nas its next payment:\nClicking the payment count in the\nHistory\ncolumn (1), such as\n1 Paid\n, will open the Payments\nReceived\ntab in the\nTransaction History\n, filtered to this subscription:\nHover over the\nActions\ndrop-down menu (1) to\nEdit the Subscription\nor\nEnd the Subscription\n(2):\nEnd Subscription\nopens the\nCancel Subscription?\nwindow, which warns that ending the subscription stops all future payments. It includes an optional\nReason for cancelling\nbox (up to 1,000 characters) to record why the subscription is being cancelled. Click\nYes, continue\nto end the subscription, or\nNo, cancel\nto close the window. Leaving the reason blank ends the subscription exactly as before.\nOnce a subscription is ended, its\nStatus\nshows\nEnded\n, and the\nHistory\ncolumn can show the date it ended. When a reason was entered, the\nHistory\ncolumn also shows a\nReason:\nline with that text. The steps for every way to end a subscription are in\nHow Do I Cancel Payment Subscriptions - Orders\n.\nEdit Subscription\nopens the\nEdit Member Subscription\nwindow, where the following can be changed:\nEnter Payment Amount\nBilling Cycle\nNext Payment Due Date\nInternal Subscription Notes\n, to record notes with this subscription\nWhen the subscription has past due or upcoming invoices, the window also shows\nDelete Past Due / Upcoming Invoices?\n(with the number of invoices). It defaults to\nYes\n, which is recommended because invoices are created 14 days before the recurring due date.\nContinue & Save Changes\nsaves the changes, and\nCancel, Do Not Save Changes\ncloses the window without saving.\nFor additional questions or help setting this up, please submit a ticket to support@brilliantdirectories.com or create a ticket\nHERE\n.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186415542/original/z8zKzE7PNNhs15bVdBSkmHHUsuY94sgdRw.png?1791392570",
+      "alt": "Search Subscriptions selected in the Finance menu (1) and the subscription search filters (2)."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186415543/original/FbjjNynyLQbxk-N6g5YKNpdhjhrbYk9Zkg.png?1791392571",
+      "alt": "Billing Cycles filter (1) open on Search Subscriptions, with a checkbox for each billing cycle (2)."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186370048/original/Q5eTXWxaLhC8Ypr65tMVWhfWjoLq65Uh-A.png?1791333898",
+      "alt": "Hovering over a subscription's member (1) opens a card with the member's ID, status, email and action links (2)."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186367463/original/fSkAmEnpA657B69u8NSwLKZxBbBki1bl7w.png?1791330011",
+      "alt": "The subscription ID link (1) in the Created column, which opens all transactions for that subscription."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186367464/original/gUpwoG2UsoRu3gJyB8yDMYAV_iJ2D1xmkQ.png?1791330012",
+      "alt": "The Next Payment (1) and Subscription (2) columns of a subscription row; an ended subscription shows None as its next payment."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186370049/original/x4GrKhF6XEMY6B26JYyu1ifX46uISXCzdw.png?1791333899",
+      "alt": "The History column (1) of an active subscription, showing the 1 Paid link and the total paid."
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186730100/original/dyCyleqUt2DUYsoC8435euaxfpC8huMnyw.png?1791925381",
+      "alt": "Search Subscriptions Actions menu with Edit Subscription and End Subscription"
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186367604/original/N8rd9uJLNgY7VOJ-Mn6jOq8rHG_IjBWDjw.png?1791330200",
+      "alt": "Cancel Subscription window with the optional Reason for cancelling box"
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186370050/original/Sv1_T40xHnwaDVIcTcUO2dzmf61iDCOr2Q.png?1791333900",
+      "alt": "Edit Member Subscription window with Enter Payment Amount (1), Billing Cycle (2), Next Payment Due Date (3) and Internal Subscription Notes (4)."
+    }
+  ],
+  "content_hash": "59a42ea3fbf515e6d13dadc6388ca184d4fb0e399966db8904cc266b0fe7ec66",
+  "fetched_at": "2026-10-19T02:06:11.024150+00:00"
+}

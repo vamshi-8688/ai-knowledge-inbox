@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000053666-check-seo-data-using-view-page-source-",
+  "title": "Check SEO Data using \"View Page Source\"",
+  "text": "Check SEO Data using \"View Page Source\"\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000053666\nOverview\nWhen SEO or social sharing updates are made, the website's source code can be reviewed to confirm the changes were applied.\nSteps\nOpen the page to be checked.\nRight-click anywhere on the page and select\nView Page Source\n.\nAlternatively, the source code can be accessed using a keyboard shortcut:\nCtrl + U\non most browsers, or\nOption + Command + U\nin Safari. All major browsers support this functionality.\nWithin the source code view, use the standard browser search command,\nCtrl + F\n, to scan for specific SEO elements.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184799873/original/PVhPIvLlX142XXc9KQ2hAtKf8ie1OHBz2Q.png?1788783778",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184799879/original/B2phrm-Q483zjsry8700kFQdnchCDH6DRg.jpeg?1788783791",
+      "alt": ""
+    }
+  ],
+  "content_hash": "70f8756cba44dfe7652961f4646cbf31cf7e3d0caa24312d60d5d2baee98e700",
+  "fetched_at": "2026-10-19T01:32:17.187234+00:00"
+}

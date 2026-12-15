@@ -1,0 +1,25 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000080237-getting-stripe-credentials-existing-account",
+  "title": "Getting Stripe Credentials - Existing Account",
+  "text": "Getting Stripe Credentials - Existing Account\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000080237\nIf the Stripe account has been created and the credentials need to be added to the admin, then follow the steps in this article.\nWhen the new Secret Key has been rolled out, go to the admin and navigate to Finance >> Payment Settings >> Stripe and paste the Publishable and Secret keys here:\nImportant Notes\nThe name that appears on a member's credit card statement can be edited on the Statement Descriptor section above. Must be between 5 - 22 characters, have at least one letter, and cannot contain the following characters: < > \\ ' \" *\nWhen adding credentials for Stripe gateway, there will be additional validation on each key field as the valid credentials should be between 25 and 255 characters, and the key cannot include dots (ex: ....).\nIn the \"Secret or Restricted Key\" field, you can enter either a standard Secret Key (beginning with sk_) or a Restricted Key (beginning with rk_).\nThere are two types of API keys: Publishable and Secret.\nPublishable API keys\nare meant solely to identify the account with Stripe, they aren’t secret.\nSecret API keys\nshould be kept confidential. The account’s secret API key can perform any API request to Stripe without restriction.\nCreate Stripe Account\nIf the Stripe account needs to be created for the first time, then follow the steps on this other article:\nSetting Up A New Stripe Account\nStripe Test and Live Modes\nIn\ntest mode\n, payments are not processed by card networks or payment providers, and only Stripe test payment information can be used.\nGenuine card information\ncannot\nbe used in\ntest mode\n. Instead, use any of the following test card numbers, valid expiration date in the future, and any random CVC number, to create a successful payment.\nStripe test cards can be found here:\nhttps://stripe.com/docs/testing\nEach basic test card’s billing country is set to the U.S. If need to create test card payments using cards for other billing countries, use the\ninternational test cards\n.\nIn\nLive mode\n, payments are processed by card networks and members can use real cards.\nObtaining the API Keys\nThe API keys are always available in the\nDashboard\n.\nIn\nTEST\nmode, secret keys are always visible and you can just copy and paste them in the BD admin.\nIn order to copy a key, hover over it and click on \"Click to copy\"\nIn\nLIVE\nmode, new secret keys are\nonly visible the first time\nthe owner accesses them. After that, the Dashboard redacts the API key.\nRoll Key\nIf the secret key is lost, it cannot be recovered from the Dashboard, so the owner must roll the key or create another one.\nIn order to roll a new key refer to the article down below:\nStripe Credentials - How To Roll Key\nSetting up a Payment Gateway\nTo learn more about how to complete this process, use the following article for reference:\nFinance » Payment Settings - Setting Up A Payment Gateway",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12160602311/original/K42G8Z0C_pSiO894w-FN4PeEL2wCpAkQqQ.png?1745946099",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12160602508/original/HYNqDi1aOGJqa6rgUwv8ew2N4HD2Ob59dA.png?1745946317",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181962756/original/wZxt0_ZGl0KqllVAiNMiCTha2y_MEQu9EQ.png?1783970695",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181962615/original/GU-G6Kaie99ky_Ssorshj07kbcV_XPlaFg.png?1783970578",
+      "alt": ""
+    }
+  ],
+  "content_hash": "ca2adc4063f2f2b9527f5ad94863b7664d30065477d1533b165b8e60f4d3acf7",
+  "fetched_at": "2026-10-19T01:43:29.986939+00:00"
+}

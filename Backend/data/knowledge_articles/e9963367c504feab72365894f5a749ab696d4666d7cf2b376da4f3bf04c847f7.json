@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000078856-setting-up-a-new-stripe-account",
+  "title": "Setting Up A New Stripe Account",
+  "text": "Setting Up A New Stripe Account\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000078856\nThe first step to set up Stripe as a payment gateway is to create an account in Stripe.\nIf the Stripe account has been created and the credentials need to be added to the admin, then follow the steps on this article:\nGet Stripe Credentials - Existing Account\nThe keys need to be added to the admin:\nImportant Note #1:\nThe name that appears on a member's credit card statement can be edited on Statement Descriptor section above. Must be between 5 - 22 characters, have at least one letter, and cannot contain the following characters: < > \\ ' \" *\nImportant Note #2:\nWhen adding credentials for Stripe gateway, there will be additional validation on each key field as the valid credentials should be between 25 and 255 characters and the key cannot include dots (ex: ....).\nStripe Credentials - How To Roll Key\nCreating A New Stripe Account\nThese are the necessary steps in order to start this process:\nThe first step is to register a new account here:\nhttps://dashboard.stripe.com/register\nTo learn how to create or connect an account, follow the steps outlined in this article:\nGetting started with Stripe: create or connect an account\nThere are two types of API keys: Publishable and Secret.\nPublishable API keys\nare meant solely to identify the account with Stripe, they aren’t secret.\nSecret API keys\nshould be kept confidential. The account’s secret API key can perform any API request to Stripe without restriction.\nWhen the Stripe account has been set up, go to Settings >> Developers >> Manage API Keys:\nIn order to copy a key, hover over it and click on \"Click to copy\".\nAfter the account is created, it's now time to add it to the admin.\nTo learn more about how to complete this process, use the following article for reference:\nFinance » Payment Settings - Setting Up A Payment Gateway\nStripe Test and Live Modes\nIn\ntest mode\n, payments are not processed by card networks or payment providers, and only Stripe test payment information can be used.\nGenuine card information\ncannot\nbe used in\ntest mode\n. Instead, use any of the following test card numbers, a valid expiration date in the future, and any random CVC number, to create a successful payment.\nStripe test cards can be found here:\nhttps://stripe.com/docs/testing\nEach basic test card’s billing country is set to the U.S. If need to create test card payments using cards for other billing countries, use the\ninternational test cards\n.\nIn\nLive mode\n, payments are processed by card networks and members can use real cards.\nImportant Note\n: If the user would like to allow Stripe to accept international payments from\nIndia\n, make sure to enable the following Advanced Setting (India Stripe Account Accept International Payments):\nWe recommend the following article for reference as it has plenty of useful information related to how off-site and off-site payment gateways work (Stripe: off-site / PayPal: on-site):\nStripe or PayPal Standard?\nTo find more information about other payment gateways compatible with Brilliant Directories, read this article:\nSupported Payment Gateways\n.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12109136550/original/gE4MNHrgKQukkNrR9xd4-fZanKPm5CLc2Q.png?1652879682",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12109136557/original/NMyOY1vpU2Ki8aPTJiu3I6Pbe9luYuYpFA.png?1652879695",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181961366/original/bhf5zOmK2LF5Atk1-AFAoizMaeKOcf3DAQ.png?1783969560",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181961346/original/glxHEdhcs5WcJ2rEfkOJEP3uBekGMxovYw.png?1783969497",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181961972/original/blSqNg5zhJs0_pDtzBwpU75U8zVTWa25ug.png?1783970022",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181962521/original/gvjSGqvtSgEHFRG5qT8wyDLDrgqS615tPw.png?1783970434",
+      "alt": ""
+    }
+  ],
+  "content_hash": "acacf5a9a9f91eca9cab1a9da393793442a2e6f3178e71ac06f4b95bfb3bdc69",
+  "fetched_at": "2026-10-19T01:42:31.195164+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000071719-how-to-create-a-new-form",
+  "title": "How To Create A New Form",
+  "text": "How To Create A New Form\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000071719\nIn this article, we will be going over the process of how to create a new form.\nTo accomplish this, navigate to\nToolbox\n>>\nForm Manager\nand click on the \"\nNew Form +\n\" button:\nWhen clicked, the system will display a pop-up where the new\nForm Nickname\nand\nForm Variable Name\ncan be added:\nSome Rules Regarding the\nForm Nickname\nand\nForm Variable Name\n:\n- Form Nickname has to be unique, meaning that it should not match an existing form\n- Only spaces, \"-\" and \"_\" will be accepted in the Form Nickname\n- Form Variable Name needs to be at least 3 characters\n- Only lowercase characters and \"_\" will be accepted for Form Variable Name\nWhen clicking on Save & Continue, the system will display this newly created form with some default fields:\nThe new form is then launched and comes with 9 basic fields:\nTitle\nName\nEmail\nPhone\nMessage/Text Area\nGDPR\nConsent Checkboxes (\nHow To Enable\n)\nRecaptcha\nHoneypot (Protects against SPAM)\nSubmit Message Button\nImportant Note:\nAs default, this new form will have the same \"Form Settings\" as the Contact Us form so submitting it will add the submitted data to the Emails >> Form Inquiries\nAdditional Information:\n»\nHow To Embed a Form in a Web Page\n»\nEmails » Form Inquiries\nThe form can be further customized by adding, removing, or editing the existing fields:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169819450/original/QsVH_eFi7yL2-x1ubI7sdRgzfoI23rEGdg.png?1761872301",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12090908384/original/q4z_nocpsI8kXlnu1-ECcCEq4vslS0rPFg.png?1617652366",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12129558429/original/9q6mpD2KKa3WPWgQnSMKgWRE6jy8k2VGdQ.png?1691509640",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12097279052/original/3sHiq_-k6G4ge7LjjHrXaTqduIT8Cklz7Q.png?1629824475",
+      "alt": ""
+    }
+  ],
+  "content_hash": "c86f6ca100d16eff0bd37e7b4572a3e88b5b8322456085975d4d36d0dafd4c32",
+  "fetched_at": "2026-10-19T01:38:21.451230+00:00"
+}

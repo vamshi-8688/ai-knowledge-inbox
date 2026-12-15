@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000018159",
+  "title": "Webhooks | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nSection: Developer Hub\nWebhooks\nConnecting Webhook Events with Zapier\nOverview  Webhooks are one of a few ways web applications can communicate with each other. It allows to send real-time data from one application to anothe...\nDeveloper Hub - Webhooks\nOverview  Webhooks are one of the methods that allow web applications to communicate with each other. They enable real-time data transfer between applicatio...\nList of Variables Per Webhook\nThe following is a reference of variables sent during the webhook, along with example values. This list helps identify what data is included in each webhook...\nHow To Create A Custom Webhook\nA custom webhook sends the data of one specific form, or one specific Smart List, to its own Webhook Link. Use one for a custom form, a customized copy of a...",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "f8158624a3273d6bd89cb9dbafa3bd71f8da55df967b8106196e5a23ff4cac2f",
+  "fetched_at": "2026-10-19T01:16:53.013333+00:00"
+}

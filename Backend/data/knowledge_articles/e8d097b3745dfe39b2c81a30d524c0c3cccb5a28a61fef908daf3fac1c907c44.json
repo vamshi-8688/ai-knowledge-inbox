@@ -1,0 +1,57 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000052181-style-options-for-menu-links",
+  "title": "Style Options For Menu Links",
+  "text": "Style Options For Menu Links\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000052181\nIn the\nToolbox » Menu Manager\narticle, editing options for menu links were covered. This article provides examples of how to style menu items and related options.\nHow Can These Options Be Accessed?\nIn the\nEdit\nview for any menu, a\nSettings\nbutton is attached to every menu link:\nClicking this option opens additional editing settings:\nFormat to Use:\nLink Title Text\nThis setting can be used to add an additional SEO boost to the link by defining its meta\ntitle\n.\nInput:\nAdditional Information:\n>>\nHTML title attribute\n(W3Schools)\nMenu Item Inline Attribute\nThis setting can be used to add preferred style attributes to the\n<li>\nelement.\nInput:\nFront-end view:\nOuter <li> Inline Attribute\nThis setting can be used to add preferred style attributes to the\n<a>\nelement.\nInput:\nFront-end view:\nAdditional Information:\n>>\nHTML inline CSS\n(W3Schools)\nMenu Item CSS Class\nThis setting can be used to add a preferred CSS class to the\n<a>\nelement.\nInput:\nFront-end view:\nOuter <li> CSS Class\nThis setting can be used to add a preferred CSS class to the\n<li>\nelement.\nInput:\nFront-end and HTML view:\nAdditional Checkboxes\nOpen in a new window\n– Indicates whether the link opens in a new browser tab.\nAdd rel=\"nofollow\"\n– Indicates whether search engines should follow the link. This option is useful when the linked page is not ready or is in a staging environment.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12088607010/original/ADWuEhm8B5Li7FJwMR1FCR9bzOsSFq82TA.png?1612908769",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12080492140/original/zw4-X9-O8lKAV-HPcv4UaQRagy506wYO_Q.png?1595950872",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12080492272/original/4LK4Fnh1LgdUoKjziKrxhV0-GTD8IfXW9Q.png?1595951043",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12080492514/original/hAGqbGfhYas9iyko3B4UrO8vetxZx_ioTQ.png?1595951432",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12080492653/original/ZE0Od1aUKIgt2B56r-7-P_PMyieoHx8ogg.png?1595951615",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12080493307/original/oYx21I9_Z_VXNLsPwJMZSa3Tw1SHchZomA.png?1595952529",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12080493298/original/6aJmUctjBEslZbPo4MFW30lx95GX-iQD5g.png?1595952510",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12080493501/original/QOmPXfnhqJe0356jOv_k1-wntoVTuJQnyw.png?1595952871",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12080493515/original/egXsYpdU_FSwtcZ8cZTIWI_S1Alk2WGj8A.png?1595952893",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12080493660/original/K9odJIGh9FKBG1POPwJ7rcMaEhppXImRZQ.png?1595953057",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12080493639/original/GvSIO6PuS4da7xwJoyZO-ra3-HqYLY0pcQ.png?1595953034",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12080493792/original/G0rh-SnQtMsm_cLWER52vIki9Fcr8sMuDw.png?1595953213",
+      "alt": ""
+    }
+  ],
+  "content_hash": "c4d2cd3ec398bd9b3cc0747ce3d1456ff3b24ef14afca5dec506e90124c11c9e",
+  "fetched_at": "2026-10-19T01:31:48.657639+00:00"
+}

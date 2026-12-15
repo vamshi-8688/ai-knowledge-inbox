@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000095727-php-code-snippet-to-declare-a-variable-and-fetch-data-for-the-currently-logged-in-user",
+  "title": "PHP Code Snippet to Declare a Variable and Fetch Data for the Currently Logged-in User",
+  "text": "PHP Code Snippet to Declare a Variable and Fetch Data for the Currently Logged-in User\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000095727\nThis PHP snippet retrieves the currently logged-in user's information and stores it in a variable for later use.\nThe example uses the user's session cookie to retrieve the associated member record and assigns the returned data to the\n$loggedInUser\nvariable.\n<?php\n// Declare variable for the currently logged-in user\n$loggedInUser = getUser($_COOKIE['userid'], $w);\n?>",
+  "images": [],
+  "content_hash": "17272ff2e265ced35abbd245616596b954d93a1b2f5969564018977aa6df6e0a",
+  "fetched_at": "2026-10-19T02:19:21.068411+00:00"
+}

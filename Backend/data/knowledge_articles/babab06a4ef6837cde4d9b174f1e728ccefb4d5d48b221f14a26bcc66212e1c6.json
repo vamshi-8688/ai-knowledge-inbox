@@ -1,0 +1,37 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000101323-google-analytics-4-tracking-membership-plan-sign-ups-using-key-events-conversions-",
+  "title": "Google Analytics 4: Tracking Membership Plan Sign-Ups Using Key Events (Conversions)",
+  "text": "Google Analytics 4: Tracking Membership Plan Sign-Ups Using Key Events (Conversions)\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000101323\nUnderstanding user interactions, such as sign-ups for different membership plans, is crucial for assessing website performance and optimizing user engagement. Integrating BD websites with Google Analytics 4 (GA4) enables effective tracking of membership plan sign-ups. Here’s a detailed guide on how to set up this tracking.\nPart 1: Set Up Tracking on The Brilliant Directories Website\n1. Create a New Custom Widget\nBegin by accessing the BD website dashboard and creating\na new custom widget\n.\n2. Name the Widget\nAssign a simple nickname to the widget, such as \"Track Sign Ups - Membership Plan Name,\" to facilitate identification.\n3. Insert the Tracking Code\nPaste the following code into the widget’s code area on the HTML tab:\n<script>\ngtag(\"event\", \"bronze_plan_sign_up\", {\nmethod: \"sign_up\"\n});\n</script>\nThis code configures a custom event in GA4 to be triggered whenever a sign-up for the specified membership plan occurs.\nIMPORTANT:\nReplace\nbronze_plan_sign_up\nwith the name of the membership plan you're tracking.\nNO SPACES\nNO SYMBOLS\nUSE UNDERSCORES _\nIf there are any spaces or symbols, the tracking will not work\nExample change:\npremium_plan_sign_up\n4. Save Changes\nEnsure that the widget is saved to apply the changes.\n5. Edit the Membership Plan\nGo to Finance > Membership Plans, edit the plan that will have the tracking code, find the \"Successful Sign Up / Upgrade Conversion Tracking Code Widget\" setting in the first tab of the page, and select the widget created for the tracking code.\nPart 2: Set Up Key Event to Track in Google Analytics 4 (GA4)\n1. Copy the Event Name\nUse the exact event name from the inserted code, for example,\nbronze_plan_sign_up\n.\n2. Access GA4 Admin Settings\nNavigate to Google Analytics for the website and click on the ADMIN blue icon located at the bottom-left of the page.\n3. Navigate to Key Events\nFind the\nDATA DISPLAY\nsection in the sidebar, and click on\nKEY EVENTS\n.\n4. Create a New Key Event\nClick on\nNEW KEY EVENT\nand enter the copied event name, such as\nbronze_plan_sign_up\nIMPORTANT:\nThe KEY EVENT name\nMUST MATCH EXACTLY\nthe event name defined in the tracking code in the widget.\n5. Save the Key Event\nClick\nSAVE\nto finalize the event setup.\nEvents can be viewed under Reports > User Engagement & Retention > Events.\nAfter adding a new event in GA4, it typically takes about 24 to 48 hours for the event to appear in the Events report. This delay is due to the time required for data processing and reporting updates within Google Analytics 4.\nTo see the new event sooner, checking the\nRealtime\nreport might provide immediate insights, though the full data and detailed reports will still be updated within the 24 to 48-hour time-frame.\nWith the tracking for membership plan sign-ups configured, monitoring these events directly in Google Analytics 4 becomes possible.\nFor different membership plans, the process can be repeated with unique event names for each plan.\nBy following these instructions, valuable insights into user engagement with various membership plans can be obtained, enabling data-driven decisions to enhance website performance.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12148743078/original/bpdL5LCboAVrGZgl2LmjCJlIFWLljaZfrg.png?1725062677",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12148742999/original/5pCVyKOjF3yl9vN15mjM2scZw90OArgLRw.png?1725062251",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12148820759/original/suivIPUBiI35k9wC78HrGteiulJcDFC4EA.png?1725296532",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12148820713/original/pDX0ik24Qa2waWihMlOR0pzC-yn3H1Da8Q.png?1725296483",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12148820889/original/KK1jIYWeptny-jJYPdNsZYbv1ZLj5WMXPA.png?1725296729",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12148743185/original/nNXjuLvGPWwxN-jvH7Cdryd4CzLFuNp-kQ.png?1725063221",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12148743261/original/RGk_9bbohR5hNxdwH_RfZGraFc-chOCEqw.png?1725063793",
+      "alt": ""
+    }
+  ],
+  "content_hash": "3cab35cb063fd751879661c3480df6a03dc34715984d9a25a6b80f887f0d8998",
+  "fetched_at": "2026-10-19T02:21:49.815297+00:00"
+}

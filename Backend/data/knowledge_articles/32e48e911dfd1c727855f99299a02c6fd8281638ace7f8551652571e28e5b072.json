@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000089580-how-to-preselect-a-top-level-category-homepage-search-box",
+  "title": "How to Preselect a Top Level Category - Homepage Search Box",
+  "text": "How to Preselect a Top Level Category - Homepage Search Box\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000089580\nWhen using a homepage search module that allows visitors to select a Top-Level Category, the category field is empty by default and displays the placeholder text\n\"Select an option.\"\nDepending on the website, automatically selecting a default Top-Level Category can improve the user experience by highlighting the most commonly used category.\nThis can be accomplished with the following JavaScript.\nStep 1: Add the JavaScript\nAdd the following code:\nCopy\n$\n(\ndocument\n)\n.\nready(\nfunction\n() {\nselect2OnFormClick\n();\nsetTimeout\n(\nfunction\n() {\nvar\nsetId\n=\n2\n;\n$\n(\n\"#sid\"\n)\n.\nval(\nsetId\n);\n$\n(\n\"#sid\"\n)\n.\ntrigger(\n\"change\"\n);\n    },\n1000\n);\n});\nReplace the value\n2\nwith the ID of the Top-Level Category that should be selected by default.\nStep 2: Add the Code to the Homepage\nPaste the JavaScript into the\nFooter JavaScript\nfield for the Homepage.\nStep 3: Specify the Category ID\nUpdate the following line in the code:\nCopy\nvar\nsetId\n=\n2\n;\nReplace\n2\nwith the ID of the desired Top-Level Category.\nThe Category ID can be found on the\nMember Categories\npage.\nStep 4: Save the Changes\nSave the Homepage settings.\nSave the change:\nThe homepage search box will now automatically preselect the specified Top-Level Category.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12113771995/original/05xB7RGDTybUuo6WvXB35P6mtqXFdO-9cQ.png?1661873855",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12113772813/original/zzbBqlm0LypRH9ZYWZV_rbhkB_K4Pr8EWg.png?1661874586",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12113772900/original/pKjdhehpfB2q7hf2UnQd_KoEuE71J0C-tA.png?1661874683",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12113773157/original/ISBBjuaOKP9cLiTNEEHR1OCxTw2rvcnWrg.png?1661874880",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12113773227/original/6FdUCLCGypU2wIJaNy798BqFNw1V8r7zEg.png?1661874966",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12113773299/original/oZWtuybX0H8Z2qgH40DOBaNwu0r_hvy8xw.png?1661875057",
+      "alt": ""
+    }
+  ],
+  "content_hash": "e5326f1e174516a04f5e0f9086150a842f5fea71053b1cb6113c128ed6cfd613",
+  "fetched_at": "2026-10-19T01:47:26.398589+00:00"
+}

@@ -1,0 +1,109 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000021982-how-to-verify-a-listing",
+  "title": "How to Verify a Listing",
+  "text": "How to Verify a Listing\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000021982\nOverview\nThe\nVerified Listing feature allows\nadministrators to manually verify\nmember listings. Once verified, a badge\nappears on the member's public profile,\nindicating to site visitors that the\nlisting has been reviewed and verified\nby the site administrator.\nA\ndefault checkmark badge\nis displayed on\nverified profiles. When a site\nvisitor hovers over the\nbadge, a message confirms that the\nlisting is verified.\n⚠ NOTE — Verification Is Always Manual\n: The system does not verify members automatically. Regardless of whether a member submits a verification form, the verified status is only applied when an administrator manually sets the member to Verified via the Quick Edit module. The form submission is a request, it does not trigger automatic verification.\nPart 1 — Enable the Verify Listing Option on a Membership Plan\nThe Verify Listing option must be enabled on a Membership Plan before members on that plan can see or submit a verification request from their dashboard.\nNavigation Path:\nAdmin Dashboard » Finance » Membership Plans » Member's Dashboard\nTo enable the setting:\nNavigate to\nFinance » Membership Plans\nin the admin dashboard.\nClick\nEdit\non the target Membership Plan.\nSearch for\n\"Verify Listing\"\nwithin the plan settings.\nEnable the option and save the plan.\nOnce enabled, members on that plan will see the verification link and form within their member dashboard.\n⚠ NOTE — Setting Is Per Membership Plan:\nThe Verify Listing option must be enabled independently on each Membership Plan where it is required. Enabling it on one plan does not affect any other plans.\nPart 2 — Member Form Submission\nAfter the Verify Listing option is enabled on their plan, the member can access the Listing - Verify Account form from their member dashboard and submit it to request verification.\nOnce submitted, a confirmation message is displayed in the member dashboard.\nEditing the Form Submission Text Labels\nThe text displayed in the post-submission confirmation message can be edited under\nSettings » Text Labels\n. The following three labels control this message:\nLabel Name\nDescription\nVerification Info Submitted\nThe title or heading displayed after the form is submitted.\nVerification Paragraph 1\nThe first paragraph of the post-submission message.\nVerification Paragraph 2\nThe second paragraph of the post-submission message.\nReference:\nSettings » Text Labels\n:\nVerification Info Submitted\n:\nVerification Paragraph 1:\nVerification Paragraph 2:\nViewing Form Submissions\nSubmitted verification requests are stored in the Forms Inbox and can be reviewed by the administrator before a verification decision is made.\nReference:\nEmails » Forms Inbox\nCustomizing the Verification Form Fields\nThe default fields on the Listing - Verify Account form can be edited or extended through the Form Manager.\nTo customize the form:\nNavigate to\nToolbox » Form Manager\n.\nLocate the\nListing - Verify Account\nform.\nClick\nActions » Customize\n.\nEdit existing fields or add new ones as required.\nPart 3 — Apply Verified Status to a Member\nAfter reviewing a member's form submission, the administrator manually applies the verified status to the member's listing.\nNavigation Path:\nAdmin Dashboard » My Members » Search Members » Actions » Quick Edit » Listing Settings Tab\nTo verify a member listing:\nNavigate to\nMy Members » Search Members\n.\nLocate the target member in the results table.\nClick\nActions » Quick Edit\nfor that member's record.\nNavigate to the\nListing Settings\ntab within the Quick Edit module.\nLocate the\nVerified Member?\nsetting.\nSet the value to\nVerified\n.\nSave the change.\nPost-Verification Message Displayed to the Member\nOnce the administrator has set the member to Verified, a confirmation message is displayed to the member within their dashboard.\nThe text displayed in the post-verification confirmation message can be edited under Settings » Text Labels. The following three labels control this message:\nLabel Name\nDescription\nVerified Title Label\nThe heading displayed in the verified confirmation message.\nVerified Paragraph 1 Label\nThe first paragraph of the verified confirmation message.\nVerified Paragraph 2 Label\nThe second paragraph of the verified confirmation message.\nReference\n:\nSettings » Text Labels\n:\nVerified Title Label\n:\nVerified Paragraph 1 Label\n:\nVerified Paragraph 2 Label\n:\nPart 4 — Send the Verified Confirmation Email\nOnce the member has been set to Verified in the Quick Edit module, the administrator can notify the member by sending the built-in verified confirmation email.\nThe email template to use is:\nbusiness-listing-verified\nThis template can be customized within the email templates settings before sending.\nPart 5 — Customization Options\nCustom Verified Badges\nThe default verified checkmark badge can be replaced with a custom icon to match the visual style of the site.\nNavigation Path:\nAdmin Dashboard » Settings » General Settings » Brand Images » Verified Member Icon\nUpload the replacement icon at the path above.\nCustomize the Verify Form URL\nThe URL path where members access the verification form can be changed from its default value.\nNavigation Path:\nAdmin Dashboard » Settings » Advanced Settings\nThe setting name is\nMember Verify URL\n. System variable:\ndefault_verify_url\nThe value entered in this field controls the portion of the URL that appears when a member navigates to the verification form from within their dashboard. The default value is\npromote/verify\n.\nVerified Badge Widget — Search Results\nThe verified badge displayed in member search results is controlled by the\nBootstrap Theme - Member Verified Badge\nwidget. The badge layout, icon, and text are all editable through this widget and its associated text labels.\nReference:\nHow To Customize a Widget\nText Labels Controlling the Search Results Badge\nTwo text labels control the content of the verified badge in search results:\n#\nLabel Name\nSystem Variable\nControls\n1\nSearch Results Verified Member Icon\nsearch_results_verified_member_icon\nThe icon displayed in the badge.\n2\nSearch Results Verified Member\nsearch_results_verified_member\nThe text displayed in the badge.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12170364495/original/PyMkj6f2Sh80qgMhYg3wHTF4eM0zgbHuGw.png?1762873707",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105985133/original/FPsRWYffn8vQAYOpnsTfuoEQDwj3XswB3g.png?1646686994",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169320516/original/xXIK3TATeYZhglr5qVtfVb-OwSsPrn8oUw.png?1761064274",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105985797/original/tktfsRPwZ4z64liLMaBY3n76-tjKXD646w.png?1646687830",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153428118/original/Qxkfe3AtNQrjUO4RxrvLwrJWU2R_trbydQ.png?1733236095",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153428816/original/rDGUo2o3DrVLOHsQopISHE6qnM7BOMcXmQ.png?1733236586",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153429026/original/7tkEGzrUPqUyPBZKFTp-jEOWC54_88DmkQ.png?1733236708",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153429056/original/AGvfsOPy_hXgOiyHkB0dreDD-NX3VZi3wA.png?1733236752",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169321309/original/ANxLrpIxdINr4DEiKUa0ixNneV1zEiXsBg.png?1761064959",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169321654/original/Dz871yFRzTGek7t-zt1FmdG2AdBwiTXQ_Q.png?1761065206",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153428592/original/qOdf0r57KWSSJagcwZp0DbfotfqJ2ZvjaA.jpeg?1733236380",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181027215/original/CT7cFq28WSbqutVON56waabxCXR0tZk1nQ.png?1782399796",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12164946471/original/gcLhYqUnXCRos8IwpqP-ZlmQ1QBlO1GsEg.png?1753662816",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153429712/original/p5kfaxVdnNynND4KSEknLQ9uFiIroH3Q-g.png?1733237298",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153429884/original/7c_xXQoBwNlJJdPB2Q8VZCryr19z-3_t0g.png?1733237417",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153429960/original/DeU5BXNCgbK6f-Fa2VTR3xhkqWREogKJag.png?1733237487",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12153429983/original/TnKLvXzKdEwr_eKBEJX92WkKkeJMegnDOA.png?1733237513",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169321928/original/wWU53V3wE8IWtb-Vve2T-GIAMKy4WvzIpQ.png?1761065395",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12169322075/original/D-dOIMLksJeYkEoh9XG01aeZ9nftPzRacQ.png?1761065506",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12128971776/original/eeD5ZqDy2DlJDjcQdaK12nYFPT_dxKE4jA.png?1690418062",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12164946478/original/OpM7Z1zzTQwVUcRd8jtGl8j3xHI_60Px9g.png?1753662858",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12170367133/original/Fc2_JDyPQebvLALcA3AsWk8HaqtO6ffJYQ.png?1762875755",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12170368761/original/b02Q-7q-oKxUSeJdlPyRny3B1eqpIFQoUg.png?1762877449",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12170368874/original/TST4JfrBIVkT1WgjBf1IMU2ZEs1kV8Ybng.png?1762877588",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12170368898/original/KGEs_qiW702rG-P3YNBgmSqRiSTvcr-IZA.png?1762877616",
+      "alt": ""
+    }
+  ],
+  "content_hash": "d4d9966dd7855eb479a36972ac9fdac46f00abba9c566b20be35a21bbcdb1bd4",
+  "fetched_at": "2026-10-19T01:22:47.749571+00:00"
+}

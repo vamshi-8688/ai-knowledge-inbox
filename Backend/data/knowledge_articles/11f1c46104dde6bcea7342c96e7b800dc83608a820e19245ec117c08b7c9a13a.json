@@ -1,0 +1,37 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000077983-edit-checkout-pages-add-edit-remove-input-fields",
+  "title": "Edit Checkout Pages: Add, Edit & Remove Input Fields",
+  "text": "Edit Checkout Pages: Add, Edit & Remove Input Fields\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000077983\nOverview\nWe do not recommend removing default fields from checkout pages because it may cause issues with member sign-ups and payment gateway requirements.\nThe sign-up forms must first be customized before fields can be added or removed. Go to\nToolbox » Form Manager.\nThe form that needs to be customized depends on the payment gateway used. These can be On-site (Integrated) and Off-site (Hosted) payment gateways. The article:\nSupported Payment Gateways\nwill help to determine which payment gateway is being used. Review the \"Type of Gateway\".\nExample\nForms to Edit Based on Gateway Type:\nIf the type of gateway is On-Site, edit the following forms:\nsignup_free\nwhmcs_signup_paid\nIf the type of gateway is Off-Site,  edit the following forms:\nsignup_free\nwhmcs_signup_external\nNote:\nWe recommend hiding the field instead of removing it completely (Step 6 below).\nTo learn more about form fields, see this article:\nIn-Depth Look Into Form Fields And Their Settings\nAdding the \"First Name\" Field\nBy default, paid signups won't have a first name field. Members can add that information in the Contact Details form.\nHowever, if for some reason it needs to be added, then a new field can be created and must use the database variable \"\nmember_first_name\n\", like the example below:\nNote: Do not use the variable\n\"first_name\"\nbecause it is already used in the 'Card Name' field and it will cause issues. The correct one to use is\n\"member_first_name\"\n.\nWhen the field is added, it will look like this:\nTo add the First Name on the\nMember - Sign Up - Free\nform, you can use\nfirst_name\nas used in the\nListing - Contact Details - Member Form\n.\nSaving Billing Address in Member Profiles\nThere is an advanced setting called \"\nsave_user_data_billing_information\n\" that will allow to use the billing address information entered during the signup process as the member's profile address as well.\nThe only exception would be the missing first_name in paid signup forms.\nThis field can be added by following the instructions above:\nAdding the \"First Name\" field\n.\nEditing the Countries\nCountries can be restricted on checkout pages\nIf the website will only be for people in the US, then enable the United States only as a \"Featured or Active Country\" and set all other countries to \"Not Active\". That will cause that only the United States will display as an option in the form:\nRelated Articles About the Country Field\nAdding/Removing Countries from the Dropdown List\nHow to Translate Country Names\nHow to Include a Free Trial Period\nThis is an add-on that can be purchased directly on Brilliant Directories\nwebsite\n.\nFind more information in this article:\nFree Trial Period Add-On\nHow to Enable Coupon/Promo Codes\nThis is an add-on that can be purchased directly on Brilliant Directories\nwebsite.\nFind more information on this article:\nHow To Set up Coupon Codes (Promo Codes)\nMore About Editing Sign Up Pages\nOverview Article\nHow to Edit Titles, Text & Language On Sign Up Pages\nHow To Add a Sidebar to Sign Up Pages",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089144170/original/sYEbnE8pZMQnEy3yxnSm_uaeodLJSxU-6A.png?1614036860",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12103463911/original/TWKwHIdEbQ9a5L8LIaijTKZCN_Oxz-9iFQ.png?1641907477",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12103464028/original/Es-94Pah0liECfq9vZvN8lQEjWG2HmbLBg.png?1641907601",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12103464045/original/S6op7CxdkIdjJrfKz80-tBAdLbs5u1XeUQ.png?1641907637",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089144194/original/nZpmB24JhBVkSrJGKTm0kN7AJwFaE1H_Dg.png?1614036907",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089776987/original/ldRrf_8jPC23P87JWIBYFv8PtpD3J4Z1rg.png?1615308541",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089144192/original/ieBbdVAtmF2wfJLaFvWP-0IDFW3TyE_0rA.png?1614036906",
+      "alt": ""
+    }
+  ],
+  "content_hash": "be4ab3a5713f89a009b93b00833af0b087bcb9f6b570dfa549def964543ea8af",
+  "fetched_at": "2026-10-19T01:41:20.127640+00:00"
+}

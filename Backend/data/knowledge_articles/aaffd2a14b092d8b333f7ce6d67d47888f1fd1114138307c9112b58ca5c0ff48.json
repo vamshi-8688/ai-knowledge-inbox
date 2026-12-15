@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000101331-how-to-optimize-the-bandwidth-usage-of-a-site",
+  "title": "How to Optimize the Bandwidth Usage of a Site",
+  "text": "How to Optimize the Bandwidth Usage of a Site\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000101331\nHow to Optimize the Bandwidth Usage of a Site\nHigh bandwidth usage can affect website performance and can require additional capacity. The tools below help measure traffic and reduce unnecessary transfer.\nViewing Bandwidth Usage\nDomain Manager\nOpen\nSettings > Domain Manager > Usage\nfor the current usage summary. The displayed limit includes the website license and any capacity purchased through the\nVIP Add-Ons Club\nor\nBandwidth Boost Add-Ons\n.\nThe Usage tab compares current consumption with the website’s plan limits.\ncPanel\nOpen\nDeveloper Hub > cPanel Dashboard\n, then select\nBandwidth\nunder Metrics. cPanel includes historical totals and separates traffic such as HTTP, FTP, IMAP, POP3, and SMTP.\nAWStats\nAWStats identifies traffic sources and the bandwidth each source consumed. See\nIdentifying Sources of Bandwidth Usage with AWStats\n.\nGeneral Strategies\nSet Up Cloudflare\nCloudflare can cache static files and filter unwanted traffic, reducing requests to the origin server. See\nConnecting a Site to Cloudflare\n.\nOptimize Images\nImageKit can resize and optimize images for the requesting device. See\nUse a Content Delivery Network for Images\n.\nRemove Unneeded Screenshot Previews\nDisable screenshot previews in admin areas where they are not useful, including Dashboard, Web Page Builder, Edit Post Settings, Form Manager, and Domain Manager.\nAddress Specific Traffic Sources\nUse AWStats before blocking traffic. For sites using Cloudflare, its\nWAF custom rules\ncan restrict selected countries or request patterns. Other sites can use the\nBlock Traffic by Country\ntool.\nRestore the default crawler rules or add deliberate custom rules through the\nrobots.txt documentation\n. Blocking legitimate search crawlers can reduce indexing.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12185668551/original/mTOt576FMgjIQ4_oz3gJLDCTkWNFDJ0HQA.png?1790182305",
+      "alt": "Usage tab with the member, bandwidth, storage, and daily email allowances marked"
+    }
+  ],
+  "content_hash": "fcbe2b970bbb1d55228713c35df0e822e87e254a7b6bad50b6f9a1e45fe12a53",
+  "fetched_at": "2026-10-19T02:21:53.908478+00:00"
+}

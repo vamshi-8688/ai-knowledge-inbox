@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000077984-edit-checkout-pages-titles-text-language",
+  "title": "Edit Checkout Pages: Titles, Text & Language",
+  "text": "Edit Checkout Pages: Titles, Text & Language\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000077984\nOverview\nAll the default text and language on checkout pages are\nText Labels\nand can be edited by clicking on the left sidebar (Text Labels icon). There is no need to edit any HTML code.\nIt will highlight all text labels in yellow. To edit them, click on the variable name.\nFor example, instead of clicking on \"Enter Email\", click on \"enter_email_placeholder\"\nThe part of the H1 title\n\"Create Profile: Premium\"\ncan be edited in the text label \"listing\" and the rest of the title, in the Finance » Membership Plans section.\nIt is stored in this widget \"Bootstrap Theme - Signup Page - H1 Title\".\nNote:\nWe do not recommend editing the widget. It is better to use the text labels instead.\nRegarding the \"Save % with this option\" label:\nThe percentage can be removed by leaving this text label empty:\nIt is also possible to remove the entire section:\nBy leaving these two text labels blank:\nsave_label_billing\nand\nper_year_option_billing\nThere might be some text labels that are not highlighted, like the card number, expiration date, and the security code.\nTo edit these three labels, follow the steps shown in the image below:\nMore About Editing Sign Up Pages\nOverview Article\nHow to Add, Edit and Remove Input Fields on Sign Up Pages\nHow To Add a Sidebar to Sign Up Pages",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089795622/original/6SYT9DEGKnVzhVahi1b9xvscFG1M-2twLg.png?1615342779",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089795321/original/bsF_VzbtvVU5gwN6CTC7sCoQtZN5Ivv6TA.png?1615341812",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089144110/original/VJt_2TPQEngW4av37ch4MqCZfZquvhjGqA.jpeg?1614036726",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089795336/original/NvvP-lonpw8mDsaF1822xw-spLooD9jehw.png?1615341860",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089795353/original/G7ZwlfX3ct1yN0bbkuZfuzTIRjIpz7dNsw.png?1615341944",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12089795396/original/eD4_OT6rNzK9Lw-tGsV78olLJZmrlSC5Qw.png?1615342105",
+      "alt": ""
+    }
+  ],
+  "content_hash": "e46d04e6a6b8bee330419324e66a899023123cc11c8e2150efe22bf353623c58",
+  "fetched_at": "2026-10-19T01:41:22.403462+00:00"
+}

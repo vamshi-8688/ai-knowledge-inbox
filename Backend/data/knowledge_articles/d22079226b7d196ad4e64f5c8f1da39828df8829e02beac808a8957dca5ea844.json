@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000077042-how-to-enable-paste-plain-text-option-in-froala-wysiwyg-html-editor",
+  "title": "How To Enable Paste Plain Text Option In Froala WYSIWYG HTML Editor",
+  "text": "How To Enable Paste Plain Text Option In Froala WYSIWYG HTML Editor\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000077042\nIn order to activate the Paste Plain Text Option in the Froala WYSIWYG HTML Editor navigate to Settings >> Advanced Settings:\nFroala Plain Paste\nSystem Variable:\nfroala_plain_paste\nBy default this setting is turned off, when this option is enabled, the Froala WYSIWYG HTML Editor filters the pasted content and keeps only plain text by removing all its rich formatting.\nThe advanced setting\nfroala_plain_paste\nwill impact the following classes:\n.froala\n.froala-editor\n.froala-editor-admin\n.froala-editor-user-upload\nBy default it's active for:\n.chat-froala\n.text-only-froala",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12164647452/original/NkrJMzCwejeEc5jX8oTeLPjaqsmAEPpqYA.png?1753161459",
+      "alt": ""
+    }
+  ],
+  "content_hash": "b1b4eb133686be11677b23adfa64bb60f0562c594d35d64860938f666351b992",
+  "fetched_at": "2026-10-19T01:40:51.819456+00:00"
+}

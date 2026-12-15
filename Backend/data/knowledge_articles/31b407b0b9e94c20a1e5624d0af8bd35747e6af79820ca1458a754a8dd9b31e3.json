@@ -1,0 +1,41 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000649894-what-does-each-ticket-status-mean",
+  "title": "What Does Each Ticket Status Mean",
+  "text": "What Does Each Ticket Status Mean\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000649894\nIn the\nMy Support Tickets\nmodule, each ticket includes a\nStatus\nlabel so it’s easy to see where the request stands at a glance.\nUse the\nAll Statuses\ndropdown above the ticket list to filter by status and quickly focus on the tickets that matter right now.\nOpen\nIn Progress\nResponded\nResolved\nClosed\nOpen\nYour ticket has been sent, and is currently being worked on.\nIn Progress\nThis status is placed on a ticket when the development team is working on the resolution to what was reported in the ticket.\nResponded\nOur support team has replied with a resolution or follow up questions.\nResolved\nOnce a ticket is marked\nResolved\n, the issue is considered ready to close out. If anything is still pending, reply to the ticket and it will automatically reopen; after 48 hours in\nResolved\n, the ticket will move to\nClosed\n.\nClosed\nThe original issues that was submitted has been resolved and the ticket closed.\nPending\nPending\nmeans the ticket is currently on hold while additional information or next steps are needed before it can move forward.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174887591/original/g-D4OjOqfUM6-Pl7JhZ9Cahy_XCQvrvD1g.png?1771466322",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174888087/original/ZJK74-rq-cZ0dU9-AHrveKQaQxTEAO3RDQ.png?1771467551",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174887772/original/PAoe5u_dx5lLEcau91sL9Sf2gCVUZOo-5w.png?1771466862",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174887823/original/zRofBGkZGA8MpiV6XLs7UJTn0Da-JTYqQQ.png?1771467010",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174887808/original/NdwOu56LesyePHwI7-hgvhpXafj7m2ArHw.png?1771466921",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174887799/original/JdeDZASMAaRqQKJearnyR4aTCx8tll_eYQ.png?1771466906",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174887801/original/X9fF02eC_UaLGDc-ijpCULSd3A2FdVK03Q.png?1771466911",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12174887775/original/9vlMThQdrmg8n7DWICYCeyVpXJDAJlA29w.png?1771466873",
+      "alt": ""
+    }
+  ],
+  "content_hash": "7fcdcb98e4c5cd4ccd2f9ff2ab4f5013c1268706bfbba1657cc25e9c5c64efbc",
+  "fetched_at": "2026-10-19T01:18:09.510927+00:00"
+}

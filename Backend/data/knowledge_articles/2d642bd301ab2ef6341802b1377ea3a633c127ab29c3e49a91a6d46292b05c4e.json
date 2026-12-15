@@ -1,0 +1,29 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000046511-display-button-links-call-to-action",
+  "title": "Display Button Links - Call To Action",
+  "text": "Display Button Links - Call To Action\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000046511\nNavigate to\nSettings >> Design Settings >> Homepage >> Top Hero Section >> Search Box / Call to Action  >\nClick on\nSelect\nCall to Action.\nSelect the\nDisplay Button Links\noption:\nThis will activate the following fields:\nButton Text:\nAdd the text to be displayed. Example: Join Now\nButton URL:\nAdd the permalink that the button will link to. Example\n/join\nButton Class:\nChoose the type of button.\nThis is what a homepage looks like when using three buttons:\nImportant Note:\nThis section support classes like\nfontawesome\nclass, hence the preferred icons can be used as shown below:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12117399496/original/kQ7tjjTKSNvFkKPxj7q8rKyvy2Qq5jd0Ag.png?1668697531",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12117399521/original/IDZBKnKEtC6KR6_jtwIN8F2OBFXbpN1xTQ.png?1668697559",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12117399713/original/n_dslZH59RQ1xYJUyezeNXv7flZXYUwynw.png?1668697730",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12117399869/original/sRAC2wZ1V9-4duKChKqvH_XqfQtjheHsIg.png?1668697897",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12117399883/original/xEWrkB1-Iymm-7-P0Hq_WgU_D1udkHiojA.png?1668697914",
+      "alt": ""
+    }
+  ],
+  "content_hash": "dffcd89d12d11935ee84208d4f1ec80cd0e7b8d486e3ea0e9f29d202a567326f",
+  "fetched_at": "2026-10-19T01:28:40.716619+00:00"
+}

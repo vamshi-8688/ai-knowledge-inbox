@@ -1,0 +1,29 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000008504-block-an-ip-address-from-the-website",
+  "title": "Block An IP Address From The Website",
+  "text": "Block An IP Address From The Website\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000008504\nTo block an IP from the website, follow these steps:\nAccess the cPanel dashboard\nby navigating to\nDeveloper Hub - cPanel Dashboard\n:\n**Important Note:\nThe cPanel dashboard layout is continuously being updated, however, all the instructions presented in this article apply in the same way.\nWe recommend using the keyword search tool to find specific sections:\nSearch For \"IP Blocker\":\"\nEnter the IP address that needs to be blocked:\nAfter this process is complete, the IP Address entered should populate like this:\nIf the IP address is listed under \"\nCurrently-Blocked IP Addresses\n\" the IP has successfully been blocked from accessing the website.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180161839/original/GPt8g-wYD34fzOHf6H1iWvVMDb-oL4-qiQ.png?1781043360",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124667611/original/j2cBLGE3Ot1GnHg0NNnw2H0IZ2SEcERB9w.png?1682606108",
+      "alt": "image"
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180161877/original/34ZtMBhfzwPhOjgmdDFJAvHxuW6hdjFd8w.png?1781043416",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180162056/original/C2YYgvh2vHDROTIefRyZN7bjFJ_LWvANNg.png?1781043603",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12055082873/original/OXx-d1n24J7unhiewqimqo3P2CAx1-QkhQ.png?1565449761",
+      "alt": ""
+    }
+  ],
+  "content_hash": "d43e2eacf58f2e54dbdfc205194306188af79344e6e2a9cdd1d7e5b863b8f76f",
+  "fetched_at": "2026-10-19T01:21:17.169356+00:00"
+}

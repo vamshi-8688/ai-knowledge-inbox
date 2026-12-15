@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000008056-member-leads-lead-settings-additional-notifications-settings",
+  "title": "Member Leads » Lead Settings » Additional Notifications Settings",
+  "text": "Member Leads » Lead Settings » Additional Notifications Settings\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000008056\nTo configure the general\nAdditional Notifications\nsettings when using the default lead system (without the\nAuto Match Leads add-on\nenabled), navigate to: Interactions » Member Leads\n»\nLead Settings and click on \"\nAdditional Notifications\n\":\nThe\nAdditional Notifications\nsettings include two tabs:\nAdmin\n– Controls notifications sent to website administrators.\nVisitor\n– Controls notifications sent to the user who submits the lead form.\nThe\nVisitor\nrefers to the website user who submits a lead form.\nAvailable Settings In Additional Notifications\nAdmin:\nEmail Admin When Lead Submitted:\nEnable this setting to send an email notification to the configured admin email address whenever a lead is submitted on the website.\nAdmin Lead Submitted Template:\nChoose the email template that will be sent to administrators when\nEmail Admin When Lead Submitted\nis enabled.\nVisitor:\nEmail Visitor After Lead Submission:\nEnable this setting to automatically send an email to the visitor after they submit a lead.\nVisitor Email Template:\nChoose the email template sent to visitors when\nEmail Visitor After Lead Submission\nis enabled.\nCopy Admin On This Email?:\nEnable this option to send administrators a copy of the visitor notification email when\nEmail Visitor After Lead Submission\nis enabled.\nVisitor Email Variable:\nThis setting specifies the form field variable that stores the visitor’s email address.When\nEmail Visitor After Lead Submission\nis enabled, the selected visitor email template will be sent to the email address submitted in this field.\nThe default value is\nlead_email\n, and it is recommended to leave this setting unchanged for most websites.\nSettings In Additional Notifications for Custom Actions\nIf the\nAutomatic Lead Matching Add-On\nis active on the site the admin will be able to\ncreate custom lead actions\n.\nWhen a lead is submitted through a form that is not associated with a specific member (for example, the\n/getmatched\npage), all\nLead Submitted\nnotifications will be controlled by the\nMain Action\n.\nIf additional custom actions are configured, their\nLead Submitted\nnotification settings will only apply to direct leads submitted to members assigned to the membership plans selected for that action.\nThe affected membership plans can be configured in the\nGeneral Settings\ntab of the custom action.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12110615489/original/XtV2XBaX90v7k4gudA10is2a5J1cbFSLZw.png?1655819062",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12115889976/original/RgXLXN0FisqRCtcKGw6hi8he7klQ08eWVA.png?1665680324",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12115890008/original/BgS0evpIUNFVmCqjLUYqkI_VuXYnJwvsKw.png?1665680366",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12115890031/original/678hzgCapdO-yTyw77wa-Y27d0XiO4boOw.png?1665680419",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12110943717/original/_yRJ5WE5SYFjSc4jONca2SMqX0iRFkZIeA.png?1656435138",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12110940592/original/Sch-Y81rFYR8y9MyDUIBRkLO4A2rn2Z2LA.png?1656431616",
+      "alt": ""
+    }
+  ],
+  "content_hash": "bd8dfedbb92eb339de83bd1415e19c3f69308f0d470e237e42a22f2c536b7683",
+  "fetched_at": "2026-10-19T01:21:11.688013+00:00"
+}

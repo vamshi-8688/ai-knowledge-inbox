@@ -1,0 +1,25 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000079053-how-to-enable-full-width-homepage-content",
+  "title": "How to Enable Full-Width Homepage Content",
+  "text": "How to Enable Full-Width Homepage Content\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000079053\nIn order to display the\nHomepage Streaming Content\nfull-width please follow these steps:\n1. Navigate to My Content -> Web Page Builder:\n2. Search for the Homepage and click on Edit:\n3. Move to Page Options Tab on the sidebar and select the Full Screen Page Width option:\n4. Save the changes.\nThis is what the Homepage streaming content will look like after enabling this setting:",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181972707/original/s1ZjYZfaqSkqG32tf5N2UJF62XqP9rhC0Q.png?1783981316",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181972723/original/pjYKmbJnCWU6P911C7LqZMFwButHTKS3DA.png?1783981338",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181972740/original/yJcmKw5ltGcwrwv12ZjZnb0XF56FSV-RWQ.png?1783981368",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12124823238/original/pSSkVYzO0wT9mcXNwufHDh8_4cetDE75Ew.jpeg?1682979659",
+      "alt": ""
+    }
+  ],
+  "content_hash": "be1338594f29bf62a858e1c8be975c3d34533f8c360b70609d78d4fe7c78d2d5",
+  "fetched_at": "2026-10-19T01:42:50.841696+00:00"
+}

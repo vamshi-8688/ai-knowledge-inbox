@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000098735-settings-domain-manager-usage-and-storage-cleanup",
+  "title": "Settings » Domain Manager » Usage and Storage Cleanup",
+  "text": "Settings » Domain Manager » Usage and Storage Cleanup\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000098735\nThe\nUsage\ntab in\nSettings > Domain Manager\nshows how much of the website's plan is in use and provides a storage breakdown and cleanup tools.\nBefore starting\nThe administrator must have permission to view website resources. Download any export or backup files that must be retained before running cleanup.\nReview plan usage\nOpen\nSettings > Domain Manager > Usage\n.\nReview\nHow much of your plan you are using\n.\nClick\nRefresh\nto update the displayed figures.\nThe card includes members, the current month's bandwidth, and storage. A sent-email allowance appears where applicable; it can be daily or monthly depending on the site's email arrangement. Private-server administrators may also see\nServer usage\n. Use\nIncrease Limit\nbeside an allowance to review options for more capacity.\nThe Usage tab compares current consumption with the website’s plan limits.\nMeasure storage\nFind\nWhat is using your storage\n.\nClick\nMeasure\n.\nReview the returned breakdown before choosing a cleanup action.\nStorage measurement helps distinguish files, mail, and database use. A mailbox consuming space needs a different response from old export files.\nMeasure storage before choosing a cleanup action. The displayed figures are an example from an internal test website. The folder breakdown depends on the server; where it is unavailable, the panel says Folder detail is not available on this server and still reports the database and email totals.\nUse the cleanup tools\nAction\nWhat it removes\nDelete unused images\nImage files no longer referenced by members, posts, or listings.\nDelete old export files\nSaved CSV and spreadsheet export files. Download any files still needed first.\nDelete backup files\nBackup archives stored in the website account. Server-level backups are separate.\nCleanup permanently removes files.\nThe Domain Manager cannot undo these deletions. Read the selected action’s scope and retain any necessary files before confirming.\nSelect the cleanup action that matches the measured storage use.\nReview its confirmation message.\nConfirm only the intended deletion.\nWait for the action to finish.\nReview the refreshed storage measurement.\nThese cleanup controls are intended for the named file categories, rather than deleting member records, web pages, or database content. For high bandwidth use, see\nHow to Optimize the Bandwidth Usage of a Site\n. For mailbox storage, use\nMailboxes\n.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12185668551/original/mTOt576FMgjIQ4_oz3gJLDCTkWNFDJ0HQA.png?1790182305",
+      "alt": "Usage tab with the member, bandwidth, storage, and daily email allowances marked"
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12185668549/original/Y3JzwNvVATNtfx1Cfosg1iNqH4U7X2mxIw.png?1790182303",
+      "alt": "Storage breakdown with Measure and the Cleanup tools marked"
+    }
+  ],
+  "content_hash": "e11c9bedf2c005667ffbef659da8d20650cdb45ceb5e3806511744c12c5c1535",
+  "fetched_at": "2026-10-19T02:20:26.827913+00:00"
+}

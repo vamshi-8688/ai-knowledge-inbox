@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000083204-protect-the-login-page-from-iframe-embeds",
+  "title": "Protect the Login Page From iFrame Embeds",
+  "text": "Protect the Login Page From iFrame Embeds\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000083204\nThis Advanced Setting will protect the Login page (\n/login\n) from being called from an iframe that is not on the same domain name.\nThe purpose of this security setting is to prevent another website from embedding the website login form without proper authorization. We recommend enabling this setting as a security measure.\nHowever some sites have a custom integration where the login page is part of additional built-in functionality within another application, in which case we recommend disabling this setting and/or customizing the login widget to modify it for specific customizations.\nSystem Variable\n: protect_login_from_iframe",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12100362431/original/1InVuCY6iGvfl_HcHalcsBOrT7ieAToRBg.png?1635817182",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12164637827/original/zTy1KXpf1YsXFbtZPuJY2Jk07Lj8UqcV_w.png?1753131347",
+      "alt": ""
+    }
+  ],
+  "content_hash": "36d640be3e107c34e071b6511e12f34a1b4f2160a63448324b3535b8321b31c4",
+  "fetched_at": "2026-10-19T01:44:40.610549+00:00"
+}

@@ -1,0 +1,49 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000076758-how-to-customize-the-different-elements-of-seo-templates",
+  "title": "How to Customize The Different Elements of SEO Templates",
+  "text": "How to Customize The Different Elements of SEO Templates\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000076758\nOverview\nSites launch with default SEO templates that can be customized. The following elements are editable within an SEO template:\nH1\nH2\nMeta Title\nMeta Description\nMeta Keywords\nSocial Media\nAccessing an SEO Template\nNavigate to\nMy Content\n>\nSEO Templates\n.\nHover over\nActions\n, then click\nCustomize\n.\nIf the template has already been customized, it can instead be located and opened by clicking Edit.\nAbout Each Element\nH1\nThe main heading element of a page.\nH2\nA secondary heading element of a page.\nPage Content\nUsed to add additional content to the body of the page.\nCAUTION:\nThis option is only available for SEO templates #500 and #501. To add custom content to other search results pages, the recommended approach is converting them into static pages first. Further detail is available in the \"\nAdding SEO Content to a Specific Member Search Results Page — Turn Dynamic Pages into Static Pages\n\" and \"\nHow to Turn Posts and Post Categories Search Results Pages into Static Pages\n\" articles.\nSEO Settings\nUsed to edit SEO meta tags and Social Media Sharing details, and to add custom CSS to the specific template. Further detail is available in the \"\nHow To Edit The SEO Settings Of Dynamic (Search Results) Pages\n\" article.\nAdvanced Settings\nUsed to edit the SEO Page-Level CSS Styles, Page-Level HEAD Tags, and Page-Level Footer JavaScript.\nPage Details\nDisplays the information of the specific template.\nPage Options\nUsed to adjust display settings, such as hiding the header, footer, or banner ads, enable or disable advanced options, and add or edit breadcrumbs on Search Results SEO templates.\nDisabling or Deleting a Custom Template\nLocate the custom template.\nHover over\nActions\n.\nClick\nDisable\nor\nDelete\nto revert to the default template.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184692270/original/pyNHH2Hd__yXPzVaP3NMgig1AUrPME8C5g.jpeg?1788514037",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184692278/original/0dMYiz1biaI07oHEuX1MacKUNqv4x6ZjjA.jpeg?1788514046",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184692313/original/Xkbh48jSvXIYoUDsS4ep6NStqXAOFz9y0w.png?1788514092",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184692318/original/k29tIAuVAGn73ijx__VEVybr_o5_ECO5sA.png?1788514102",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184692320/original/x5zdOKszxzqcOY1dspFbIddzXFUiFGK7sA.png?1788514110",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184692366/original/Eg72-9GO1_qfITLjA8QDbZpbsjcKXzmySQ.jpeg?1788514226",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184692400/original/G-IFz3SR-8aWQgnSVbV3rVzKuAX0Llrzgw.png?1788514257",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184692407/original/y1-XP6-ghCRyEGsVSnD3FTntqnzuZ3Hexw.png?1788514272",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184692436/original/vPcrARtLotkSJRoby9t-60z9ERtURBHQag.jpeg?1788514303",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184692447/original/N9jW_vrU4Fv8e3rEGXay_ytR1unN-eI83w.png?1788514330",
+      "alt": ""
+    }
+  ],
+  "content_hash": "5ab33c547a26eb5ff28df1fa051ab7ee629d47e68179a916ae17682af6fced8a",
+  "fetched_at": "2026-10-19T01:40:38.144343+00:00"
+}

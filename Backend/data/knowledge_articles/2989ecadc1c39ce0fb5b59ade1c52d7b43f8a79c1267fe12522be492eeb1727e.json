@@ -1,0 +1,89 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000103064-top-sidebar-widgets",
+  "title": "Top Sidebar Widgets",
+  "text": "Top Sidebar Widgets\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000103064\nThis article highlights the top sidebar widgets frequently used across various site pages, including profile pages, search results, and post pages. It is designed to help site admins select the best widgets to enhance page sidebars and improve user experience.\nWhile it doesn't include every widget option available, it focuses on the most popular and effective choices.\nAdding Widgets to a Sidebar\nTo search for and add widgets to sidebars:\nGo to\nToolbox\nSelect\nSidebar Manager\nFind the desired sidebar and click \"\nEdit\n\"\nSearch\nfor the widget\nDrag and drop it into the sidebar\nSave\nThroughout this article, each widget is listed with its reference in the format\n[widget=...]\n. This is the widget's name — search for it in the Sidebar Manager to find and add it.\nMore information:\nSidebar Alignment:\nDesign Settings » Sidebar Alignment Options\nSidebar Manager Overview\n:\nToolbox » Sidebar Manager\nHow to Create a Sidebar\nUniversal Sidebar Widgets\nThese widgets can be added to any page and will retain their intended functionality.\nShare this Page\nDisplays social sharing buttons for the current page.\n[widget=Bootstrap Theme - Module - Social Share]\nJoin Our Community\nInvites users to get listed on the site.\n[widget=Bootstrap Theme - Module - Member Join Offer]\nJoin Newsletter\nAllows members and users to join the site's newsletter.\n[widget=Bootstrap Theme - Module - Newsletter Sign Up Form]\nSidebar Videos & Text Boxes\nEnhance the website sidebars with videos and custom text boxes to showcase important content, promotions, or helpful resources.\nVideo\nAdd videos to sidebars by creating a new widget and inserting the embed code:\nHow to Add a Video in a Sidebar\nText Box\nAdd a custom text box to sidebars by creating a new widget and inserting the text content:\nHow to Create a Text Box to Display Text in a Sidebar\nBanner Ads on Sidebars\nThe process of adding banners to any sidebar can be found here:\nAdding Banners to Sidebars\nGlobal Search Results\nThe default sidebar used on this page is\nGlobal Website Search\n.\nGlobal Search\nThis widget allows users to search more keywords across the entire site.\n[widget=Bootstrap Theme - Module - Global Website Search]\nMember Profiles\nThe default sidebar used on this page is the\nMember Profile Page\ndefault sidebar.\nContact Form\nThis widget allows users to contact the member.\n[widget=Bootstrap Theme - Module - Member Contact Form]\nRelated Searches\nThis widget shows related searches based on the member's information.\n[widget=Bootstrap Theme - Module - Member Related Searches]\nFacebook Feed\nWith this widget, the Facebook Feed streams all of the latest posts and updates from a specific Facebook account.\nOnly Facebook Company Pages or Fan Pages will stream content.\nMember Search Results\nThe default sidebar used on this page is the\nMember Search Result\ndefault sidebar.\nSearch Module\nThis widget finds members based on keywords and/or location.\n[widget=Bootstrap Theme - Search Module - Keyword_Location]\nRecent Reviews\nThis widget displays recent reviews left on member's profiles.\n[widget=Bootstrap Theme - Module - Recent Reviews]\nPost Search Results\nThe default sidebar used on this page is the\nPost\nSearch Result\nand some common widgets to use are:\nDynamic Sidebar Search\nThis widget will adapt to the selected Post Type and show relevant filter options accordingly\n[widget=Bootstrap Theme - Search Module - Dynamic Sidebar Search]\nPost Detail Page\nThe default sidebar used on this page is the\nPost\nSingle Page\nand some common widgets to use are:\nPosted By Author\nThis widget will show the author of the post along with options to contact or see the profile.\n[widget=Bootstrap Theme - Module - Posted by Author Snapshot]\nPost Location Map\nThis widget will display the location of the post.\n[widget=Bootstrap Theme - Module - Post Location Map]\nRelated Posts\nThis widget will display the related posts by category.\n[widget=Bootstrap Theme - Display - Related Posts by Category]\nNotes\nDynamic search modules and regular search modules can't be used on the same sidebar.\nCustom widgets can also be added, the functionality will depend on the custom code.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180303636/original/f-EhdMR16Np2ovUh6jErepZlW2pnUMoP4w.png?1781237902",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12155696204/original/T-rZ5DXUGAxYq5h6RqZAmzCcN1Ip8lmyKQ.gif?1737431893",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180303719/original/vckAPJVw_QXJshhfr72mQNR-EihRsi7SZA.png?1781238060",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180303820/original/rXDj4LDGpJu9rdAbPHY2ldLffTBb59YpQQ.png?1781238648",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180303823/original/qzijQ6DbOFc3xv6jcQG0zztNERPgLMdpdw.png?1781238707",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180303922/original/BBdC1u0htXn6RjP-x-3MDxdjQeXWZ8tHhg.png?1781239043",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12155676042/original/aeU9tMO7Mw4flg98TECcbN8ZdkvP-OTu3A.png?1737398008",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175004573/original/wc86GOeuuno589RUwkEgkch9OrpiSVmRIA.png?1771714704",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12155675407/original/2Fd6SNIXFHIjniMe2zdn7_OWwri9cqw_1w.png?1737397264",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12155696325/original/xGawjbtAGE8wIsOlkEC5tPHHY_EkIV9YDw.png?1737432086",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12156117352/original/StNGYvAtO2WtJwxbKkWUPpXdrlYAZrlGPA.png?1738111682",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12155743940/original/lYQzlq3wYHEhGIygnU9Hb7iNRBYfrkrfJQ.png?1737491946",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12155743656/original/PmJlZRij56rPHIbTJK_fr_VhuxVMfn-CDQ.png?1737491592",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12155743962/original/zQSzvIJESLw2O6ob1ec1-SgpkiyB7fUqhA.png?1737491968",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12155833293/original/vmGJrIPrWRLvqK-GV6uiD7s0ThxoqRCWkg.png?1737606979",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12155833317/original/_J7zoQjOuGHxRTQrQxcPvHqekRJatqQ_8g.png?1737607040",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12175004614/original/ivIJMfCucTj2QggKJtDj0DRpn9lncH32sA.png?1771714830",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12155833436/original/NXm2dv6_dYwMsrUlzYFhreV6rnfM1XTIMw.png?1737607453",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12155833447/original/1ONs9FpjQZveMUmY5WSWqbFhxtkp0tfY_A.png?1737607561",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12155833471/original/xwEieQ9xCkuZm_9NzkGqBtT67NVeBOpxVw.png?1737607645",
+      "alt": ""
+    }
+  ],
+  "content_hash": "5486ee0e18d259e7e2b6b9d68f9e5e98e9b54b372e21b658978855b92c7681f3",
+  "fetched_at": "2026-10-19T02:22:43.630906+00:00"
+}

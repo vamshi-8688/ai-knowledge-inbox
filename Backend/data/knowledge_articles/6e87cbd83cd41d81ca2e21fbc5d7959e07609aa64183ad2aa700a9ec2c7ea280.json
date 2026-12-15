@@ -1,0 +1,33 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000047142-webpage-builder-page-details-tab-page-options-tab",
+  "title": "Webpage Builder: Page Details Tab & Page Options Tab",
+  "text": "Webpage Builder: Page Details Tab & Page Options Tab\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000047142\nNavigate to My Content >> Web Page Builder >> then click \"\nEdit\n\" for the existing page or click the\nNew Web Page\nbutton to create a new web page:\nWithin the web page editor, the following options will be available in the sidebar:\nPage Details Tab\nThis section allows users to control key attributes of a page and update its accessibility or structure.\n1. Internal Nickname\nThis is an internal reference name for the page. It is not visible to users on the front end, but it helps with organization and searchability.\n2. Page Type\nSelect the type of page you are creating. Learn more about page types here:\nWhat Page Types Can I Use?\n3. Protect This Page?\nEnable this setting to restrict access to members only. This requires the\nMembers-Only\nadd-on.\nPage Options Tab\nUse this tab to customize the layout, visibility, and structure of the page using the following options.\n1. Show Sidebar\nChoose which sidebar to display on the page.\n2. Sidebar Position\nSet whether the sidebar appears on the left or right side of the page.\n3. Sidebar Position on Mobile Devices\nSet where the sidebar appears when the page is viewed on a phone:\nTop\n: the sidebar is shown above the page content.\nBottom\n: the sidebar is shown below the page content. This is the default.\nHide\n: the sidebar is not shown on phones.\nThis setting applies to screens narrower than 768 pixels. Tablets and phones turned sideways are usually wider than that, so they keep the desktop layout. Desktop screens are not affected.\n4. Display Settings\nCustomize the page’s appearance with these options:\nFull Screen Page Width\nExpands the page content to fill the entire width of the browser window, removing any margins.\nHide Banner Ad Modules\nRemoves any banner advertisements that would normally display on the page.\nHide Header\nHides the entire header section of the website on this specific page.\nHide Footer\nPrevents the footer from appearing at the bottom of the page.\nHide Top Header Menu\nRemoves the top navigation menu from the page.\nHide Main Menu\nHides the main navigation menu that is typically displayed at the top of the site.\nClick-Enlarge Images\nAllows users to click images to view a larger version in a pop-up window.\n5. Advanced Options\nThese options provide more advanced control of the web page, such as search engine indexing and stylesheet behavior.\nApply NoIndex, NoFollow\nThis setting prevents the page from appearing in the sitemap and stops search engines from indexing it. If the page is set to Members Only, this option is enabled by default. More information:\nMembers-Only Pages\nDisable Default CSS Stylesheets\nPrevents the page from inheriting the default CSS styles. Learn more:\nHow to Override and Edit Default CSS Stylesheets\nDisable Screenshot Preview\nPrevents a screenshot preview of the page from appearing in the Web Page Builder.\n6. Breadcrumbs\nEnable breadcrumb navigation to improve user experience. Learn more here:\nCommon Breadcrumb Variables\n.\nThe accepted format for custom breadcrumbs is:\nBlog | /blog > Partner | https://example.com > My Page\nFormat rules:\n>\n— Separates each breadcrumb level.\n|\n— Assigns a URL to the breadcrumb immediately before it. Both relative URLs (such as\n/blog\n) and absolute URLs (such as\nhttps://example.com\n) are supported.\nHow it works:\nThe text before the\n|\nis the breadcrumb label that will be displayed.\nThe URL after the\n|\nis the destination for that breadcrumb.\nEach\n>\ncreates the next level in the breadcrumb trail.\nThe final breadcrumb can be plain text without a URL if it represents the current page.\nExample:\nBlog | /blog > Partner | https://example.com > My Page\nThis will generate the following breadcrumb trail:\nHome > Blog > Partner > My Page\nWhere:\nBlog\nlinks to\n/blog\nPartner\nlinks to\nhttps://example.com\nMy Page\nis the current page and is not linked.\nNote:\nDo not include\nHome\nin your custom breadcrumb string, as it is added automatically by the system.\nPre-Made Elements\nPre-built content elements are available for use in custom web pages and landing pages. They can be used to create a wide variety of custom landing pages.\nMore info:\nWeb Page Builder » Pre-Made Elements\nAdditional Information\nWeb pages can include sidebars. See:\nHow to Create a Sidebar",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12185608087/original/SktxnjAu1HT5Q4GhLKG6TUh3GRTz3wW1rw.png?1790103111",
+      "alt": "New Web Page button in the Web Page Builder"
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12185614903/original/j3Q1FWe4vs2xwAp60zlFCnZKkaYiL0814w.png?1790108432",
+      "alt": "Page Details and Page Options tabs and Pre-Made Elements in the web page editor sidebar"
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12181731545/original/i9pjiJZxKZkLnamaeg_9HvasfmXkBbA7eA.png?1783553906",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12185605988/original/e7Xo1ACezg6Ok_23gRDvoUjotawy6UWKig.png?1790101145",
+      "alt": "Page Options tab with settings numbered 1 to 6"
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12151714491/original/nCjzHbXPDFBeQT0JZaSmRw0nVtT9y_hIRQ.png?1730214647",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12185614909/original/cNYPirnygxXYs2oUk_TC52JfIngKkp4lKA.png?1790108434",
+      "alt": "Pre-Made Elements panel in the web page editor"
+    }
+  ],
+  "content_hash": "c0e30e5cd6b940723ebdc772e6b20d3f2ccaf09648a87c08bebf5519936a9d95",
+  "fetched_at": "2026-10-19T01:29:19.487687+00:00"
+}

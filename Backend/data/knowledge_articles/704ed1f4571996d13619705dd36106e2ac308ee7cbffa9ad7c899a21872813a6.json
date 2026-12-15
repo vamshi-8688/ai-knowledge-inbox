@@ -1,0 +1,8 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000026918-03-13-17-software-updates",
+  "title": "03/13/17 - Software Updates",
+  "text": "03/13/17 - Software Updates\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000026918\nBrilliant Directories made the following updates to these default widgets. If you have customized any of these widgets, and would like to update your customized widget, you can find our most updated code in the Default Widget section. If you have a custom version of these widgets, it means that our latest updates have not been pushed to your website.\nUpdates:\nNew Autosuggest rules have been created in order to support legacy features and new features.\nThe new lazy load feature has been installed on freshbootstrap, this means that the newly launched websites will have this feature installed  as a default functionality.\nWidgets involved: Bootstrap Theme - Member Profile, Bootstrap Theme - Display - Add to Favorites Button.\nClick\nhere\nfor more information.\nThe issue that was affecting the images of the Favorites features on the Member Account Sections was fixed.\nWidget Involved: Bootstrap Theme - Function - Add to Favorites Button.\nThe Autoactivate free signup issue has been fixed and has been integrated with the new Billing Update.\nWidgets involved: Bootstrap Theme - Success Page - Free Member Sign Up, WHMCS2 - Signup Payment Actions.\nThe Featured Member Article slider issue when the slider is not in the header  was fixed.\nWidgets involved: Bootstrap Theme - Homepage - Featured Blog Posts Slider.",
+  "images": [],
+  "content_hash": "8b7b2455a0ba0d2237a1748c981ff91a5d5646ea7d2d132950c66f540b795f9c",
+  "fetched_at": "2026-10-19T01:23:15.789050+00:00"
+}

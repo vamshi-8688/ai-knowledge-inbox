@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000095795-link-directly-to-specific-tabs-on-member-profile-pages-using-the-tab-s-id-in-the-url",
+  "title": "Link Directly to Specific Tabs on Member Profile Pages Using the Tab's #ID in the URL",
+  "text": "Link Directly to Specific Tabs on Member Profile Pages Using the Tab's #ID in the URL\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000095795\nThis article provides a JavaScript snippet that allows you to activate specific tabs on a webpage when the page loads, based on the hash in the URL.\nThe script checks if there's a hash in the URL, and if there is, it activates the corresponding tab and tab pane, while deactivating all others.\nOne key feature of this script is that it prevents the page from automatically scrolling down to the activated tab, keeping the viewport at the top of the page. This can be particularly useful for pages with long content, where you want to highlight a specific section without disrupting the user's navigation.\nPlace this code in the footer of the SEO Template or Custom Footer Code in Design Settings.\n<script>\n$(document).ready(function() {\nvar url = document.location.toString();\nif (url.match('#')) {\nvar hash = url.split('#')[1];\n$('.nav-tabs a[href=\"#' + hash + '\"]').on('click', function(e) {\ne.preventDefault();\n}).tab('show');\n$('.tab-pane').removeClass('active');\n$('#' + hash).addClass('active');\n}\n});\n</script>\nOnce the JavaScript snippet mentioned above is added to the footer, go to the member profile and open Inspect Mode.\nHow to use Inspect Element\nLocate the <a> element for the tab. It will have a href value like #div4\nNow the tab's ID can be appended to the profile URL like below:\nhttps://example.com/united-states/beverly-hills/sample-category/john-smith#div16\nWhen this URL is used, the script will automatically open the tab without scrolling, showing only that specific tab’s content.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12156395738/original/63oMcP8YW0o33wshsUEjZN7dUTEVOpRL9g.png?1738616155",
+      "alt": ""
+    }
+  ],
+  "content_hash": "597e79b31e816ac819e7972b1396e479c29d4ad46fccfa086a2830a57286b78f",
+  "fetched_at": "2026-10-19T02:19:23.333430+00:00"
+}

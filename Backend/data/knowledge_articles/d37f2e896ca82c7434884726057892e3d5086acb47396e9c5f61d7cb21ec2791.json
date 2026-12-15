@@ -1,0 +1,17 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000104163-how-to-restrict-iframe-access-to-specific-domains",
+  "title": "How To Restrict Iframe Access to Specific Domains",
+  "text": "How To Restrict Iframe Access to Specific Domains\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000104163\nA new Advanced Setting has been introduced:\nWhitelist Domains Allowed to Iframe This Website\n. This setting provides control over which external domains are permitted to embed content from the website using an <iframe>.\nEnabling this feature enhances security and ensures better management of where website content can be displayed externally.\nAvailable Options\nThis setting has three available option values, each offering different functionality to control iframe access: All, None, and Specific Domains.\n1.\nAll\n(Default)\nAllows all external domains to embed the website in an iframe.\nSuitable for websites intended to be widely embedded without restriction.\n2.\nNone\nPrevents all external domains from embedding the website in an iframe.\nIdeal for cases where iframe embedding is not permitted for any third party.\n3.\nSpecific Domains\nGrants access only to a list of approved domains.\nRequires a comma-separated list of allowed domains.\nSupports various URL formats, including:\nexample.com, www.example.com, https://example.com, https://www.example.com, http://example.com,\nhttp://www.example.com\nAppropriate for allowing iframe access from trusted or controlled domains only.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12164648136/original/n-wdwb_qh2Rqqx9unATas81e7KFDpZef7A.png?1753163636",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12164648142/original/-pKV5NGbicVAkmJF0HiLroWfUIe-h0nnIA.png?1753163661",
+      "alt": ""
+    }
+  ],
+  "content_hash": "9abfb032cf1ebf34c46e61a4c29c06bb7160bd7166ee6f23cbe587f2855d470a",
+  "fetched_at": "2026-10-19T02:23:09.510198+00:00"
+}

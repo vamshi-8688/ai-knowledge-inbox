@@ -1,0 +1,13 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/folders/12000014394",
+  "title": "Additional Tips & Tutorials | Brilliant Directories Documentation | BD Support",
+  "text": "What Do You Need Help With?\nSolution home\nSection: Developer Hub\nAdditional Tips & Tutorials\nDISCLAIMER: These articles provide additional tips beyond the scope of standard default settings. These articles are intended to assist developers and our support staff may not be able to provide additional guidance or troubleshooting on these topics.\nAdding Custom Rotating Banner Ads\nRotating banner ads can be added to different areas of a Brilliant Directories website, including sidebars, headers, footers, homepage sections, and content...\nCommon Variable List\nThe following is a list of all the variables used on the system and in what cases (pages, parts of the system) they are used. The list is almost complete an...\nTraining - All About The Database (import and export)\nAdd an Admin Menu Link to a Custom Plugin\nThis article explains how to add a custom plugin to the Plugins menu in the website's Admin area.  Plugin menu links are stored in the plugin_records da...\nCookies Used On Brilliant Directories Websites\nSome jurisdictions require website owners to disclose the cookies used on their websites, including their purpose and functionality.  The followin...\nHow To Search For Featured Members In The Database\nTo see the list of members who have been featured on the homepage via its Quick Edits:                Navigate to Developers --> MySQL Database:         ...\nDefault Post Variable Cheatsheet\nFor developers, adding and editing PHP post variables is possible. By default, the platform includes variables that can be echoed using PHP within Post temp...\nHow To Display Custom Social Media Icons On Member Profiles\nEvery Brilliant Directories website includes a default contact details form where members can add social media links and display them on their profiles.    ...\nHow To Search For Verified Members In The Database\nVerified members can be identified directly within the website's database using the is_verified field.  Viewing the Verification Status  To see whether ...\nWhat Access Do I Get With My Brilliant Directories License?\nOne of the most common questions during the pre-sales process is whether Brilliant Directories is a SaaS (Software as a Service) platform or a self-hosted s...\n« Previous\n1\n2\n3\n4\n5\nNext »",
+  "images": [
+    {
+      "url": "https://www.brilliantdirectories.com/wp-content/uploads/2016/11/marketplacebannertest6.jpg",
+      "alt": ""
+    }
+  ],
+  "content_hash": "4c6dfd85225ab1d56134188baf669d1c1adae9e1d73f072db5528bd2609c1dba",
+  "fetched_at": "2026-10-19T01:14:28.111473+00:00"
+}

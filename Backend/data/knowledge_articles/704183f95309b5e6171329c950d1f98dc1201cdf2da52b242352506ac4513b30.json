@@ -1,0 +1,29 @@
+{
+  "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000074847-how-to-set-the-social-share-image-for-member-profiles",
+  "title": "How To Set The Social Share Image For Member Profiles",
+  "text": "How To Set The Social Share Image For Member Profiles\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000074847\nSocial share images help control the image displayed when member profile pages are shared on social media platforms. Brilliant Directories provides options to set a custom image for individual members or use the member’s Profile Cover Photo as the social share image.\nSet a Custom Image for Individual Members\nWebsite administrators can set a custom Social Share Image for individual members. This image will be used when the member's profile page is shared on social media.\nTo set a custom Social Share Image for a member:\nNavigate to\nMembers → Search Members\n.\nLocate the member and click\nQuick Edit\n.\nClick the\nAdvanced Options\ntab.\nLocate the\nListing Social Meta Image\nfield.\nUpload or select the desired image.\nClick\nSave Changes\n.\nImportant:\nWhen a Social Share Image is selected for an individual member, this image will take priority over the member's Profile Cover Photo when the profile is shared on social media. If no image is selected, the default social share image behavior will apply.\nUse the Profile Cover Photo\nThe Profile Cover Photo can also be used as the social share image for member profiles by enabling the following Advanced Setting:\nPrioritize Profile Cover Photo As Social Share Image\nSystem Variable:\nprofile_share_cover_photo_priority\n**\nImportant\n: Ultimately Facebook and other social networks will decide to use the profile cover photo if the image dimensions meet the minimum criteria. If the criteria is not met, then social networks will choose the next qualifying image on the page as the social share image.\nOnce the member uploads the Profile Cover photo it will show up on member's profile like this:\nIf the Advanced Setting is turned on and the member shares the profile on facebook the Profile Cover will be used as the post image:\nSocial Media Cache\nSocial media platforms may cache previously shared images. After updating a member's Social Share Image, the previous image may continue to appear temporarily until the social network re-scrapes the member's profile URL.",
+  "images": [
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184726777/original/FRZ2A9ZzkmXbI7SFUo5ddA9PhbE2v7YehA.png?1788556241",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12184726807/original/dU1OUzq9dYa4VNSwzmYMpgxk_QjIUobZiQ.png?1788556254",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12164647420/original/HXaaWBR-8FNRQ8dS_ZSD9BAmOwvWS-eCJg.png?1753161287",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105280559/original/PTujOuTQ37hUAXhIq67BObeqUdJ170uIkw.png?1645318110",
+      "alt": ""
+    },
+    {
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12105280568/original/MPC07wiSl_hih6vR3vdb5YC7Z5Oc27HKWg.png?1645318167",
+      "alt": ""
+    }
+  ],
+  "content_hash": "b06cc9b2ee7ea98631b033974367f5a96b4fd543a314bc99c423f79e26805ff0",
+  "fetched_at": "2026-10-19T01:39:29.720896+00:00"
+}
