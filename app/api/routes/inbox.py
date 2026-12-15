@@ -55,7 +55,9 @@ def process_inbox_email(request: ProcessEmailRequest):
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
     except Exception as exc:
+        import traceback
+        traceback.print_exc()
         raise HTTPException(
             status_code=500,
-            detail="Inbox processing failed. Check server logs.",
+            detail=f"Inbox processing failed: {str(exc)}",
         ) from exc

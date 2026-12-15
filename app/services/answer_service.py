@@ -16,12 +16,21 @@ class AnswerService:
 
         self.client = client
 
-    def answer_question(self, question: str, top_k: int = 4) -> dict:
+    def answer_question(
+        self,
+        question: str,
+        top_k: int = 4,
+        document_id: str | None = None,
+    ) -> dict:        
         question = question.strip()
         if not question:
             raise ValueError("Question cannot be empty.")
 
-        results = self.vector_store.search(question, top_k=top_k)
+        results = self.vector_store.search(
+                    question,
+                    top_k=top_k,
+                    document_id=document_id,
+                )
 
         if not results:
             return {
